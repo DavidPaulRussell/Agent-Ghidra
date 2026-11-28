@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f6f2e8"/>
+<rect x="28" y="28" width="1384" height="844" rx="0" fill="none" stroke="#23272f" stroke-width="1.8"/>
+<text x="72" y="84" font-family="Georgia, serif" font-size="13" fill="#8c4a2f" text-anchor="start">PLATE XII  ·  CLASSICAL IMAGE OF THE MECHANISM</text>
+<text x="1207" y="84" font-family="Consolas, monospace" font-size="13" fill="#6b6455" text-anchor="end">E12   ·   CLASS T9 / D9</text>
+<text x="72" y="146" font-family="Georgia, serif" font-size="43" fill="#23272f" text-anchor="start">Quality space and representation geometry</text>
+<text x="72" y="188" font-family="Georgia, serif" font-size="20" fill="#6b6455" text-anchor="start" font-style="italic">A representation forms a Euclidean quality space exactly when its double-centred distance matrix is positive semidefinite.</text>
+<line x1="72" y1="214" x2="1368" y2="214" stroke="#d6cdba" stroke-width="1.2"/>
+<line x1="150" y1="600" x2="773.4" y2="600" stroke="#23272f" stroke-width="1.4"/>
+<polygon points="780,600 769,604.62 769,595.38" fill="#23272f" stroke="#23272f" stroke-width="0"/>
+<line x1="150" y1="600" x2="150" y2="286.6" stroke="#23272f" stroke-width="1.4"/>
+<polygon points="150,280 154.62,291 145.38,291" fill="#23272f" stroke="#23272f" stroke-width="0"/>
+<text x="786" y="606" font-family="Georgia, serif" font-size="16" fill="#23272f" text-anchor="start" font-style="italic">x1</text>
+<text x="128" y="288" font-family="Georgia, serif" font-size="16" fill="#23272f" text-anchor="start" font-style="italic">x2</text>
+<circle cx="380.4" cy="450" r="3.2" fill="#6b6455"/>
+<circle cx="311.144" cy="484.503" r="3.2" fill="#6b6455"/>
+<circle cx="382.989" cy="344.08" r="3.2" fill="#6b6455"/>
+<circle cx="489.507" cy="548.557" r="3.2" fill="#6b6455"/>
+<circle cx="316.659" cy="425.096" r="3.2" fill="#6b6455"/>
+<circle cx="492.958" cy="399.382" r="3.2" fill="#6b6455"/>
+<circle cx="351.176" cy="576.514" r="3.2" fill="#6b6455"/>
+<circle cx="330.951" cy="399.924" r="3.2" fill="#6b6455"/>
+<circle cx="475.528" cy="467.858" r="3.2" fill="#6b6455"/>
+<circle cx="215.116" cy="484.743" r="3.2" fill="#6b6455"/>
+<circle cx="401.287" cy="410.971" r="3.2" fill="#6b6455"/>
+<circle cx="418.081" cy="526.107" r="3.2" fill="#6b6455"/>
+<circle cx="246.973" cy="380.293" r="3.2" fill="#6b6455"/>
+<circle cx="444.676" cy="429.327" r="3.2" fill="#6b6455"/>
+<circle cx="301.317" cy="499.696" r="3.2" fill="#6b6455"/>
+<circle cx="343.419" cy="330.339" r="3.2" fill="#6b6455"/>
+<circle cx="405.969" cy="467.217" r="3.2" fill="#6b6455"/>
+<circle cx="280.243" cy="446.319" r="3.2" fill="#6b6455"/>
+<circle cx="489.853" cy="354.605" r="3.2" fill="#6b6455"/>
+<circle cx="388.947" cy="462.849" r="3.2" fill="#6b6455"/>
+<circle cx="335.836" cy="396.978" r="3.2" fill="#6b6455"/>
+<circle cx="504.921" cy="458.635" r="3.2" fill="#6b6455"/>
+<circle cx="340.433" cy="456.227" r="3.2" fill="#6b6455"/>
+<circle cx="388.949" cy="373.775" r="3.2" fill="#6b6455"/>
+<circle cx="450.26" cy="525.464" r="3.2" fill="#6b6455"/>
+<circle cx="359.527" cy="444.522" r="3.2" fill="#6b6455"/>
+<circle cx="461.366" cy="419.107" r="3.2" fill="#6b6455"/>
+<circle cx="347.637" cy="537.252" r="3.2" fill="#6b6455"/>
+<circle cx="291.74" cy="304.309" r="3.2" fill="#6b6455"/>
+<circle cx="431.937" cy="458.729" r="3.2" fill="#6b6455"/>
+<circle cx="249.702" cy="477.565" r="3.2" fill="#6b6455"/>
+<circle cx="471.591" cy="327.028" r="3.2" fill="#6b6455"/>
+<circle cx="397.442" cy="492.443" r="3.2" fill="#6b6455"/>
+<circle cx="291.721" cy="383.527" r="3.2" fill="#6b6455"/>
+<circle cx="570.273" cy="418.551" r="3.2" fill="#6b6455"/>
+<circle cx="319.978" cy="485.406" r="3.2" fill="#6b6455"/>
+<circle cx="362.566" cy="357.899" r="3.2" fill="#6b6455"/>
+<circle cx="490.16" cy="534.739" r="3.2" fill="#6b6455"/>
+<circle cx="323.006" cy="435.65" r="3.2" fill="#6b6455"/>
+<circle cx="468.397" cy="381.082" r="3.2" fill="#6b6455"/>
+<circle cx="366.996" cy="573.554" r="3.2" fill="#6b6455"/>
+<circle cx="368.308" cy="415.124" r="3.2" fill="#6b6455"/>
+<circle cx="460.376" cy="459.733" r="3.2" fill="#6b6455"/>
+<circle cx="229.338" cy="497.222" r="3.2" fill="#6b6455"/>
+<circle cx="385.177" cy="402.828" r="3.2" fill="#6b6455"/>
+<circle cx="418.39" cy="517.356" r="3.2" fill="#6b6455"/>
+<circle cx="244.854" cy="401.231" r="3.2" fill="#6b6455"/>
+<circle cx="424.565" cy="432.521" r="3.2" fill="#6b6455"/>
+<circle cx="353.769" cy="499.451" r="3.2" fill="#6b6455"/>
+<circle cx="322.943" cy="326.926" r="3.2" fill="#6b6455"/>
+<circle cx="391.771" cy="462.617" r="3.2" fill="#6b6455"/>
+<circle cx="288.605" cy="457.151" r="3.2" fill="#6b6455"/>
+<circle cx="400" cy="480" r="46" fill="none" stroke="#8c4a2f" stroke-width="1.6" stroke-dasharray="4 3"/>
+<circle cx="400" cy="480" r="5" fill="#8c4a2f"/>
+<text x="458" y="486" font-family="Georgia, serif" font-size="15" fill="#8c4a2f" text-anchor="start" font-style="italic">JND ellipsoid</text>
+<circle cx="530" cy="384" r="5" fill="#33596b"/>
+<line x1="400" y1="480" x2="530" y2="384" stroke="#33596b" stroke-width="1.6"/>
+<text x="475" y="418" font-family="Consolas, monospace" font-size="17" fill="#33596b" text-anchor="start">d_ij</text>
+<rect x="860" y="288" width="420" height="124" rx="4" fill="#fcfaf4" stroke="#23272f" stroke-width="1.4"/>
+<text x="882" y="320" font-family="Georgia, serif" font-size="15" fill="#6b6455" text-anchor="start" font-style="italic">Schoenberg test</text>
+<text x="882" y="362" font-family="Consolas, monospace" font-size="19" fill="#23272f" text-anchor="start">B = -1/2 J D^(2) J</text>
+<text x="882" y="398" font-family="Consolas, monospace" font-size="17" fill="#33596b" text-anchor="start">D euclidean  &lt;=&gt;  B &gt;= 0</text>
+<rect x="880" y="469.68" width="34" height="88.32" rx="0" fill="#cedce2" stroke="#33596b" stroke-width="1"/>
+<rect x="942" y="499.44" width="34" height="58.56" rx="0" fill="#cedce2" stroke="#33596b" stroke-width="1"/>
+<rect x="1004" y="526.32" width="34" height="31.68" rx="0" fill="#cedce2" stroke="#33596b" stroke-width="1"/>
+<rect x="1066" y="547.44" width="34" height="10.56" rx="0" fill="#e8dcbe" stroke="#a8894a" stroke-width="1"/>
+<rect x="1128" y="556.08" width="34" height="1.92" rx="0" fill="#e8dcbe" stroke="#a8894a" stroke-width="1"/>
+<line x1="872" y1="558" x2="1200" y2="558" stroke="#23272f" stroke-width="1.4"/>
+<text x="984" y="586" font-family="Georgia, serif" font-size="15" fill="#6b6455" text-anchor="middle" font-style="italic">spectrum of B</text>
+<text x="92" y="636" font-family="Consolas, monospace" font-size="15" fill="#6b6455" text-anchor="start" font-style="italic">Distance becomes geometry only if the double-centred matrix is positive semidefinite; rank is dimension.</text>
+<line x1="72" y1="650" x2="1368" y2="650" stroke="#d6cdba" stroke-width="1.2"/>
+<rect x="72" y="668" width="1296" height="96" rx="0" fill="#fbf8f0" stroke="#d6cdba" stroke-width="1"/>
+<text x="96" y="702" font-family="Consolas, monospace" font-size="23" fill="#23272f" text-anchor="start">B = -0.5 J D^(2) J,    J = I - (1/n) 1 1'</text>
+<text x="96" y="744" font-family="Consolas, monospace" font-size="23" fill="#33596b" text-anchor="start">D Euclidean  &lt;=&gt;  B &gt;= 0,    dim = rank B,    aniso = 1'(G_u - I)1 / n(n-1)</text>
+<text x="1305" y="700" font-family="Consolas, monospace" font-size="12" fill="#6b6455" text-anchor="end">Rail I</text>
+<text x="1298.5" y="742" font-family="Consolas, monospace" font-size="12" fill="#6b6455" text-anchor="end">Rail II</text>
+<text x="72" y="798" font-family="Georgia, serif" font-size="19" fill="#6b6455" text-anchor="start" font-style="italic">Quality space: squared distances, the double-centred Gram matrix and the ellipsoid of just-noticeable difference.</text>
+<text x="1173" y="842" font-family="Consolas, monospace" font-size="12" fill="#6b6455" text-anchor="end">E12  ·  Exact linear  ·  HOT-4</text>
+<text x="72" y="842" font-family="Consolas, monospace" font-size="12" fill="#6b6455" text-anchor="start">bearing   UPS-006  -  Ghidra</text>
+</svg>

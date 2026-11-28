@@ -1,0 +1,152 @@
+{
+ "schema": "AGENT.LIVE/1.1",
+ "agent": "UPS-006",
+ "version": "1.5.0",
+ "port": 18385,
+ "url": "http://127.0.0.1:18385",
+ "checked_at": "2026-11-28T10:37:39Z",
+ "health": {
+  "agent": "UPS-006",
+  "unit": "agent.ups-006",
+  "version": "1.5.0",
+  "status": "live",
+  "seal": "sha512:0d25399fdbd3471b7d1e2ce616a6da7df8c8ee6e625a4ab4de2284bb021ed11f697b797d14213536026831b2af9e7c75005f5f6b3d7b53c4b8b9dfa09a9c56ba",
+  "url": "http://127.0.0.1:18385",
+  "engine": "octl-py/1.0.1",
+  "charter": "build/charter.txt"
+ },
+ "version_info": {
+  "agent": "UPS-006",
+  "unit": "agent.ups-006",
+  "version": "1.5.0",
+  "component": "M-A12",
+  "engine": "octl-py/1.0.1",
+  "limits": {
+   "body": 65536,
+   "header": 8192,
+   "output": 1048576,
+   "connections": 32,
+   "concurrency": 4,
+   "path": 512,
+   "request_seconds": 10,
+   "run_seconds": 60
+  },
+  "methods": [
+   "GET",
+   "POST"
+  ]
+ },
+ "run": {
+  "agent": "UPS-006",
+  "unit": "agent.ups-006",
+  "status": "OK",
+  "exit": 0,
+  "output": "OK UPS-006 kappa=e3826baa52ff6a60d4268343d0e12f762bba4f42a2ef763de0f8a0f7847b288c floor=10 ceiling=121 bytes=196\n",
+  "receipt": {
+   "core_sha512": "9cac5a1398aedf337b0eb8bfd2ebea6646bf4617fb50261152a7fc23e81728a1a2a9d9747044de709eb6f519d0baf02fa37447cc512e2ed9d19b8b4f0655b497",
+   "engine": "octl-py/1.0.1",
+   "exit_code": 0,
+   "inputs": {
+    "in": {
+     "bytes": 366,
+     "sha512": "864a7c1539da89c277d342f654836139abdc6835a110c543098dd650b6abb503a886b3218867e5bb83877430b45afe41d8f38acf134e512531ae07deffd0d6a6"
+    }
+   },
+   "obx_sha512": "3dd1cfbad5fb541862aa9e8989dbefa969321ad3bcb80b89509946a088f4e38211ad39b5344378d8758449432971e940a622c25d5d0cf36d72536bcd272888cd",
+   "output": {
+    "bytes": 113,
+    "delivered": true,
+    "sha512": "364875de0dce4a91ab52c1677add79b1d20e641fd359e5c0f0ad99bb84d17de41f18b93c600c5409535637112e16281ac95f5698f874a209215a133f246c998d"
+   },
+   "params": {},
+   "refusal": null,
+   "schema": "OCTL.Receipt/1.0",
+   "source_seal": "sha512:0d25399fdbd3471b7d1e2ce616a6da7df8c8ee6e625a4ab4de2284bb021ed11f697b797d14213536026831b2af9e7c75005f5f6b3d7b53c4b8b9dfa09a9c56ba",
+   "state_sha512": "0ae555d6acf10821a1070df4a2af6f07a8259d9b1a46d8137f82db12d0752e6167abb41cf7de415753082b70256a8bd9fbc1eab8cb64e740156e8c65986dab69",
+   "status": "OK",
+   "steps": "3682",
+   "trap": null,
+   "unit": {
+    "id": "agent.ups-006",
+    "version": "1.0.0"
+   }
+  },
+  "charter_sha256": "e3826baa52ff6a60d4268343d0e12f762bba4f42a2ef763de0f8a0f7847b288c"
+ },
+ "refused": {
+  "agent": "UPS-006",
+  "unit": "agent.ups-006",
+  "status": "REFUSED",
+  "exit": 1,
+  "output": "",
+  "receipt": {
+   "core_sha512": "89df4cb438944efa161250f908634393b0cc1832f8ddfe6b346da0590b910f9be96dc33cb54a802a31e89c958d3d956a6f172816e1eeb82f5aa06a4c617ff1ea",
+   "engine": "octl-py/1.0.1",
+   "exit_code": 2,
+   "inputs": {
+    "in": {
+     "bytes": 8,
+     "sha512": "37864b32c06dd09cacaec0b4d80eb6b84d082b1a731747950fe9c28f3d59623952aba29640b5a5fb74e0259cea5c9c1d2541009a3a5f6451f764caa0d23486fd"
+    }
+   },
+   "obx_sha512": "3dd1cfbad5fb541862aa9e8989dbefa969321ad3bcb80b89509946a088f4e38211ad39b5344378d8758449432971e940a622c25d5d0cf36d72536bcd272888cd",
+   "output": {
+    "bytes": 0,
+    "delivered": true,
+    "sha512": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e"
+   },
+   "params": {},
+   "refusal": {
+    "code": 2,
+    "pc": 2,
+    "reason": "not an MSSL 0.3 control document",
+    "row": "C"
+   },
+   "schema": "OCTL.Receipt/1.0",
+   "source_seal": "sha512:0d25399fdbd3471b7d1e2ce616a6da7df8c8ee6e625a4ab4de2284bb021ed11f697b797d14213536026831b2af9e7c75005f5f6b3d7b53c4b8b9dfa09a9c56ba",
+   "state_sha512": "c5b895c20dce5462a1ae07cd03ddd756f7c705b0c6337e78fa4e75c46d24c249412e1a9c0b8dcac4998c26043d760d5627a0c09c0994af3c11a15c112eca332e",
+   "status": "REFUSED",
+   "steps": "11",
+   "trap": null,
+   "unit": {
+    "id": "agent.ups-006",
+    "version": "1.0.0"
+   }
+  },
+  "charter_sha256": "f8b69eb540c0ec8aecc18dd49f44feb08a6fc617f9855d522368273a227b6840"
+ },
+ "boundaries": [
+  {
+   "call": "body above 64 KiB",
+   "status": 413
+  },
+  {
+   "call": "PUT /run",
+   "status": 405
+  },
+  {
+   "call": "Host: example.com",
+   "status": 403
+  },
+  {
+   "call": "GET /nope",
+   "status": 404
+  },
+  {
+   "call": "HEAD /health",
+   "status": 405
+  },
+  {
+   "call": "chunked /run",
+   "status": 411
+  },
+  {
+   "call": "absolute-form target",
+   "status": 400
+  },
+  {
+   "call": "/source/../",
+   "status": 400
+  }
+ ]
+}

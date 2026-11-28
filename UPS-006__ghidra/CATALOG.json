@@ -1,0 +1,691 @@
+{
+ "schema": "FUTURE.CATALOG/1.0",
+ "agent": "UPS-006",
+ "version": "1.3.0",
+ "generated": "2026-11-27",
+ "catalogue": {
+  "name": "Finished Future Agentic Systems Catalog",
+  "version": "1.0.0",
+  "release_date": "2026-11-25",
+  "release_sha256": "e6e96069057739ac4fb552b7130b1878594c2f217d1e771980932969e6454a8b",
+  "source_guide_sha256": "e080f350364cce728106761c8c674f2d06e57a1b191e2055f7b05e0df8b75769",
+  "files": 29,
+  "bytes": 1620649
+ },
+ "design": {
+  "id": "M-A12",
+  "type": "agent",
+  "family": "M",
+  "name": "Labeling, adjudication and quality improvement agent",
+  "domain": "Data engineering and corpus construction",
+  "pdf_page": 26,
+  "description": "Composition. Wrap Autodata- and autolabel-shaped components with an independently frozen adjudication rubric. Select examples for review using calibration and per-slice coverage. Attach quality proposals to staged manifest changes, and use real representative corpora to qualify material changes in acceptance or labeling behavior. Handoff and qualification. LabelDecision includes task schema, labeler and prompt digests, evidence spans, model confidence, abstention reason, and adjudication state. Preserve original values through every edit and prohibit self-approval of proposed rubric changes. Compare annotator agreement, adjudicated accuracy, calibration and retention by data slice. Track handoffs for contested labels and include independently labeled target data in transfer evaluation. Basis. D00262, D00266, D00267, D00272.",
+  "evidence_programmes": [
+   "D00262",
+   "D00266",
+   "D00267",
+   "D00272"
+  ],
+  "status": "proposed_design_not_implemented",
+  "evidence_count": 4
+ },
+ "programmes": [
+  {
+   "programme_id": "D00262",
+   "archive_title": "Verifiable self-improvement in corpus pipelines — Autodata x autolabel",
+   "archive_verdict": "complete",
+   "archive_index_path": "00262/D00262 - Verifiable self-improvement in corpus pipelines - Autodata x au/INDEX.md",
+   "domain": "Data engineering and corpus construction",
+   "programme_axis": "Verifiable self-improvement loops",
+   "archetype": "Adversarial pair",
+   "reported_effect": "0.146875",
+   "reported_95ci": "0.12890625; 0.16796875",
+   "artifact_label": "improvement loop record with verifier attestations",
+   "archive_index_exists": true,
+   "catalog_design_ids": [
+    "M-A12"
+   ]
+  },
+  {
+   "programme_id": "D00266",
+   "archive_title": "Forgetting-resistant lifelong adaptation in corpus pipelines — apple/DCLM-7B-8k x Autodata",
+   "archive_verdict": "complete",
+   "archive_index_path": "00266/D00266 - Forgetting-resistant lifelong adaptation in corpus pipelines/INDEX.md",
+   "domain": "Data engineering and corpus construction",
+   "programme_axis": "Lifelong adaptation without forgetting",
+   "archetype": "Stack composition",
+   "reported_effect": "0.14921875",
+   "reported_95ci": "0.13046875; 0.16875",
+   "artifact_label": "retention floor policy and stream ledger",
+   "archive_index_exists": true,
+   "catalog_design_ids": [
+    "M-A12"
+   ]
+  },
+  {
+   "programme_id": "D00267",
+   "archive_title": "Co-evolutionary hardening in corpus pipelines — Autodata x autolabel",
+   "archive_verdict": "complete",
+   "archive_index_path": "00267/D00267 - Co-evolutionary hardening in corpus pipelines - Autodata x auto/INDEX.md",
+   "domain": "Data engineering and corpus construction",
+   "programme_axis": "Adversarial co-evolutionary hardening",
+   "archetype": "Method transfer",
+   "reported_effect": "0.1421875",
+   "reported_95ci": "0.1234375; 0.16171875",
+   "artifact_label": "co-evolution generations and held-out floor curve",
+   "archive_index_exists": true,
+   "catalog_design_ids": [
+    "M-A12"
+   ]
+  },
+  {
+   "programme_id": "D00272",
+   "archive_title": "Sim-to-real transfer contract in corpus pipelines — Autodata x autolabel",
+   "archive_verdict": "complete",
+   "archive_index_path": "00272/D00272 - Sim-to-real transfer contract in corpus pipelines - Autodata x/INDEX.md",
+   "domain": "Data engineering and corpus construction",
+   "programme_axis": "Simulation-to-reality transfer contracts",
+   "archetype": "Cross-collection programme",
+   "reported_effect": "0.140625",
+   "reported_95ci": "0.121875; 0.16015625",
+   "artifact_label": "reality-gap contract and mismatch injection suite",
+   "archive_index_exists": true,
+   "catalog_design_ids": [
+    "M-A12"
+   ]
+  }
+ ],
+ "evidence": [
+  {
+   "programme_id": "D00262",
+   "design_id": "M-A12",
+   "design_name": "Labeling, adjudication and quality improvement agent",
+   "design_type": "agent",
+   "domain": "Data engineering and corpus construction"
+  },
+  {
+   "programme_id": "D00266",
+   "design_id": "M-A12",
+   "design_name": "Labeling, adjudication and quality improvement agent",
+   "design_type": "agent",
+   "domain": "Data engineering and corpus construction"
+  },
+  {
+   "programme_id": "D00267",
+   "design_id": "M-A12",
+   "design_name": "Labeling, adjudication and quality improvement agent",
+   "design_type": "agent",
+   "domain": "Data engineering and corpus construction"
+  },
+  {
+   "programme_id": "D00272",
+   "design_id": "M-A12",
+   "design_name": "Labeling, adjudication and quality improvement agent",
+   "design_type": "agent",
+   "domain": "Data engineering and corpus construction"
+  }
+ ],
+ "handoffs": [
+  {
+   "axis": "Lifelong adaptation",
+   "shared_record": "Checkpoint and retained-task score",
+   "producer_consumers": "Training driver to release verifier",
+   "acceptance_condition": "Held-out prior cohorts meet floors and actual state restoration is exercised.",
+   "pdf_page": 42
+  }
+ ],
+ "routes": [],
+ "languages": {
+  "profiles": [
+   {
+    "id": "ja.agent",
+    "suite": "JA Agent (.jaa)",
+    "source_folder": "JA21-JA-Agent-Language-Suite-1.0.0-main",
+    "suite_readme": "JA21-JA-Agent-Language-Suite-1.0.0-main/README.md",
+    "purpose": "Bounded plans, tool declarations, budgets, memory, approvals, and termination.",
+    "qualification": "A proposal/intent language; capability claims must be re-inferred from source. No native agent runtime.",
+    "source_readme_sha256": "e2d40e448a39b5257d14a127c2bdabc9af54cd028eb4ad6f322c60bd5e994277",
+    "cited": false
+   },
+   {
+    "id": "ja.core",
+    "suite": "JA Core (.ja)",
+    "source_folder": "JA21-JA-Core-Application-Language-Suite-1.0.0-main",
+    "suite_readme": "JA21-JA-Core-Application-Language-Suite-1.0.0-main/README.md",
+    "purpose": "Application state, modules, typed operations, and orchestration glue.",
+    "qualification": "Native compiler/runtime and source-to-runtime conformance are not supplied.",
+    "source_readme_sha256": "1eacb379f4da2118620b566ab0172069075e75b6ba9e33fec50faabf8f56edb6",
+    "cited": false
+   },
+   {
+    "id": "ja.security",
+    "suite": "JA Security (.jasec)",
+    "source_folder": "JA21-JA-Security-Policy-Language-Suite-1.0.0-main",
+    "suite_readme": "JA21-JA-Security-Policy-Language-Suite-1.0.0-main/README.md",
+    "purpose": "Default-deny policy, explicit grants, approvals, redaction, revocation, and audit obligations.",
+    "qualification": "A policy specification profile, not an enforcement boundary without a separately implemented engine.",
+    "source_readme_sha256": "f1c279f66c79ee986059e6c3003394ec6b84681c9c61f81cc5e218cbb0cac5a7",
+    "cited": false
+   },
+   {
+    "id": "ja.service",
+    "suite": "JA Service (.jasp)",
+    "source_folder": "JA21-JA-Service-and-Protocol-Language-Suite-1.0.0-main",
+    "suite_readme": "JA21-JA-Service-and-Protocol-Language-Suite-1.0.0-main/README.md",
+    "purpose": "Messages, endpoints, protocol states, deadlines, retries, and idempotency.",
+    "qualification": "Service declarations do not provide transport/runtime interoperability by themselves.",
+    "source_readme_sha256": "c70f1322c224fb33787e6c91874a298b1b3fc4f76066d3a65cfca2f530a59828",
+    "cited": false
+   },
+   {
+    "id": "ja.data",
+    "suite": "JA Data (.jad)",
+    "source_folder": "JA21-JA-Data-Language-Suite-1.0.0-main",
+    "suite_readme": "JA21-JA-Data-Language-Suite-1.0.0-main/README.md",
+    "purpose": "Typed schemas, dataset lineage, partitions, queries, and retention intent.",
+    "qualification": "Parser and data engine remain separate implementation work.",
+    "source_readme_sha256": "db5f9126f13d5c577beab98932d516e65a5a54139c35d78063094fa072121390",
+    "cited": false
+   },
+   {
+    "id": "ja.proof",
+    "suite": "JA Test/Simulation/Proof (.jap)",
+    "source_folder": "JA21-JA-Test-Simulation-and-Proof-Language-Suite-1.0.0-main",
+    "suite_readme": "JA21-JA-Test-Simulation-and-Proof-Language-Suite-1.0.0-main/README.md",
+    "purpose": "Fixtures, test cases, properties, simulations, and proof obligations.",
+    "qualification": "Declarations and structural validation do not constitute independently checked proofs.",
+    "source_readme_sha256": "f9e5321c78e0cb756e3b1daed3e8ceb9244d4afc9c689e8b8d221917b8dec8f2",
+    "cited": false
+   },
+   {
+    "id": "deepml.core",
+    "suite": "DeepML Core (.deepml)",
+    "source_folder": "JA21-DeepML-Core-Language-Suite-1.0.0-main",
+    "suite_readme": "JA21-DeepML-Core-Language-Suite-1.0.0-main/README.md",
+    "purpose": "Model graphs, tensor declarations, inference and model artifact descriptions.",
+    "qualification": "Not a model execution runtime; measured quality/performance needs real model/device tests.",
+    "source_readme_sha256": "c29d0c604d202fbe7ca559149c01da1fc5d701c5a6a9f3b285f088859cfce90c",
+    "cited": false
+   },
+   {
+    "id": "mcrt.timeline",
+    "suite": "MCRT Portal Timeline (.mcrt)",
+    "source_folder": "JA21-MCRT-Portal-Timeline-Language-Suite-1.0.0-main",
+    "suite_readme": "JA21-MCRT-Portal-Timeline-Language-Suite-1.0.0-main/README.md",
+    "purpose": "Timeline, provenance, events, and sequence/timebase records.",
+    "qualification": "A record/profile representation, not a trusted event bus or cryptographic audit service.",
+    "source_readme_sha256": "d9b9cb4ae4c86f00565d853de979cd53be62f08f23fd3398365b7bf9879c1ffb",
+    "cited": false
+   }
+  ],
+  "sources": [
+   {
+    "folder": "ED_Entangled_Data_Research_Institutional_Corpus_1.0.1",
+    "readme_sha256": null,
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "EDHX_Entangled_Data_Hologram_1.0.0",
+    "readme_sha256": "36558353fb3b676c3154d37a0a1b3e94c0f08c061ba3e7056d6ed76501693682",
+    "notice_present": false,
+    "license_present": false,
+    "cited": false
+   },
+   {
+    "folder": "JA21-DeepML-Animation-VFX-Language-Suite-1.0.0-main",
+    "readme_sha256": "108b653c1b9f08030ae623e8e9a2f4f79e345d0920b77b5ebadc175b2240b8ce",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-DeepML-Core-Language-Suite-1.0.0-main",
+    "readme_sha256": "c29d0c604d202fbe7ca559149c01da1fc5d701c5a6a9f3b285f088859cfce90c",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-DeepML-Kernel-Language-Suite-1.0.0-main",
+    "readme_sha256": "4e4cbaeb3f20419a6ccf69c681a873c92651a848ecad21e13d316c05b8eeaa7c",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-DeepML-Motion-Animation-Language-Suite-1.0.0-main",
+    "readme_sha256": "f285ff4db1c620def663288f5506f5dff0f52224c21cd106919312f59d704e61",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-DeepML-Specialized-Language-Suite-1.0.0-main",
+    "readme_sha256": "d38b84ec3d4ed40a2d598ee0245af7a566b41063a21f78874626a2f8819d4ed7",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Agent-Language-Suite-1.0.0-main",
+    "readme_sha256": "e2d40e448a39b5257d14a127c2bdabc9af54cd028eb4ad6f322c60bd5e994277",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Certifier-Grammar-Suite-1.0.0-main",
+    "readme_sha256": "6c29e48ead03a81960ff172f8e4c8baa2f78e890c30f78ba1c9077b0d32d9a55",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Core-Application-Language-Suite-1.0.0-main",
+    "readme_sha256": "1eacb379f4da2118620b566ab0172069075e75b6ba9e33fec50faabf8f56edb6",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Data-Language-Suite-1.0.0-main",
+    "readme_sha256": "db5f9126f13d5c577beab98932d516e65a5a54139c35d78063094fa072121390",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Interface-Language-Suite-1.0.0-main",
+    "readme_sha256": "0af15be1dfedd9652e0bbe32082fd5f322d88f367c91d15974204d1c3778828f",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Operations-Language-Suite-1.0.0-main",
+    "readme_sha256": "35304875abe00b73dce546b23519d5b75c9b34cb30032462b4506072e34fc8f3",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Portal-Scene-Language-Suite-1.0.0-main",
+    "readme_sha256": "bc4650eaa224d89a73f38a174f8a02119192a0f637f4587e89812515beb5e1bc",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Security-Policy-Language-Suite-1.0.0-main",
+    "readme_sha256": "f1c279f66c79ee986059e6c3003394ec6b84681c9c61f81cc5e218cbb0cac5a7",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Service-and-Protocol-Language-Suite-1.0.0-main",
+    "readme_sha256": "c70f1322c224fb33787e6c91874a298b1b3fc4f76066d3a65cfca2f530a59828",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Test-Simulation-and-Proof-Language-Suite-1.0.0-main",
+    "readme_sha256": "f9e5321c78e0cb756e3b1daed3e8ceb9244d4afc9c689e8b8d221917b8dec8f2",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JA-Training-and-Evaluation-Language-Suite-1.0.0-main",
+    "readme_sha256": "453e16b5fca14589859e7fd8cad0ee538044b0d536620aff32947522ef538240",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-JAXD-UI-UX-Experience-Design-Language-Suite-1.0.0-main",
+    "readme_sha256": "e10aedf02b3a279c5b7319607f46c156789d56384d0f9f9cad1e4f0937723214",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "JA21-MCRT-Portal-Timeline-Language-Suite-1.0.0-main",
+    "readme_sha256": "d9b9cb4ae4c86f00565d853de979cd53be62f08f23fd3398365b7bf9879c1ffb",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "LCUF-Research-Corpus-Type-A-main",
+    "readme_sha256": "9137f8c2f16f6e6c3648c32d30cd5cf3d442d182c3eb88bc51a7d6fe0a355148",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "LCUF-Research-Corpus-Type-B-main",
+    "readme_sha256": "9137f8c2f16f6e6c3648c32d30cd5cf3d442d182c3eb88bc51a7d6fe0a355148",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "MSSL_WRITERS_CORPUS_1.0.0-main",
+    "readme_sha256": "17318763322051e413d077933041e0a40ef81f8bc47126db458e3803c258d627",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "MSSLB_LX_MCRT_K_MSSL_S_COMPENDIUM_LEARNED_LANGUAGE_SYSTEM_3.0.0",
+    "readme_sha256": null,
+    "notice_present": false,
+    "license_present": false,
+    "cited": false
+   },
+   {
+    "folder": "OCTL_1.0.1",
+    "readme_sha256": null,
+    "notice_present": false,
+    "license_present": false,
+    "cited": false
+   },
+   {
+    "folder": "Photon-main",
+    "readme_sha256": null,
+    "notice_present": false,
+    "license_present": false,
+    "cited": false
+   },
+   {
+    "folder": "QCTL_QUANTUM_COMPUTING_TECHNICAL_LANGUAGE_1.0.0_RC1_DEVELOPMENT_CANDIDATE",
+    "readme_sha256": null,
+    "notice_present": false,
+    "license_present": false,
+    "cited": false
+   },
+   {
+    "folder": "RUSSL-Zarr-main",
+    "readme_sha256": "b9b25bc33e8da1c68dd2a33b988e8874e83982547bc465825ae01e2a1af09f85",
+    "notice_present": true,
+    "license_present": true,
+    "cited": false
+   },
+   {
+    "folder": "unity",
+    "readme_sha256": null,
+    "notice_present": false,
+    "license_present": false,
+    "cited": false
+   }
+  ],
+  "cited": []
+ },
+ "examples": [
+  {
+   "path": "examples/default_deny_policy.jasec",
+   "bytes": 566,
+   "sha256": "6362e5e1778a6696119a4f921c728c7fbc86c0aab6dee16caf86505521115d45"
+  },
+  {
+   "path": "examples/evaluation_fixture.jap",
+   "bytes": 380,
+   "sha256": "2dd2a9e7e2ede9b75e8a00b04c9d55f14ca22d1b43e8314c8c12c20151a73461"
+  },
+  {
+   "path": "examples/handoff_protocol.jasp",
+   "bytes": 816,
+   "sha256": "0b765bda0755758edce0684b9e47515eb54afb52e947262e8444dcddd6f534b2"
+  },
+  {
+   "path": "examples/lineage_record.jad",
+   "bytes": 430,
+   "sha256": "19cf2202ccc44df6abf701cdf934d37f89c81555964681f4f262840769d7ab8f"
+  },
+  {
+   "path": "examples/model_profile.deepml",
+   "bytes": 261,
+   "sha256": "50b3257014bdbe0bb0cd912767384bc02d4cd9b64bf977db8de9e12c272c5df5"
+  },
+  {
+   "path": "examples/scoped_supervisor.jaa",
+   "bytes": 765,
+   "sha256": "ddc321a38e919167b120676d042657621c0da66a9569153b132d0e95c9a6be99"
+  }
+ ],
+ "schemas": [
+  {
+   "path": "schemas/design.schema.json",
+   "bytes": 1247,
+   "sha256": "35c1662c46bbcb7ab44646bac9b2eebaf1f937efe0ce65d5859c6d6efd39c063"
+  },
+  {
+   "path": "schemas/programme.schema.json",
+   "bytes": 864,
+   "sha256": "69834eceb00d7b61c7a78f1bcd669a92cee8e805576acd68fbafc2c1c47e4153"
+  }
+ ],
+ "files": [
+  {
+   "path": "catalog.html",
+   "bytes": 489020,
+   "sha256": "0da08998045198b521e52e92d990d50aabb66ea05349fbb9913325a5b38cf13c"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "bytes": 734,
+   "sha256": "11bdf73044862187a491e41e93a899c4e4c9a6b067825d7e9f531e2af5971823"
+  },
+  {
+   "path": "data/designs.json",
+   "bytes": 170779,
+   "sha256": "cb620c11622f9e251629db65957f5b8d4aed56bbb8a806d58538283cc4403fb2"
+  },
+  {
+   "path": "data/evidence_map.json",
+   "bytes": 154349,
+   "sha256": "597209502524b673afeda1eb91e00b82b63647621f4a886237ef928c6a390068"
+  },
+  {
+   "path": "data/handoffs.json",
+   "bytes": 6543,
+   "sha256": "e09db13e0f37512ec60bbbf243cdb522cb7b22a5812cb185262291f5c25cbdce"
+  },
+  {
+   "path": "data/integration_routes.json",
+   "bytes": 3414,
+   "sha256": "0a2d7b3e3681f72e3cb5d51b4ca89112f29ce01c6319a9757d119ecc0706fa5a"
+  },
+  {
+   "path": "data/language_profiles.json",
+   "bytes": 4261,
+   "sha256": "ac374a1ba805361760dde795e9391167594fa24d9f03ca0ccfa1eda95a77fb19"
+  },
+  {
+   "path": "data/language_source_inventory.json",
+   "bytes": 6036,
+   "sha256": "7142a323131342764ab87beb50a5fee1da7ddea5c5ac971d7a673e4ea05b2849"
+  },
+  {
+   "path": "data/programmes.json",
+   "bytes": 360021,
+   "sha256": "8b03df510490b0d26d7f01fc9721929fec7145666740bc6da83fe8a5e795435d"
+  },
+  {
+   "path": "DATA_DICTIONARY.md",
+   "bytes": 1389,
+   "sha256": "71981baba82a00bf72df4399fa290741312b9832cd6e74380be373b7faf3b5d3"
+  },
+  {
+   "path": "DESIGNS.csv",
+   "bytes": 134171,
+   "sha256": "95790e2d17c19945bb10667fb5cb8a7714611eaf60699bc799228d11269d6359"
+  },
+  {
+   "path": "EVIDENCE_AND_LIMITS.md",
+   "bytes": 2631,
+   "sha256": "dc46f1fa15df403ba48de6083d989e3199f09c12d7fe9d307c6d6d0a12568113"
+  },
+  {
+   "path": "EVIDENCE_MAP.csv",
+   "bytes": 71892,
+   "sha256": "efc69a098baf653a7f54af9a3829ffd01a06dd1fdf818668c2a87f23595c36ee"
+  },
+  {
+   "path": "examples/default_deny_policy.jasec",
+   "bytes": 566,
+   "sha256": "6362e5e1778a6696119a4f921c728c7fbc86c0aab6dee16caf86505521115d45"
+  },
+  {
+   "path": "examples/evaluation_fixture.jap",
+   "bytes": 380,
+   "sha256": "2dd2a9e7e2ede9b75e8a00b04c9d55f14ca22d1b43e8314c8c12c20151a73461"
+  },
+  {
+   "path": "examples/handoff_protocol.jasp",
+   "bytes": 816,
+   "sha256": "0b765bda0755758edce0684b9e47515eb54afb52e947262e8444dcddd6f534b2"
+  },
+  {
+   "path": "examples/lineage_record.jad",
+   "bytes": 430,
+   "sha256": "19cf2202ccc44df6abf701cdf934d37f89c81555964681f4f262840769d7ab8f"
+  },
+  {
+   "path": "examples/model_profile.deepml",
+   "bytes": 261,
+   "sha256": "50b3257014bdbe0bb0cd912767384bc02d4cd9b64bf977db8de9e12c272c5df5"
+  },
+  {
+   "path": "examples/scoped_supervisor.jaa",
+   "bytes": 765,
+   "sha256": "ddc321a38e919167b120676d042657621c0da66a9569153b132d0e95c9a6be99"
+  },
+  {
+   "path": "HANDOFF_RECORDS.csv",
+   "bytes": 4046,
+   "sha256": "d90c5c265064bded7b33aac8c9bd3d6f5aabf35d66bf5b04025dc9bb0c3bb3eb"
+  },
+  {
+   "path": "INTEGRATION_ROUTES.csv",
+   "bytes": 2264,
+   "sha256": "a82d1a20ce558eb5e786cf8e22ab87da548b0b0df340a910d22005673ce23f5c"
+  },
+  {
+   "path": "LANGUAGE_PROFILES.md",
+   "bytes": 2196,
+   "sha256": "ee820591568ffb68aeb13fec7ece4509fb690567a45a3c95a39c1a73b5078192"
+  },
+  {
+   "path": "MANIFEST.sha256",
+   "bytes": 2491,
+   "sha256": "b5885d2fe058d4ebdb7ce9f326a2ce14b3b2618aba14c27eb6ea40f9cbde5882"
+  },
+  {
+   "path": "PROGRAMMES.csv",
+   "bytes": 191556,
+   "sha256": "6027f16c497023127513de8a539995d52181e5fbc21b64c6b2b9cc08d1eb2cb0"
+  },
+  {
+   "path": "README.md",
+   "bytes": 2970,
+   "sha256": "23a1c3e350994911da5d1b9d5d47a669177c3941c6bf9c899fac949ec9b57cc2"
+  },
+  {
+   "path": "RELEASE.json",
+   "bytes": 763,
+   "sha256": "7021b077baa4a811b8b119da2d32fe028dece6f8f11b96bc92f95b42a566513b"
+  },
+  {
+   "path": "schemas/design.schema.json",
+   "bytes": 1247,
+   "sha256": "35c1662c46bbcb7ab44646bac9b2eebaf1f937efe0ce65d5859c6d6efd39c063"
+  },
+  {
+   "path": "schemas/programme.schema.json",
+   "bytes": 864,
+   "sha256": "69834eceb00d7b61c7a78f1bcd669a92cee8e805576acd68fbafc2c1c47e4153"
+  },
+  {
+   "path": "tools/validate_catalog.py",
+   "bytes": 3794,
+   "sha256": "6935f4dc8d73a219fba3b60ef423813aa1cd3d21c8b96350afce176f7014edaf"
+  }
+ ],
+ "roles": {
+  "catalog.html": "the rendered catalogue, hashed as the published artefact",
+  "CHANGELOG.md": "the catalogue changelog, hashed as released",
+  "data/designs.json": "the 145 design rows, read in full; this agent cites one",
+  "data/evidence_map.json": "the 702 programme-to-design rows, read in full; the design rows are copied",
+  "data/handoffs.json": "the 20 handoff records, scored against this design",
+  "data/integration_routes.json": "the 10 routes, filtered by design id",
+  "data/language_profiles.json": "the 8 suite profiles, recorded as comparison material",
+  "data/language_source_inventory.json": "the 29 source inventories, recorded as comparison material",
+  "data/programmes.json": "the 500 programme rows, read in full; the cited ones are copied",
+  "DATA_DICTIONARY.md": "the column dictionary, hashed as released",
+  "DESIGNS.csv": "cross-check of the design row against its CSV export",
+  "EVIDENCE_AND_LIMITS.md": "the catalogue limits statement, hashed as released",
+  "EVIDENCE_MAP.csv": "cross-check of the evidence rows against their CSV export",
+  "examples/default_deny_policy.jasec": "a published language example, hashed",
+  "examples/evaluation_fixture.jap": "a published language example, hashed",
+  "examples/handoff_protocol.jasp": "a published language example, hashed",
+  "examples/lineage_record.jad": "a published language example, hashed",
+  "examples/model_profile.deepml": "a published language example, hashed",
+  "examples/scoped_supervisor.jaa": "a published language example, hashed",
+  "HANDOFF_RECORDS.csv": "cross-check of the handoff rows against their CSV export",
+  "INTEGRATION_ROUTES.csv": "cross-check of the route rows against their CSV export",
+  "LANGUAGE_PROFILES.md": "the language notes, hashed as released",
+  "MANIFEST.sha256": "the release manifest; every catalogue file is checked against it",
+  "PROGRAMMES.csv": "cross-check of the programme rows against their CSV export",
+  "README.md": "the catalogue readme, hashed as released",
+  "RELEASE.json": "the release record: version, date, design and programme counts",
+  "schemas/design.schema.json": "the design schema, hashed",
+  "schemas/programme.schema.json": "the programme schema, hashed",
+  "tools/validate_catalog.py": "the publisher validator, hashed"
+ },
+ "scan": {
+  "designs": 145,
+  "programmes": 500,
+  "evidence": 702,
+  "handoffs": 20,
+  "routes": 10,
+  "language_profiles": 8,
+  "language_sources": 29,
+  "examples": 6,
+  "schemas": 2,
+  "csv": {
+   "DESIGNS.csv": 145,
+   "PROGRAMMES.csv": 500,
+   "EVIDENCE_MAP.csv": 702,
+   "HANDOFF_RECORDS.csv": 20,
+   "INTEGRATION_ROUTES.csv": 10
+  },
+  "csv_agree": true,
+  "catalogue_files": 29,
+  "manifest_lines": 28,
+  "manifest_matched": 28,
+  "manifest_mismatch": []
+ },
+ "selection": {
+  "designs": 1,
+  "programmes": 4,
+  "evidence": 4,
+  "handoffs": 1,
+  "routes": 0,
+  "language_profiles": 0,
+  "examples": 6,
+  "schemas": 2
+ },
+ "method": {
+  "programmes": "every evidence row whose design_id is this design, plus the design evidence_programmes list",
+  "routes": "every route whose producer_consumer_designs carries this design id as a token",
+  "handoffs": "all 20 scored by shared five-letter vocabulary; the best two at score two or above",
+  "languages": "all eight profiles scored by purpose; those at score three or above marked cited",
+  "max_handoff_score": 2
+ },
+ "boundary": "The design is a proposal, not an implementation. The catalogue says so of every row: status proposed_design_not_implemented. The verdicts beside the programmes are archive-reported values; nothing here re-runs a campaign. Every catalogue file was read and hashed, but a citation is not an execution."
+}

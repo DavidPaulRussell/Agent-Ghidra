@@ -1,0 +1,588 @@
+{
+ "schema": "FUTURE.SOURCE_INDEX/1.0",
+ "agent": "UPS-006",
+ "generated_at": "2026-11-28T10:30:48Z",
+ "mirror": {
+  "root": "source/",
+  "files": 20502,
+  "bytes": 211439297
+ },
+ "manifest": {
+  "files_count": 20535,
+  "source_entries": 20502,
+  "source_bytes": 211439297
+ },
+ "corpus_digest": "75699539af5085268b5d2b1a008e2c5b8666a31a1d9d3629325a51375d9b8a75",
+ "digest_recipe": "sha256 over the sorted lines path<TAB>sha256<LF>, one per mirrored file",
+ "extensions": [
+  {
+   "ext": ".java",
+   "files": 15739,
+   "bytes": 103020893
+  },
+  {
+   "ext": ".png",
+   "files": 1196,
+   "bytes": 20296078
+  },
+  {
+   "ext": ".xml",
+   "files": 281,
+   "bytes": 1913893
+  },
+  {
+   "ext": ".manifest",
+   "files": 278,
+   "bytes": 264748
+  },
+  {
+   "ext": ".html",
+   "files": 244,
+   "bytes": 3028998
+  },
+  {
+   "ext": ".sinc",
+   "files": 206,
+   "bytes": 11391510
+  },
+  {
+   "ext": ".gradle",
+   "files": 181,
+   "bytes": 550981
+  },
+  {
+   "ext": ".md",
+   "files": 163,
+   "bytes": 1071850
+  },
+  {
+   "ext": ".slaspec",
+   "files": 152,
+   "bytes": 609664
+  },
+  {
+   "ext": ".py",
+   "files": 146,
+   "bytes": 1699489
+  },
+  {
+   "ext": ".htm",
+   "files": 137,
+   "bytes": 1871326
+  },
+  {
+   "ext": ".cc",
+   "files": 123,
+   "bytes": 5191961
+  },
+  {
+   "ext": ".diff",
+   "files": 123,
+   "bytes": 11624855
+  },
+  {
+   "ext": ".hh",
+   "files": 115,
+   "bytes": 1895310
+  },
+  {
+   "ext": ".cspec",
+   "files": 112,
+   "bytes": 443369
+  },
+  {
+   "ext": ".c",
+   "files": 99,
+   "bytes": 1351835
+  },
+  {
+   "ext": ".txt",
+   "files": 92,
+   "bytes": 1479099
+  },
+  {
+   "ext": ".pspec",
+   "files": 91,
+   "bytes": 1222973
+  },
+  {
+   "ext": ".svg",
+   "files": 90,
+   "bytes": 767166
+  },
+  {
+   "ext": ".gif",
+   "files": 89,
+   "bytes": 48636
+  },
+  {
+   "ext": "(none)",
+   "files": 79,
+   "bytes": 273527
+  },
+  {
+   "ext": ".h",
+   "files": 68,
+   "bytes": 518913
+  },
+  {
+   "ext": ".properties",
+   "files": 62,
+   "bytes": 124070
+  },
+  {
+   "ext": ".ldefs",
+   "files": 54,
+   "bytes": 136269
+  },
+  {
+   "ext": ".idx",
+   "files": 44,
+   "bytes": 163769
+  },
+  {
+   "ext": ".exports",
+   "files": 37,
+   "bytes": 28628518
+  },
+  {
+   "ext": ".sh",
+   "files": 35,
+   "bytes": 99373
+  },
+  {
+   "ext": ".opinion",
+   "files": 33,
+   "bytes": 43579
+  },
+  {
+   "ext": ".bat",
+   "files": 30,
+   "bytes": 64490
+  },
+  {
+   "ext": ".cpp",
+   "files": 25,
+   "bytes": 99656
+  },
+  {
+   "ext": ".ps1",
+   "files": 25,
+   "bytes": 79030
+  },
+  {
+   "ext": ".lang",
+   "files": 24,
+   "bytes": 789725
+  },
+  {
+   "ext": ".trans",
+   "files": 24,
+   "bytes": 8969
+  },
+  {
+   "ext": ".dwarf",
+   "files": 21,
+   "bytes": 18891
+  },
+  {
+   "ext": ".xtend",
+   "files": 21,
+   "bytes": 117166
+  },
+  {
+   "ext": ".test",
+   "files": 19,
+   "bytes": 135234
+  },
+  {
+   "ext": ".xsl",
+   "files": 17,
+   "bytes": 20203
+  },
+  {
+   "ext": ".launch",
+   "files": 15,
+   "bytes": 66383
+  },
+  {
+   "ext": ".gdt",
+   "files": 14,
+   "bytes": 6508213
+  },
+  {
+   "ext": ".prf",
+   "files": 14,
+   "bytes": 55426
+  },
+  {
+   "ext": ".g",
+   "files": 12,
+   "bytes": 104188
+  },
+  {
+   "ext": ".input",
+   "files": 9,
+   "bytes": 1982
+  },
+  {
+   "ext": ".mf",
+   "files": 9,
+   "bytes": 6477
+  },
+  {
+   "ext": ".output",
+   "files": 9,
+   "bytes": 2525
+  },
+  {
+   "ext": ".css",
+   "files": 8,
+   "bytes": 18351
+  },
+  {
+   "ext": ".gitignore",
+   "files": 8,
+   "bytes": 1383
+  },
+  {
+   "ext": ".s",
+   "files": 7,
+   "bytes": 77536
+  },
+  {
+   "ext": ".toml",
+   "files": 7,
+   "bytes": 5761
+  },
+  {
+   "ext": ".tool",
+   "files": 7,
+   "bytes": 284269
+  },
+  {
+   "ext": ".in",
+   "files": 6,
+   "bytes": 149
+  },
+  {
+   "ext": ".typed",
+   "files": 6,
+   "bytes": 0
+  },
+  {
+   "ext": ".gdb",
+   "files": 5,
+   "bytes": 3854
+  },
+  {
+   "ext": ".jar",
+   "files": 5,
+   "bytes": 1191319
+  },
+  {
+   "ext": ".json",
+   "files": 5,
+   "bytes": 83248
+  },
+  {
+   "ext": ".rxg",
+   "files": 5,
+   "bytes": 34605
+  },
+  {
+   "ext": ".y",
+   "files": 5,
+   "bytes": 129414
+  },
+  {
+   "ext": ".hinc",
+   "files": 4,
+   "bytes": 6530
+  },
+  {
+   "ext": ".hints",
+   "files": 4,
+   "bytes": 1214
+  },
+  {
+   "ext": ".dl",
+   "files": 3,
+   "bytes": 33189
+  },
+  {
+   "ext": ".info",
+   "files": 3,
+   "bytes": 2051
+  },
+  {
+   "ext": ".jsh",
+   "files": 3,
+   "bytes": 3381
+  },
+  {
+   "ext": ".yml",
+   "files": 3,
+   "bytes": 3845
+  },
+  {
+   "ext": ".conf",
+   "files": 2,
+   "bytes": 20053
+  },
+  {
+   "ext": ".elf",
+   "files": 2,
+   "bytes": 8204
+  },
+  {
+   "ext": ".filter",
+   "files": 2,
+   "bytes": 4927
+  },
+  {
+   "ext": ".gdis",
+   "files": 2,
+   "bytes": 1943
+  },
+  {
+   "ext": ".gitattributes",
+   "files": 2,
+   "bytes": 1300
+  },
+  {
+   "ext": ".inc",
+   "files": 2,
+   "bytes": 101
+  },
+  {
+   "ext": ".jj",
+   "files": 2,
+   "bytes": 173520
+  },
+  {
+   "ext": ".jpg",
+   "files": 2,
+   "bytes": 3700
+  },
+  {
+   "ext": ".proto",
+   "files": 2,
+   "bytes": 11577
+  },
+  {
+   "ext": ".sln",
+   "files": 2,
+   "bytes": 2091
+  },
+  {
+   "ext": ".template",
+   "files": 2,
+   "bytes": 3709
+  },
+  {
+   "ext": ".cfg",
+   "files": 1,
+   "bytes": 5
+  },
+  {
+   "ext": ".control",
+   "files": 1,
+   "bytes": 211
+  },
+  {
+   "ext": ".cproject",
+   "files": 1,
+   "bytes": 9136
+  },
+  {
+   "ext": ".debuginfod_urls",
+   "files": 1,
+   "bytes": 960
+  },
+  {
+   "ext": ".dockerignore",
+   "files": 1,
+   "bytes": 19
+  },
+  {
+   "ext": ".dtd",
+   "files": 1,
+   "bytes": 14185
+  },
+  {
+   "ext": ".epf",
+   "files": 1,
+   "bytes": 107595
+  },
+  {
+   "ext": ".hs",
+   "files": 1,
+   "bytes": 453
+  },
+  {
+   "ext": ".ico",
+   "files": 1,
+   "bytes": 161100
+  },
+  {
+   "ext": ".idl",
+   "files": 1,
+   "bytes": 48763
+  },
+  {
+   "ext": ".l",
+   "files": 1,
+   "bytes": 22514
+  },
+  {
+   "ext": ".ld",
+   "files": 1,
+   "bytes": 170
+  },
+  {
+   "ext": ".ldefs_v01",
+   "files": 1,
+   "bytes": 867
+  },
+  {
+   "ext": ".lshvector",
+   "files": 1,
+   "bytes": 495
+  },
+  {
+   "ext": ".lua",
+   "files": 1,
+   "bytes": 180
+  },
+  {
+   "ext": ".mwe2",
+   "files": 1,
+   "bytes": 1369
+  },
+  {
+   "ext": ".ord",
+   "files": 1,
+   "bytes": 945
+  },
+  {
+   "ext": ".pdburl",
+   "files": 1,
+   "bytes": 451
+  },
+  {
+   "ext": ".pdf",
+   "files": 1,
+   "bytes": 479066
+  },
+  {
+   "ext": ".processor",
+   "files": 1,
+   "bytes": 58
+  },
+  {
+   "ext": ".pydevproject",
+   "files": 1,
+   "bytes": 642
+  },
+  {
+   "ext": ".rs",
+   "files": 1,
+   "bytes": 24951
+  },
+  {
+   "ext": ".sng",
+   "files": 1,
+   "bytes": 545854
+  },
+  {
+   "ext": ".sql",
+   "files": 1,
+   "bytes": 2813
+  },
+  {
+   "ext": ".target",
+   "files": 1,
+   "bytes": 528
+  },
+  {
+   "ext": ".tex",
+   "files": 1,
+   "bytes": 58985
+  },
+  {
+   "ext": ".vcproj",
+   "files": 1,
+   "bytes": 5087
+  },
+  {
+   "ext": ".vcxproj",
+   "files": 1,
+   "bytes": 6311
+  },
+  {
+   "ext": ".xtext",
+   "files": 1,
+   "bytes": 23150
+  }
+ ],
+ "top_level": [
+  {
+   "name": "Ghidra",
+   "files": 19755,
+   "bytes": 200155091
+  },
+  {
+   "name": "GhidraDocs",
+   "files": 283,
+   "bytes": 6188441
+  },
+  {
+   "name": "GhidraBuild",
+   "files": 221,
+   "bytes": 1376056
+  },
+  {
+   "name": "GPL",
+   "files": 139,
+   "bytes": 3000588
+  },
+  {
+   "name": "licenses",
+   "files": 38,
+   "bytes": 198617
+  },
+  {
+   "name": "gradle",
+   "files": 34,
+   "bytes": 229357
+  },
+  {
+   "name": "(root files)",
+   "files": 15,
+   "bytes": 93801
+  },
+  {
+   "name": "docker",
+   "files": 7,
+   "bytes": 16763
+  },
+  {
+   "name": ".github",
+   "files": 6,
+   "bytes": 5432
+  },
+  {
+   "name": "eclipse",
+   "files": 4,
+   "bytes": 175151
+  }
+ ],
+ "excluded": {
+  "files": 26,
+  "megabytes_declared": 113.2,
+  "basis": "SOURCE_NOTES.md",
+  "verified": false
+ },
+ "boundary": "Metadata only. The sandbox answers for every mirrored file and serves no file content."
+}

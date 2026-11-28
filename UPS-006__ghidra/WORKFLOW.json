@@ -1,0 +1,88 @@
+{
+  "schema": "workflow/1",
+  "repository": "UPS-006",
+  "primary_equation": "E12",
+  "phases": [
+    {
+      "n": 1,
+      "phase": "Frame",
+      "purpose": "Restate the mission of the repository in one paragraph, name the primary mechanism and list what is out of scope.",
+      "inputs": "source manifests, AGENTSPEC objective",
+      "outputs": "FRAME note in the run log",
+      "gate": "mission paragraph agreed by the operator"
+    },
+    {
+      "n": 2,
+      "phase": "Plan",
+      "purpose": "Turn the mission into an ordered set of checks that the source tree can actually answer.",
+      "inputs": "FRAME note, MANIFEST.json",
+      "outputs": "task list bound to evidence paths",
+      "gate": "every task names a file it will be judged against"
+    },
+    {
+      "n": 3,
+      "phase": "Generate",
+      "purpose": "Write or regenerate the artefacts this repository owns: specs, equations, plate, workflow.",
+      "inputs": "task list, equations of the primary rail",
+      "outputs": "updated documents",
+      "gate": "no document cites a path that does not exist"
+    },
+    {
+      "n": 4,
+      "phase": "Ground",
+      "purpose": "Bind every claim to a file in the mirror; mark anything unbound as declared rather than verified.",
+      "inputs": "generated documents, source/ snapshot",
+      "outputs": "claim-to-file index",
+      "gate": "unbound claims are labelled"
+    },
+    {
+      "n": 5,
+      "phase": "Execute",
+      "purpose": "Run the local harness: verify.py, then any scripts the source tree ships.",
+      "inputs": "repository root",
+      "outputs": "run transcript",
+      "gate": "harness exits 0 or the failure is recorded"
+    },
+    {
+      "n": 6,
+      "phase": "Verify",
+      "purpose": "Evaluate the six metrics and the checklist; record the outcome without rounding in its favour.",
+      "inputs": "run transcript, CHECKLIST.json",
+      "outputs": "evaluation record",
+      "gate": "each checklist item carries evidence"
+    },
+    {
+      "n": 7,
+      "phase": "Diagnose",
+      "purpose": "When a check fails, classify the failure as defect, missing evidence or genuine obstruction.",
+      "inputs": "evaluation record",
+      "outputs": "diagnosis entry",
+      "gate": "classification is one of the three, never blank"
+    },
+    {
+      "n": 8,
+      "phase": "Repair",
+      "purpose": "Repair defects inside this repository only, and re-run from Execute.",
+      "inputs": "diagnosis entry",
+      "outputs": "patch and new transcript",
+      "gate": "the same check that failed now passes"
+    },
+    {
+      "n": 9,
+      "phase": "Checkpoint",
+      "purpose": "Write the state of the run into CHANGELOG.md and refresh SHA256SUMS.txt.",
+      "inputs": "all touched files",
+      "outputs": "checkpoint commit record",
+      "gate": "sums verify after the write"
+    },
+    {
+      "n": 10,
+      "phase": "Rotate",
+      "purpose": "Hand the repository back to the operator with its open obstructions listed first.",
+      "inputs": "checkpoint record",
+      "outputs": "handover note",
+      "gate": "obstructions are named before successes"
+    }
+  ],
+  "stop": "T_stop = min(T_complete, T_abstain, T_cancel, T_budget)"
+}

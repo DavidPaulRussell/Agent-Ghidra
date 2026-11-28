@@ -1,0 +1,13 @@
+MSSL/0.3
+unit=UPS-006
+lane=50_UPSTREAM
+mech=E12
+class=T9/D9
+caps=read|emit|scratch|digest
+permit=1
+stop=min(T_complete,T_abstain,T_cancel,T_budget)
+claim=4094495271
+body
+UPS-006 - Ghidra
+Quality space and representation geometry (E12, T9/D9).
+A representation forms a Euclidean quality space exactly when its double-centred distance matrix is positive semidefinite.

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="726" viewBox="0 0 980 726" role="img">
+<title>UPS-006 - Labeling, adjudication and quality improvement agent</title>
+<rect width="980" height="726" fill="#fbfaf7"/>
+<g id="title" font-family="Georgia, serif" fill="#1d1c19">
+<text x="28" y="46" font-size="22">UPS-006  |  M-A12</text>
+<text x="28" y="70" font-size="14" fill="#5c574d">Labeling, adjudication and quality improvement agent  |  agent  |  Data engineering and corpus construction</text>
+</g>
+<g id="design" font-family="Georgia, serif">
+<rect x="28" y="92" width="924" height="76" rx="4" fill="#1d1c19"/>
+<text x="44" y="120" font-size="13" fill="#e9e4d8">DESIGN M-A12   AGENT</text>
+<text x="44" y="146" font-size="15" fill="#fbfaf7">Labeling, adjudication and quality improvement agent</text>
+</g>
+<g id="programmes" font-family="Georgia, serif">
+<text x="28" y="196" font-size="12" fill="#5c574d">PROGRAMMES WHOSE EVIDENCE NAMES THIS DESIGN (4 of 500)</text>
+<rect x="28" y="218" width="924" height="44" rx="3" fill="#ffffff" stroke="#d9d3c4"/>
+<text x="44" y="238" font-size="13" fill="#1d1c19">D00262  complete</text>
+<text x="150" y="238" font-size="12" fill="#3f3a32">Verifiable self-improvement in corpus pipelines — Autodata x autolabel</text>
+<text x="44" y="253" font-size="11" fill="#7a7264">Verifiable self-improvement loops  |  Adversarial pair  |  effect 0.146875</text>
+<rect x="28" y="270" width="924" height="44" rx="3" fill="#ffffff" stroke="#d9d3c4"/>
+<text x="44" y="290" font-size="13" fill="#1d1c19">D00266  complete</text>
+<text x="150" y="290" font-size="12" fill="#3f3a32">Forgetting-resistant lifelong adaptation in corpus pipelines — apple/DCLM-7B-8k x Autoda</text>
+<text x="44" y="305" font-size="11" fill="#7a7264">Lifelong adaptation without forgetting  |  Stack composition  |  effect 0.14921875</text>
+<rect x="28" y="322" width="924" height="44" rx="3" fill="#ffffff" stroke="#d9d3c4"/>
+<text x="44" y="342" font-size="13" fill="#1d1c19">D00267  complete</text>
+<text x="150" y="342" font-size="12" fill="#3f3a32">Co-evolutionary hardening in corpus pipelines — Autodata x autolabel</text>
+<text x="44" y="357" font-size="11" fill="#7a7264">Adversarial co-evolutionary hardening  |  Method transfer  |  effect 0.1421875</text>
+<rect x="28" y="374" width="924" height="44" rx="3" fill="#ffffff" stroke="#d9d3c4"/>
+<text x="44" y="394" font-size="13" fill="#1d1c19">D00272  complete</text>
+<text x="150" y="394" font-size="12" fill="#3f3a32">Sim-to-real transfer contract in corpus pipelines — Autodata x autolabel</text>
+<text x="44" y="409" font-size="11" fill="#7a7264">Simulation-to-reality transfer contracts  |  Cross-collection programme  |  effect 0.140625</text>
+</g>
+<g id="evidence" font-family="Georgia, serif">
+<text x="28" y="436" font-size="12" fill="#5c574d">EVIDENCE: 4 rows of 702 name this design; 0 routes and 1 handoff records were matched.</text>
+</g>
+<g id="handoffs" font-family="Georgia, serif">
+<text x="28" y="462" font-size="12" fill="#5c574d">HANDOFF RECORD</text>
+<text x="28" y="480" font-size="12" fill="#1d1c19">Lifelong adaptation</text>
+<text x="28" y="498" font-size="11" fill="#3f3a32">Held-out prior cohorts meet floors and actual state restoration is exercised.</text>
+</g>
+<g id="boundary" font-family="Georgia, serif">
+<text x="28" y="554" font-size="11" fill="#7a7264">PROPOSAL, NOT IMPLEMENTATION. Catalogue 1.0.0, release e6e96069057739ac4fb552b7130b1878.</text>
+<text x="28" y="572" font-size="11" fill="#7a7264">Every catalogue file read and hashed; verdicts are reported, not re-run.</text>
+</g>
+</svg>

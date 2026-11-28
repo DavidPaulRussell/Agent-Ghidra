@@ -1,0 +1,51 @@
+{
+ "schema": "AGENT.SOURCE_PROBE/1.0",
+ "agent": "UPS-006",
+ "version": "1.5.0",
+ "url": "http://127.0.0.1:18385",
+ "checked_at": "2026-11-28T10:37:39Z",
+ "source": {
+  "status": 200,
+  "files": 20502,
+  "bytes": 211439297,
+  "digest": "75699539af5085268b5d2b1a008e2c5b8666a31a1d9d3629325a51375d9b8a75"
+ },
+ "lookup": {
+  "status": 200,
+  "path": "source/README.md",
+  "bytes": 7205,
+  "sha256": "bc211b0cd68a0a586a07b1cccea28aec99c8aa695d888405fd7ffa4533807a35",
+  "content_served": false,
+  "manifest_sha256": "bc211b0cd68a0a586a07b1cccea28aec99c8aa695d888405fd7ffa4533807a35"
+ },
+ "miss": {
+  "status": 404
+ },
+ "traversal": {
+  "status": 400
+ },
+ "backslash": {
+  "status": 400
+ },
+ "too_large": {
+  "status": 413
+ },
+ "put": {
+  "status": 405
+ },
+ "bad_host": {
+  "status": 403
+ },
+ "not_found": {
+  "status": 404
+ },
+ "head": {
+  "status": 405
+ },
+ "chunked": {
+  "status": 411
+ },
+ "absolute_form": {
+  "status": 400
+ }
+}

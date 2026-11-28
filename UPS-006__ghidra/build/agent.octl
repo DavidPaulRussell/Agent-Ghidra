@@ -1,0 +1,47 @@
+OCTL/1.0
+@unit id=agent.ups-006 version=1.0.0 profile=octl.core caps=read|emit|scratch|digest budget=10000000 out_max=512 termination=budgeted
+@buf id=k size=32
+# UPS-006 - Ghidra. MSSL 0.3 frame, JA-agent permit gate and stop clause, the kappa seal (SHA-256) of the whole control document.
+ID│LANE│OP│OUT│CTRL│IN│ARG│META
+A│frame│LEN│R1│_│in│_│_
+B│frame│FIND│R2│_│in[0]›R1│lit="MSSL/0.3"│note=the header sits at the first octet
+C│frame│CHECK.eq│_│_│R2›#0│code=2;reason="not an MSSL 0.3 control document"│_
+D│gate│FIND│R3│_│in[0]›R1│lit="permit=1"│note=Permit(z,h)=1 arrives from outside
+E│gate│CHECK.lt│_│_│R3›R1│code=1;reason="no external permit in the charter"│_
+F│gate│FIND│R4│_│in[0]›R1│lit="stop="│_
+G│gate│CHECK.lt│_│_│R4›R1│code=1;reason="no stop clause in the charter"│_
+H│gate│FIND│R5│_│in[0]›R1│lit="unit=UPS-006"│note=the charter names the unit it was written for
+I│gate│CHECK.lt│_│_│R5›R1│code=1;reason="this charter belongs to another agent"│_
+J│seal│SHA256│k[0]│_│in[0]›R1│_│note=the kappa seal of the whole document
+K1│body│FIND│R6│_│in[0]›R1│lit="body\n"│note=everything after this line is the body
+K2│body│BEQ│_│@K9│R6›R1│_│note=no body line
+K3│body│ADD.64.trap│R3│_│R6›#5│_│_
+K4│body│SUB.64.trap│R4│_│R1›R3│_│_
+K5│body│CHECK.gt│_│_│R4›#0│code=4;reason="the body is empty"│_
+K6│body│JMP│_│@K7│_│_│_
+K9│body│FAIL│_│_│_│code=4;reason="the charter has no body line"│_
+K7│body│NOP│_│_│_│_│_
+L1│scan│SET.64│R5│_│#0│_│note=offset into the body
+L2│scan│SET.64│R7│_│#255│_│note=floor
+L3│scan│SET.64│R8│_│#0│_│note=ceiling
+L4│scan│BEQ│_│@V1│R5›R4│_│_
+K8│scan│ADD.64.trap│R10│_│R3›R5│_│note=address of the octet
+L5│scan│LD.8│R9│_│in[R10]│_│_
+L6│scan│BGE│_│@L8│R9›R7│_│note=a new floor
+L7│scan│SET.64│R7│_│R9│_│_
+L8│scan│BLE│_│@M0│R9›R8│_│note=a new ceiling
+L9│scan│SET.64│R8│_│R9│_│_
+M0│scan│ADD.64.trap│R5│_│R5›#1│_│_
+M0a│scan│JMP│_│@L4│_│_│_
+V1│emit│PUTS│_│_│_│lit="OK UPS-006 kappa="│_
+V2│emit│PUTXM│_│_│k[0]›#32│_│_
+M1│emit│PUTS│_│_│_│lit=" floor="│_
+M2│emit│PUTDEC│_│_│R7│_│_
+M3│emit│PUTS│_│_│_│lit=" ceiling="│_
+M4│emit│PUTDEC│_│_│R8│_│_
+M5│emit│PUTS│_│_│_│lit=" bytes="│_
+M6│emit│PUTDEC│_│_│R4│_│_
+V9│emit│PUTB│_│_│'\n'│_│_
+W│emit│HALT│_│_│_│_│_
+@end
+@seal sha512:0d25399fdbd3471b7d1e2ce616a6da7df8c8ee6e625a4ab4de2284bb021ed11f697b797d14213536026831b2af9e7c75005f5f6b3d7b53c4b8b9dfa09a9c56ba

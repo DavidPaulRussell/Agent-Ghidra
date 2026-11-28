@@ -1,0 +1,1 @@
+OK UPS-006 kappa=e3826baa52ff6a60d4268343d0e12f762bba4f42a2ef763de0f8a0f7847b288c floor=10 ceiling=121 bytes=196

@@ -1,0 +1,264 @@
+{
+ "schema": "checklist/1",
+ "repository": "UPS-006",
+ "items": [
+  {
+   "id": "C01",
+   "requirement": "README.md present and longer than a stub",
+   "evidence": "README.md",
+   "check": "markdown_min",
+   "value": 800
+  },
+  {
+   "id": "C02",
+   "requirement": "AGENTSPEC.md declares all thirteen tuple entries",
+   "evidence": "AGENTSPEC.md",
+   "check": "contains_all",
+   "value": [
+    "Principal",
+    "Environment",
+    "Observations",
+    "Actions",
+    "Authority",
+    "Objective",
+    "Constraints",
+    "Policy",
+    "Memory",
+    "Update regime",
+    "Oversight",
+    "Stopping rule",
+    "Evaluation protocol"
+   ]
+  },
+  {
+   "id": "C03",
+   "requirement": "AGENTSPEC.json parses and carries thirteen keys",
+   "evidence": "AGENTSPEC.json",
+   "check": "json_keys",
+   "value": 13
+  },
+  {
+   "id": "C04",
+   "requirement": "EQUATIONS.md states the four rails",
+   "evidence": "EQUATIONS.md",
+   "check": "contains_all",
+   "value": [
+    "Rail I",
+    "Rail II",
+    "Rail III",
+    "Rail IV"
+   ]
+  },
+  {
+   "id": "C05",
+   "requirement": "classical image present as vector plate",
+   "evidence": "CLASSICAL_IMAGE.svg",
+   "check": "contains",
+   "value": "<svg"
+  },
+  {
+   "id": "C06",
+   "requirement": "classical image rendered as raster plate",
+   "evidence": "CLASSICAL_IMAGE.png",
+   "check": "bytes_min",
+   "value": 15000
+  },
+  {
+   "id": "C07",
+   "requirement": "source mirror is non-empty and matches MANIFEST.json",
+   "evidence": "source",
+   "check": "mirror_count",
+   "value": 0
+  },
+  {
+   "id": "C08",
+   "requirement": "SHA256SUMS.txt verifies against the files on disk",
+   "evidence": "SHA256SUMS.txt",
+   "check": "sums",
+   "value": 0
+  },
+  {
+   "id": "C09",
+   "requirement": "WORKFLOW.json declares the ten phases",
+   "evidence": "WORKFLOW.json",
+   "check": "workflow_phases",
+   "value": 10
+  },
+  {
+   "id": "C10",
+   "requirement": "verification is offline: no network calls in the harness",
+   "evidence": "verify.py",
+   "check": "no_network",
+   "value": 0
+  },
+  {
+   "id": "C11",
+   "requirement": "the mission is declared in AGENTSPEC.json",
+   "evidence": "AGENTSPEC.json",
+   "check": "json_mission",
+   "value": 0
+  },
+  {
+   "id": "C12",
+   "requirement": "the primary mechanism is one of the twenty-two equations",
+   "evidence": "MANIFEST.json",
+   "check": "primary_known",
+   "value": 0
+  },
+  {
+   "id": "B01",
+   "requirement": "the build is a sealed OCTL unit",
+   "evidence": "build/agent.octl",
+   "check": "bytes_min",
+   "value": 800
+  },
+  {
+   "id": "B02",
+   "requirement": "the build compiles to an OBX1 image",
+   "evidence": "build/agent.obx",
+   "check": "obx_magic",
+   "value": 0
+  },
+  {
+   "id": "B03",
+   "requirement": "the unit ran and delivered output",
+   "evidence": "build/receipt.json",
+   "check": "receipt_ok",
+   "value": 0
+  },
+  {
+   "id": "B04",
+   "requirement": "the source seal is the seal in the receipt",
+   "evidence": "build/agent.octl",
+   "check": "seal_pinned",
+   "value": 0
+  },
+  {
+   "id": "B05",
+   "requirement": "the sandbox binds loopback only",
+   "evidence": "sandbox.py",
+   "check": "loopback_only",
+   "value": 0
+  },
+  {
+   "id": "B06",
+   "requirement": "the agent answered live on 127.0.0.1",
+   "evidence": "build/LIVE.json",
+   "check": "live_ok",
+   "value": 0
+  },
+  {
+   "id": "C13",
+   "requirement": "COMPONENT.json names the finished-future component and its programmes",
+   "evidence": "COMPONENT.json",
+   "check": "component_ok",
+   "value": 0
+  },
+  {
+   "id": "C14",
+   "requirement": "the line-by-line audit of this repository is clean",
+   "evidence": "build/AUDIT.json",
+   "check": "audit_ok",
+   "value": 0
+  },
+  {
+   "id": "C15",
+   "requirement": "the repository declares version 1.5.1 everywhere",
+   "evidence": "MANIFEST.json",
+   "check": "version_ok",
+   "value": "1.5.1"
+  },
+  {
+   "id": "C16",
+   "requirement": "sandbox.py carries the 1.5 ceilings and the source endpoints",
+   "evidence": "sandbox.py",
+   "check": "sandbox_hardened",
+   "value": 0
+  },
+  {
+   "id": "C17",
+   "requirement": "the sealed unit parses as rows under one seal line",
+   "evidence": "build/agent.octl",
+   "check": "unit_rows",
+   "value": 0
+  },
+  {
+   "id": "C18",
+   "requirement": "the changelog records a dated 1.5.1 entry",
+   "evidence": "CHANGELOG.md",
+   "check": "changelog_current",
+   "value": "## 2026-11-29 - 1.5.1"
+  },
+  {
+   "id": "C19",
+   "requirement": "CATALOG.json records the whole catalogue and every row this agent cites",
+   "evidence": "CATALOG.json",
+   "check": "catalog_ok",
+   "value": 0
+  },
+  {
+   "id": "C20",
+   "requirement": "the catalogue scan is complete and its CSV exports agree with the JSON",
+   "evidence": "CATALOG.json",
+   "check": "catalog_scan",
+   "value": 0
+  },
+  {
+   "id": "C21",
+   "requirement": "COMPONENT_GRAPH.svg redraws the design and every cited programme",
+   "evidence": "COMPONENT_GRAPH.svg",
+   "check": "graph_ok",
+   "value": 0
+  },
+  {
+   "id": "C22",
+   "requirement": "RESOURCES.md names the design, its programmes and the redraw",
+   "evidence": "RESOURCES.md",
+   "check": "resources_ok",
+   "value": 0
+  },
+  {
+   "id": "C23",
+   "requirement": "WASH.json binds the subject, inventories the sources and keeps every record planned",
+   "evidence": "WASH.json",
+   "check": "wash_ok",
+   "value": 0
+  },
+  {
+   "id": "C24",
+   "requirement": "the wash registry totals and the selection counts agree",
+   "evidence": "WASH.json",
+   "check": "wash_registry",
+   "value": 0
+  },
+  {
+   "id": "C25",
+   "requirement": "the monograph anchors cite real pages and the plan invariants are recorded",
+   "evidence": "WASH.json",
+   "check": "wash_cites",
+   "value": 0
+  },
+  {
+   "id": "C26",
+   "requirement": "WASH.md and README present the same treatment",
+   "evidence": "WASH.md",
+   "check": "wash_docs",
+   "value": 0
+  },
+  {
+   "id": "C27",
+   "requirement": "the whole mirror is indexed with one digest",
+   "evidence": "build/SOURCE.json",
+   "check": "source_index",
+   "value": 0
+  },
+  {
+   "id": "C28",
+   "requirement": "the live surface answers for the mirror and refuses the rest",
+   "evidence": "build/SOURCE_PROBE.json",
+   "check": "source_probe",
+   "value": 0
+  }
+ ],
+ "version": "1.5.1"
+}

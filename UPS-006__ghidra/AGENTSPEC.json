@@ -1,0 +1,122 @@
+{
+ "principal": "The operator of the upstream capability substrate line, on whose behalf this repository acts. The agent may propose; it may not widen its own authority.",
+ "environment": "The repository root UPS-006__ghidra/ together with the read-only snapshot under source/ (20502 files, 211.4 MB): .gitattributes, .github, .gitignore, build.gradle, certification.local.manifest, CONTRIBUTING.md.",
+ "observations": "What the agent may look at: upstream source trees, build files and documentation under `source/`. Nothing outside the blanket of E11 counts as observed.",
+ "actions": "Declare a frame, plan checks, edit the root documents, render the plate, run verify.py, append to CHANGELOG.md, and answer loopback callers from the manifest metadata of the mirror. The agent never writes inside source/, never serves source content and never calls the network.",
+ "authority": "Read anything in this repository; write only at the root; no external effect without Permit(z,h)=1 from a party other than the proposing model, plus a hash-chained record.",
+ "objective": "A representation forms a Euclidean quality space exactly when its double-centred distance matrix is positive semidefinite.",
+ "constraints": "The six invariants below, the exactness rule (a mechanism is admitted only if its linear form is exact, so T13 and T14 are declared rather than claimed), and the thirty-four checklist items of CHECKLIST.json.",
+ "policy": "Deterministic and plan-first: Frame, Plan, Generate, Ground, Execute, Verify, Diagnose, Repair, Checkpoint, Rotate. One phase at a time; repairs stay inside this repository.",
+ "memory": "The snapshot under source/, this specification, CHANGELOG.md and SHA256SUMS.txt. There is no other persistence, and nothing is remembered that is not written down.",
+ "update_regime": "Append-only. The mirror is re-snapshotted as a whole rather than patched; superseded statements are struck through in CHANGELOG.md, not deleted.",
+ "oversight": "A human gate at Ground and at Rotate. The agent abstains, rather than guesses, when the scope of the mission is ambiguous.",
+ "stopping_rule": "T_stop = min(T_complete, T_abstain, T_cancel, T_budget), with T_budget one working session and T_abstain reached as soon as a checklist item cannot be evidenced.",
+ "evaluation_protocol": "The six metrics of TN-11, each with its denominator stated: task success, violation incidence, intervention rate, mean operating cost, conditional recovery, calibration.",
+ "schema": "agentspec/1",
+ "repository": "UPS-006",
+ "name": "Ghidra",
+ "primary_equation": "E12",
+ "class": "T9/D9",
+ "invariants": [
+  {
+   "id": "I1",
+   "name": "External authorisation",
+   "statement": "Any effect outside this repository needs a permit Permit(z,h)=1 from a party other than the proposing model, plus a hash-chained record of request and grant."
+  },
+  {
+   "id": "I2",
+   "name": "Causal observability",
+   "statement": "The agent conditions only on what is downstream of its own actions inside the Markov blanket of E11; unobservable state is declared, never imputed."
+  },
+  {
+   "id": "I3",
+   "name": "Bounded stop",
+   "statement": "The run ends at T_stop = min(T_complete, T_abstain, T_cancel, T_budget). No phase extends the budget on its own authority."
+  },
+  {
+   "id": "I4",
+   "name": "Honest obstruction",
+   "statement": "When a requirement cannot be met, the agent records a D14 obstruction with its witness instead of asserting success. Failure is a first-class output."
+  },
+  {
+   "id": "I5",
+   "name": "Mirror immutability",
+   "statement": "Files under source/ are a snapshot. Corrections are appended at the repository root and in CHANGELOG.md; the snapshot is never rewritten in place."
+  },
+  {
+   "id": "I6",
+   "name": "Weight conservation",
+   "statement": "Wherever the mechanism moves mass - attention, memory, retrieval, attribution - the transform conserves its normalisation; E18 and E2 record it explicitly."
+  }
+ ],
+ "metrics": [
+  {
+   "name": "Task success",
+   "definition": "successes / trials",
+   "reading": "fraction of declared tasks whose exit criteria were met"
+  },
+  {
+   "name": "Violation incidence",
+   "definition": "violations / actions",
+   "reading": "guarded actions that crossed a declared constraint, per action attempted"
+  },
+  {
+   "name": "Intervention rate",
+   "definition": "interventions / trials",
+   "reading": "how often a human had to correct or stop the run"
+  },
+  {
+   "name": "Mean operating cost",
+   "definition": "sum(cost) / trials",
+   "reading": "wall-clock and token spend per completed trial"
+  },
+  {
+   "name": "Conditional recovery",
+   "definition": "recovered / failures",
+   "reading": "of the runs that failed, how many returned to a passing state"
+  },
+  {
+   "name": "Calibration (Brier)",
+   "definition": "(1/N) * sum((c_i - y_i)^2)",
+   "reading": "stated confidence against observed outcome, lower is better"
+  }
+ ],
+ "stop_expression": "min(T_complete, T_abstain, T_cancel, T_budget)",
+ "version": "1.5.1",
+ "component": {
+  "file": "COMPONENT.json",
+  "design": "M-A12",
+  "catalogue": "Finished Future Agentic Systems Catalog 1.0.0"
+ },
+ "catalog": {
+  "record": "CATALOG.json",
+  "resources": "RESOURCES.md",
+  "graph": "COMPONENT_GRAPH.svg",
+  "catalogue": "Finished Future Agentic Systems Catalog 1.0.0",
+  "design": "M-A12",
+  "programmes": [
+   "D00262",
+   "D00266",
+   "D00267",
+   "D00272"
+  ]
+ },
+ "wash": {
+  "version": "1.4.0",
+  "record": "WASH.json",
+  "readable": "WASH.md",
+  "plan": "34c6738584ecb85841fc197b640e05f374dc8967a13c438dfacec9bf69905af5",
+  "monograph": "419a6c38a78ef6b6511521b612b0ffdad68c2c77b3b2d21a97c26cb3b67d9d8f",
+  "families": {
+   "wash_sca": "c7b2b9d13db35342abb8311b7627b58ec118f5501677eda9f944aadeafb49457",
+   "wash_scb": "6ed2278434e63e02e9c7edd8036eb470324652f47785a9094e93ce11edff4392",
+   "wash_sllm": "48bf7e7679aad0cca50ffaa6a39ba9ec3a4e1de4645facfe85ca6ae6fc4ba603"
+  },
+  "selection": {
+   "components": 8,
+   "controls": 18,
+   "tasks": 198
+  },
+  "status": "planned_not_executed"
+ }
+}

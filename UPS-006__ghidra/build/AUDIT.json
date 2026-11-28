@@ -1,0 +1,377 @@
+{
+ "schema": "AGENT.AUDIT/1.0",
+ "agent": "UPS-006",
+ "version": "1.5.0",
+ "audited_at": "2026-11-28T10:49:07Z",
+ "method": "every file outside source/ opened, decoded, parsed and hashed; links resolved; python compiled; octl rows counted",
+ "files": [
+  {
+   "path": "AGENTSPEC.json",
+   "bytes": 6032,
+   "lines": 122,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "AGENTSPEC.md",
+   "bytes": 5481,
+   "lines": 64,
+   "kind": ".md",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "build/agent.obx",
+   "bytes": 1271,
+   "lines": 0,
+   "kind": ".obx",
+   "parsed": true,
+   "note": "binary, hashed only"
+  },
+  {
+   "path": "build/agent.octl",
+   "bytes": 2922,
+   "lines": 47,
+   "kind": ".octl",
+   "parsed": true,
+   "note": "41 rows",
+   "octl_rows": 41
+  },
+  {
+   "path": "build/AUDIT.json",
+   "bytes": 6431,
+   "lines": 377,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "build/charter.txt",
+   "bytes": 366,
+   "lines": 13,
+   "kind": ".txt",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "build/charter_refused.txt",
+   "bytes": 366,
+   "lines": 13,
+   "kind": ".txt",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "build/LIVE.json",
+   "bytes": 4514,
+   "lines": 152,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "build/output.txt",
+   "bytes": 113,
+   "lines": 1,
+   "kind": ".txt",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "build/receipt.json",
+   "bytes": 1122,
+   "lines": 1,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "build/RUN.txt",
+   "bytes": 707,
+   "lines": 5,
+   "kind": ".txt",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "build/SOURCE.json",
+   "bytes": 7702,
+   "lines": 588,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "build/SOURCE_PROBE.json",
+   "bytes": 929,
+   "lines": 51,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "BUILD.md",
+   "bytes": 7857,
+   "lines": 135,
+   "kind": ".md",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "CATALOG.json",
+   "bytes": 25645,
+   "lines": 691,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "CHANGELOG.md",
+   "bytes": 5646,
+   "lines": 92,
+   "kind": ".md",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "CHECKLIST.json",
+   "bytes": 6212,
+   "lines": 264,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "CLASSICAL_IMAGE.png",
+   "bytes": 182711,
+   "lines": 0,
+   "kind": ".png",
+   "parsed": true,
+   "note": "binary, hashed only"
+  },
+  {
+   "path": "CLASSICAL_IMAGE.svg",
+   "bytes": 8083,
+   "lines": 94,
+   "kind": ".svg",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "COMPONENT.json",
+   "bytes": 2949,
+   "lines": 55,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "COMPONENT_GRAPH.svg",
+   "bytes": 3652,
+   "lines": 45,
+   "kind": ".svg",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "EQUATIONS.md",
+   "bytes": 4268,
+   "lines": 85,
+   "kind": ".md",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "HARDENING.md",
+   "bytes": 4449,
+   "lines": 84,
+   "kind": ".md",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "MANIFEST.json",
+   "bytes": 4429376,
+   "lines": 102900,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "octl_home.txt",
+   "bytes": 66,
+   "lines": 1,
+   "kind": ".txt",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "README.md",
+   "bytes": 12357,
+   "lines": 198,
+   "kind": ".md",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "RESOURCES.md",
+   "bytes": 4042,
+   "lines": 66,
+   "kind": ".md",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "sandbox.py",
+   "bytes": 15682,
+   "lines": 370,
+   "kind": ".py",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "sandbox_client.py",
+   "bytes": 3017,
+   "lines": 83,
+   "kind": ".py",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "SHA256SUMS.txt",
+   "bytes": 3293492,
+   "lines": 20536,
+   "kind": ".txt",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "SOURCE_NOTES.md",
+   "bytes": 2005,
+   "lines": 45,
+   "kind": ".md",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "verify.py",
+   "bytes": 24400,
+   "lines": 515,
+   "kind": ".py",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "WASH.json",
+   "bytes": 35612,
+   "lines": 1017,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "WASH.md",
+   "bytes": 6814,
+   "lines": 89,
+   "kind": ".md",
+   "parsed": true,
+   "note": ""
+  },
+  {
+   "path": "WORKFLOW.json",
+   "bytes": 3196,
+   "lines": 88,
+   "kind": ".json",
+   "parsed": true,
+   "note": ""
+  }
+ ],
+ "self_excluded": [
+  "build/AUDIT.json"
+ ],
+ "findings": [
+  {
+   "path": "EQUATIONS.md",
+   "line": 0,
+   "severity": "warn",
+   "message": "link target not found: ../../EQUATIONS_INDEX.md",
+   "fix": "reported"
+  }
+ ],
+ "summary": {
+  "files": 35,
+  "lines": 128887,
+  "json": 12,
+  "csv": 0,
+  "python": 3,
+  "markdown": 9,
+  "octl_rows": 41,
+  "findings": 1,
+  "fixed": 0,
+  "errors": 0,
+  "warnings": 1
+ },
+ "source_index": {
+  "record": "build/SOURCE.json",
+  "files": 20502,
+  "bytes": 211439297,
+  "corpus_digest": "75699539af5085268b5d2b1a008e2c5b8666a31a1d9d3629325a51375d9b8a75",
+  "serves": "metadata only; no file content"
+ },
+ "wash": {
+  "record": "WASH.json",
+  "plan": "34c6738584ecb85841fc197b640e05f374dc8967a13c438dfacec9bf69905af5",
+  "monograph": "419a6c38a78ef6b6511521b612b0ffdad68c2c77b3b2d21a97c26cb3b67d9d8f",
+  "selection": {
+   "components_total": 472,
+   "components_selected": 8,
+   "controls_total": 28300,
+   "controls_selected": 18,
+   "tasks_total": 298600,
+   "tasks_selected": 198,
+   "note": "a candidate selection is a starting worklist, not proof of applicability coverage"
+  },
+  "records": 20
+ },
+ "live": {
+  "ok": true,
+  "url": "http://127.0.0.1:18385",
+  "call": "build/LIVE.json",
+  "boundaries": [
+   {
+    "call": "body above 64 KiB",
+    "status": 413
+   },
+   {
+    "call": "PUT /run",
+    "status": 405
+   },
+   {
+    "call": "Host: example.com",
+    "status": 403
+   },
+   {
+    "call": "GET /nope",
+    "status": 404
+   },
+   {
+    "call": "HEAD /health",
+    "status": 405
+   },
+   {
+    "call": "chunked /run",
+    "status": 411
+   },
+   {
+    "call": "absolute-form target",
+    "status": 400
+   },
+   {
+    "call": "/source/../",
+    "status": 400
+   }
+  ]
+ },
+ "status": "clean"
+}

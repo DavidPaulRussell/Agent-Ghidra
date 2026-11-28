@@ -1,0 +1,55 @@
+{
+ "schema": "FUTURE.COMPONENT/1.0",
+ "agent": "UPS-006",
+ "catalogue": {
+  "name": "Finished Future Agentic Systems Catalog",
+  "version": "1.0.0",
+  "release_sha256": "e6e96069057739ac4fb552b7130b1878594c2f217d1e771980932969e6454a8b",
+  "designs": 145,
+  "programmes": 500
+ },
+ "design": {
+  "id": "M-A12",
+  "type": "agent",
+  "family": "M",
+  "name": "Labeling, adjudication and quality improvement agent",
+  "domain": "Data engineering and corpus construction",
+  "status": "proposed_design_not_implemented",
+  "page": 26,
+  "description": "Composition. Wrap Autodata- and autolabel-shaped components with an independently frozen adjudication rubric. Select examples for review using calibration and per-slice coverage. Attach quality proposals to staged manifest changes, and use real representative corpora to qualify material changes in acceptance or labeling behavior. Handoff and qualification. LabelDecision includes task schema, labeler and prompt digests, evidence spans, model confidence, abstention reason, and adjudication state. Preserve original values through every edit and prohibit self-approval of proposed rubric changes. Compare annotator agreement, adjudicated accuracy, calibration and retention by data slice. Track handoffs for contested labels and include independently labeled target data in transfer evaluation. Basis. D00262, D00266, D00267, D00272.",
+  "description_sha256": "7b9b74b05411c43b56b53271f41da3e4256069057152dc7aedf32b452d822b78"
+ },
+ "programmes": [
+  {
+   "id": "D00262",
+   "title": "Verifiable self-improvement in corpus pipelines - Autodata x autolabel",
+   "domain": "Data engineering and corpus construction",
+   "verdict": "complete",
+   "axis": "Verifiable self-improvement loops",
+   "archetype": "Adversarial pair"
+  },
+  {
+   "id": "D00266",
+   "title": "Forgetting-resistant lifelong adaptation in corpus pipelines - apple/DCLM-7B-8k x Autodata",
+   "domain": "Data engineering and corpus construction",
+   "verdict": "complete",
+   "axis": "Lifelong adaptation without forgetting",
+   "archetype": "Stack composition"
+  },
+  {
+   "id": "D00267",
+   "title": "Co-evolutionary hardening in corpus pipelines - Autodata x autolabel",
+   "domain": "Data engineering and corpus construction",
+   "verdict": "complete",
+   "axis": "Adversarial co-evolutionary hardening",
+   "archetype": "Method transfer"
+  }
+ ],
+ "practices": [
+  "permit before effect: the unit reads permit=1 and refuses anything else",
+  "a declared stopping rule: stop=min(T_complete,T_abstain,T_cancel,T_budget)",
+  "a receipt for every run: input, output and state digests",
+  "a refusal that is an answer: REFUSED with a code, a row and a reason"
+ ],
+ "boundary": "The design is a proposal from the catalogue, not an implemented system: this repository cites it as the component it carries and executes none of it. The archive verdicts beside the programmes are reported values, not results re-run or re-verified here."
+}

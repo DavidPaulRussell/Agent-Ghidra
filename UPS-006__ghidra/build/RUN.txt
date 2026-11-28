@@ -1,0 +1,5 @@
+seal   sha512:0d25399fdbd3471b7d1e2ce616a6da7df8c8ee6e625a4ab4de2284bb021ed11f697b797d14213536026831b2af9e7c75005f5f6b3d7b53c4b8b9dfa09a9c56ba
+check  ok=True rows=40 termination=budgeted seal=sha512:0d25399fdbd3471b7d1e2ce616a6da7df8c8ee6e625a4ab4de2284bb021ed11f697b797d14213536026831b2af9e7c75005f5f6b3d7b53c4b8b9dfa09a9c56ba
+build  bytes=1271 obx_sha512=3dd1cfbad5fb541862aa9e8989dbefa969321ad3bcb80b89509946a088f4e38211ad39b5344378d8758449432971e940a622c25d5d0cf36d72536bcd272888cd
+run    exit=0 status=OK steps=3682 out=OK UPS-006 kappa=e3826baa52ff6a60d4268343d0e12f762bba4f42a2ef763de0f8a0f7847b288c floor=10 ceiling=121 bytes=196
+live   url=http://127.0.0.1:18385 health=live run=OK refused=REFUSED
