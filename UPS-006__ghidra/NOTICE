@@ -1,0 +1,38 @@
+UPS-006 - Ghidra 1.5.1
+COPYRIGHT (C) 2026 RUSSELL PHILIP SMITHSON
+SPDX-License-Identifier: GPL-3.0-only (every file outside source/)
+
+Everything in this folder outside source/ is licensed under the GNU General
+Public License, version 3 only. The full license text is in LICENSE; the
+copyright statement is in COPYRIGHT.
+
+Covered
+-------
+- the agent specification: AGENTSPEC.md and AGENTSPEC.json;
+- EQUATIONS.md, CLASSICAL_IMAGE.svg, CLASSICAL_IMAGE.png and
+  COMPONENT_GRAPH.svg;
+- WORKFLOW.json, CHECKLIST.json, MANIFEST.json, SHA256SUMS.txt,
+  COMPONENT.json, CATALOG.json, WASH.json and octl_home.txt;
+- README.md, CHANGELOG.md, BUILD.md, HARDENING.md, RESOURCES.md,
+  SOURCE_NOTES.md and WASH.md;
+- build/: the sealed OCTL/1.0 unit, its OBX1 image, its receipt and the
+  live-run evidence;
+- sandbox.py, sandbox_client.py and verify.py.
+
+Not covered: source/
+--------------------
+source/ is a snapshot of Ghidra, a product of the National Security Agency,
+copied from ghidra-master on 2026-11-27 without edits; 26 binary or oversize
+files were left out (see SOURCE_NOTES.md). It is redistributed under the
+Apache License 2.0: source/LICENSE and source/NOTICE apply, source/licenses/
+holds the licenses of bundled third-party components, and the components in
+source/GPL/ keep their own licenses, listed in source/GPL/licenses/. Nothing
+here claims copyright in that code.
+
+Records
+-------
+LICENSE, NOTICE and COPYRIGHT were added on 2026-11-28, after the 1.5.1
+records were sealed. They are deliberately not listed in SHA256SUMS.txt or
+MANIFEST.json. Those two files stay byte-for-byte unchanged because
+atari-ghidra-agent pins their hashes as evidence. verify.py still passes all
+34 checks.

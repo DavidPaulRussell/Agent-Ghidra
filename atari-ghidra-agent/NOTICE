@@ -1,0 +1,32 @@
+atari-ghidra-agent 1.2.0 - Atari / OCTL Ghidra bridge
+COPYRIGHT (C) 2026 RUSSELL PHILIP SMITHSON
+SPDX-License-Identifier: GPL-3.0-only
+
+This package is licensed under the GNU General Public License, version 3 only.
+The full license text is in LICENSE; the copyright statement is in COPYRIGHT.
+
+Covered
+-------
+Every file in this folder:
+- the 6502 Atari client, atari/agent.asm, and its build, atari/GHIDRA.OBX;
+- the host service and mailbox bridge: host.py, atari/bridge.py and
+  atari/export_report.py;
+- the Ghidra report script, ghidra_scripts/AgentReport.java;
+- the sealed OCTL dispatch gate, octl/gate.octl, and its image, octl/gate.obx1;
+- the Cartwheels chain output in wheel/;
+- the tests in tests/ and the wash records in wash/ to wash6/;
+- verify.py, CHECKLIST.json, SHA256SUMS.txt, README.md, CHANGELOG.md and
+  AUDIT.md.
+
+Not included, and not covered
+-----------------------------
+This package refers to, but does not contain, Ghidra, a Java runtime, Python,
+the OCTL 1.0.1 package, the OCTL Runtime, Cartwheels and the optional Ollama
+model server. Each keeps its own terms. Ghidra is a product of the National
+Security Agency, released under the Apache License 2.0.
+
+Records
+-------
+LICENSE, NOTICE and COPYRIGHT were added to the 1.2.0 release on 2026-11-28.
+They are listed in SHA256SUMS.txt, so verify.py checks them with every other
+file.

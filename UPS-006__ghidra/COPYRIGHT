@@ -1,0 +1,20 @@
+UPS-006 - Ghidra 1.5.1
+COPYRIGHT (C) 2026 RUSSELL PHILIP SMITHSON
+
+This statement covers every file in this folder outside source/.
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, version 3 of the License only (GPL-3.0-only).
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program, in the file LICENSE. If not, see <https://www.gnu.org/licenses/>.
+
+source/ is a snapshot of Ghidra and is not covered by this statement. It stays
+under the Apache License 2.0 and the terms of its bundled components; see
+NOTICE. Copyright in other third-party material remains with its respective
+holders.

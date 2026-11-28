@@ -1,6 +1,7 @@
 # Agent-Ghidra
 
-Two packages, each committed exactly as shipped in its release zip.
+Two packages, each committed as shipped in its release zip, plus a GPL-3.0 `LICENSE`,
+`NOTICE` and `COPYRIGHT` in each folder.
 
 | folder | release | what it is |
 |---|---|---|
@@ -17,8 +18,12 @@ On Windows, clone with LF checkout so the snapshot matches its hashes:
 
     git clone -c core.autocrlf=false -c core.eol=lf https://github.com/DavidPaulRussell/Agent-Ghidra
 
-## Ghidra licence
+## License
 
-`UPS-006__ghidra/source/` is a snapshot of Ghidra and keeps Ghidra's own `LICENSE`
-(Apache License 2.0) and `NOTICE`; `source/licenses/` and `source/GPL/` cover the
-bundled third-party and GPL components.
+Both packages are COPYRIGHT (C) 2026 RUSSELL PHILIP SMITHSON and licensed under the
+GNU General Public License, version 3 only (GPL-3.0-only). Each folder has its own
+`LICENSE` (the GPL-3.0 text), `NOTICE` and `COPYRIGHT`.
+
+The exception is `UPS-006__ghidra/source/`: it is a snapshot of Ghidra and keeps
+Ghidra's own `LICENSE` (Apache License 2.0) and `NOTICE`; `source/licenses/` and
+`source/GPL/` cover the bundled third-party and GPL components.
