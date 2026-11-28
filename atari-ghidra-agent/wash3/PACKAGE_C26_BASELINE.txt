@@ -1,0 +1,7 @@
+PACKAGE BASELINE — C26 C26 Request Router
+
+package : C:\Users\russe\OneDrive\Desktop\wash3\C26_RequestRouter_1.0.0.zip
+source  : C26_RequestRouter_1.0.0/spec/controls.json
+controls: 17, tasks: 204
+baseline: see the series stage entry; not reproduced in this pass.
+subject : atari-ghidra-agent 1.1.0

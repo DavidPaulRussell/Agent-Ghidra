@@ -1,0 +1,7 @@
+PACKAGE BASELINE — SSC-113 SSC-113 Tool-Observation Interface
+
+release : C:\Users\russe\OneDrive\Desktop\wash6\Synthetic_Sentience_205_Component_Master_Prompts_Workflows_v3.0.1.zip
+source  : 113_Tool-Observation_Interface.md
+selected: 18 controls, 180 tasks
+baseline: none — prompt package; the component text is authoritative at the anchor.
+subject : atari-ghidra-agent 1.1.0

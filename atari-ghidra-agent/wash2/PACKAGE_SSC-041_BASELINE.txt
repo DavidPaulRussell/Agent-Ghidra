@@ -1,0 +1,11 @@
+PACKAGE BASELINE — SSC-041 SSC-041 Invariant Relationship Detector
+
+package        : C:\Users\russe\OneDrive\Desktop\wash2\SSC-041__Invariant_Relationship_Detector_candidate_v1.0.0.zip
+source inside  : SSC-041__Invariant_Relationship_Detector_candidate_v1.0.0/source/041_Invariant_Relationship_Detector.md.xz
+selected       : 18 controls, 180 tasks
+baseline       : python run.py --verify ; python -m unittest discover -s tests -t .
+shipped status : tests: 47/47 passed; checks: {'PASS': 18, 'FAIL': 0, 'NOT_PROVIDED': 1, 'NOT_RUN': 0}; dispositions: 1000 written; recommended PASS 1000, recommended FAIL 0; closure: **0**. Closure state: **BLOCKED on every task** (phase 9 needs an independent human reviewer; phase 10 needs the named authority; RACI has 8 UNASSIGNED roles)
+reproduced     : no — the package was not extracted in this pass; the shipped status is
+                 quoted, and the comparison must be made when the baseline is run.
+
+subject        : atari-ghidra-agent 1.1.0

@@ -1,0 +1,65 @@
+{
+ "carry": {
+  "algo": "sha256",
+  "runtime": [
+   "chain"
+  ]
+ },
+ "chain": [
+  "chain"
+ ],
+ "credit": "Copyright (C) 2026 RUSSELL PHILIP SMITHSON <russellsmithson77@outlook.com>",
+ "engine": "pinwheel",
+ "engine_version": "1.0.0",
+ "files": [
+  {
+   "file": "cwagent/__init__.py",
+   "lang": "python",
+   "pins": {
+    "algo": "sha256",
+    "idem_fields": []
+   },
+   "sha256": "eeacd30a38bad112a8614bdb5f77ce3681d7f0d58767ee152a1f52d641443588",
+   "version": "1.0.0",
+   "wheel": "chain",
+   "wheel_sha256": "719106e127c1300f81328e021638909f4c8a65d5db0ddf3dd822a5fdde466de7"
+  },
+  {
+   "file": "cwagent/chain.py",
+   "lang": "python",
+   "pins": {
+    "algo": "sha256",
+    "idem_fields": []
+   },
+   "sha256": "c5e29254e09821dbeaf4e4b6485051442415af6ecee66a9badf5fa6d2913f950",
+   "version": "1.0.0",
+   "wheel": "chain",
+   "wheel_sha256": "719106e127c1300f81328e021638909f4c8a65d5db0ddf3dd822a5fdde466de7"
+  },
+  {
+   "file": "tests/__init__.py",
+   "lang": "python",
+   "pins": {
+    "algo": "sha256",
+    "idem_fields": []
+   },
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "version": "1.0.0",
+   "wheel": "chain",
+   "wheel_sha256": "719106e127c1300f81328e021638909f4c8a65d5db0ddf3dd822a5fdde466de7"
+  },
+  {
+   "file": "tests/test_chain.py",
+   "lang": "python",
+   "pins": {
+    "algo": "sha256",
+    "idem_fields": []
+   },
+   "sha256": "4e16028f065adafb506ed861d92d4ceea5dddc429240706469ffe1016447ed21",
+   "version": "1.0.0",
+   "wheel": "chain",
+   "wheel_sha256": "719106e127c1300f81328e021638909f4c8a65d5db0ddf3dd822a5fdde466de7"
+  }
+ ],
+ "package_sha256": "4f91650deb938c3d9261f9c794947d5b500f2dbdae23bb88222056c0036f6196"
+}

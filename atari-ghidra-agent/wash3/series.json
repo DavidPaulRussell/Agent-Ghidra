@@ -1,0 +1,920 @@
+[
+ {
+  "stage": 1,
+  "name": "SCA-53 Neural Semantic Parser",
+  "code": "SCA-53",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash3\\53_Neural_Semantic_Parser.md",
+  "source": "53_Neural_Semantic_Parser.md (items are ",
+  "controls": [
+   {
+    "id": "SCA53-CTRL-001",
+    "title": "Create a formally approved component charter defining mission, non-goals, owners, decision rights, accountable\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:001.01 \u2026 53:001.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-002",
+    "title": "Define measurable functional requirements that map directly to the component objective and separate mandatory \u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:002.01 \u2026 53:002.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-003",
+    "title": "Document explicit non-functional requirements for latency, throughput, availability, determinism, reproducibil\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:003.01 \u2026 53:003.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-004",
+    "title": "Create a requirements-traceability matrix connecting each requirement to architecture elements, tests, metrics\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:004.01 \u2026 53:004.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-005",
+    "title": "Establish normative terminology and a component-specific data dictionary so state names, confidence semantics,\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:005.01 \u2026 53:005.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-007",
+    "title": "Define prohibited behaviors and out-of-scope interpretations, including an explicit rule that passing this che\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:007.01 \u2026 53:007.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-008",
+    "title": "Assign a maturity level for every requirement\u2014research prototype, experimental, validated, production-eligible\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:008.01 \u2026 53:008.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-009",
+    "title": "Establish change-control policy requiring design review, risk review, regression evidence, provenance of chang\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:009.01 \u2026 53:009.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-010",
+    "title": "Maintain a component risk register covering technical, epistemic, human-factors, security, privacy, safety, op\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:010.01 \u2026 53:010.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-013",
+    "title": "Specify a typed output contract for all outputs, including semantic meaning, confidence/calibration semantics,\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:013.01 \u2026 53:013.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-014",
+    "title": "Define error contracts that distinguish invalid input, unavailable dependency, timeout, uncertainty, contradic\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:014.01 \u2026 53:014.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-026",
+    "title": "Implement uncertainty representation appropriate to the component\u2014probabilities, distributions, intervals, set\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:026.01 \u2026 53:026.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-032",
+    "title": "Define objective functions, utility functions, loss functions, scoring functions, thresholds, priors, constrai\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:032.01 \u2026 53:032.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-040",
+    "title": "Document known mechanism failure modes, including degenerate equilibria, oscillation, mode collapse, self-rein\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:040.01 \u2026 53:040.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-050",
+    "title": "Run fault-injection and chaos experiments in isolated environments and maintain evidence that specified contai\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:050.01 \u2026 53:050.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-051",
+    "title": "Perform a component-specific threat model covering prompt injection, data poisoning, model extraction, state t\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:051.01 \u2026 53:051.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-088",
+    "title": "Schedule periodic re-validation against current evaluation suites, known failure modes, updated threat models,\u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:088.01 \u2026 53:088.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA53-CTRL-100",
+    "title": "Require final release sign-off to certify only what the evidence supports: component functionality, indicator \u2026",
+    "domain": "Neuro-Symbolic",
+    "range": "53:100.01 \u2026 53:100.12 (12 tasks, in order)  "
+   }
+  ]
+ },
+ {
+  "stage": 2,
+  "name": "SCA-58 Truth and Provenance Tracking System",
+  "code": "SCA-58",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash3\\58_Truth_and_Provenance_Tracking_System.md",
+  "source": "58_Truth_and_Provenance_Tracking_System.md (items are ",
+  "controls": [
+   {
+    "id": "SCA58-CTRL-001",
+    "title": "Create a formally approved component charter defining mission, non-goals, owners, decision rights, accountable\u2026",
+    "domain": "Verification",
+    "range": "58:001.01 \u2026 58:001.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-002",
+    "title": "Define measurable functional requirements that map directly to the component objective and separate mandatory \u2026",
+    "domain": "Verification",
+    "range": "58:002.01 \u2026 58:002.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-003",
+    "title": "Document explicit non-functional requirements for latency, throughput, availability, determinism, reproducibil\u2026",
+    "domain": "Verification",
+    "range": "58:003.01 \u2026 58:003.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-004",
+    "title": "Create a requirements-traceability matrix connecting each requirement to architecture elements, tests, metrics\u2026",
+    "domain": "Verification",
+    "range": "58:004.01 \u2026 58:004.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-005",
+    "title": "Establish normative terminology and a component-specific data dictionary so state names, confidence semantics,\u2026",
+    "domain": "Verification",
+    "range": "58:005.01 \u2026 58:005.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-007",
+    "title": "Define prohibited behaviors and out-of-scope interpretations, including an explicit rule that passing this che\u2026",
+    "domain": "Verification",
+    "range": "58:007.01 \u2026 58:007.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-008",
+    "title": "Assign a maturity level for every requirement\u2014research prototype, experimental, validated, production-eligible\u2026",
+    "domain": "Verification",
+    "range": "58:008.01 \u2026 58:008.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-009",
+    "title": "Establish change-control policy requiring design review, risk review, regression evidence, provenance of chang\u2026",
+    "domain": "Verification",
+    "range": "58:009.01 \u2026 58:009.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-010",
+    "title": "Maintain a component risk register covering technical, epistemic, human-factors, security, privacy, safety, op\u2026",
+    "domain": "Verification",
+    "range": "58:010.01 \u2026 58:010.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-013",
+    "title": "Specify a typed output contract for all outputs, including semantic meaning, confidence/calibration semantics,\u2026",
+    "domain": "Verification",
+    "range": "58:013.01 \u2026 58:013.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-014",
+    "title": "Define error contracts that distinguish invalid input, unavailable dependency, timeout, uncertainty, contradic\u2026",
+    "domain": "Verification",
+    "range": "58:014.01 \u2026 58:014.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-026",
+    "title": "Implement uncertainty representation appropriate to the component\u2014probabilities, distributions, intervals, set\u2026",
+    "domain": "Verification",
+    "range": "58:026.01 \u2026 58:026.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-032",
+    "title": "Define objective functions, utility functions, loss functions, scoring functions, thresholds, priors, constrai\u2026",
+    "domain": "Verification",
+    "range": "58:032.01 \u2026 58:032.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-040",
+    "title": "Document known mechanism failure modes, including degenerate equilibria, oscillation, mode collapse, self-rein\u2026",
+    "domain": "Verification",
+    "range": "58:040.01 \u2026 58:040.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-050",
+    "title": "Run fault-injection and chaos experiments in isolated environments and maintain evidence that specified contai\u2026",
+    "domain": "Verification",
+    "range": "58:050.01 \u2026 58:050.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-051",
+    "title": "Perform a component-specific threat model covering prompt injection, data poisoning, model extraction, state t\u2026",
+    "domain": "Verification",
+    "range": "58:051.01 \u2026 58:051.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-088",
+    "title": "Schedule periodic re-validation against current evaluation suites, known failure modes, updated threat models,\u2026",
+    "domain": "Verification",
+    "range": "58:088.01 \u2026 58:088.12 (12 tasks, in order)  "
+   },
+   {
+    "id": "SCA58-CTRL-100",
+    "title": "Require final release sign-off to certify only what the evidence supports: component functionality, indicator \u2026",
+    "domain": "Verification",
+    "range": "58:100.01 \u2026 58:100.12 (12 tasks, in order)  "
+   }
+  ]
+ },
+ {
+  "stage": 3,
+  "name": "SSC-112 Language Interface",
+  "code": "SSC-112",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash3\\112_Language_Interface.md",
+  "source": "112_Language_Interface.md (open directly; task blocks are ",
+  "controls": [
+   {
+    "id": "SSC-112-CTRL-001",
+    "title": "Operational charter",
+    "domain": "01",
+    "range": "SSC-112-CTRL-001-TASK-01 \u2026 SSC-112-CTRL-001-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-007",
+    "title": "Institutional risk classification",
+    "domain": "01",
+    "range": "SSC-112-CTRL-007-TASK-01 \u2026 SSC-112-CTRL-007-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-008",
+    "title": "Change-control policy",
+    "domain": "01",
+    "range": "SSC-112-CTRL-008-TASK-01 \u2026 SSC-112-CTRL-008-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-009",
+    "title": "Evidence package",
+    "domain": "01",
+    "range": "SSC-112-CTRL-009-TASK-01 \u2026 SSC-112-CTRL-009-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-015",
+    "title": "Uncertainty representation",
+    "domain": "02",
+    "range": "SSC-112-CTRL-015-TASK-01 \u2026 SSC-112-CTRL-015-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-017",
+    "title": "State-transition contract",
+    "domain": "02",
+    "range": "SSC-112-CTRL-017-TASK-01 \u2026 SSC-112-CTRL-017-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-021",
+    "title": "Canonical input contract",
+    "domain": "03",
+    "range": "SSC-112-CTRL-021-TASK-01 \u2026 SSC-112-CTRL-021-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-022",
+    "title": "Canonical output contract",
+    "domain": "03",
+    "range": "SSC-112-CTRL-022-TASK-01 \u2026 SSC-112-CTRL-022-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-030",
+    "title": "Contract conformance suite",
+    "domain": "03",
+    "range": "SSC-112-CTRL-030-TASK-01 \u2026 SSC-112-CTRL-030-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-041",
+    "title": "Update cadence",
+    "domain": "05",
+    "range": "SSC-112-CTRL-041-TASK-01 \u2026 SSC-112-CTRL-041-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-045",
+    "title": "Causal update discipline",
+    "domain": "05",
+    "range": "SSC-112-CTRL-045-TASK-01 \u2026 SSC-112-CTRL-045-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-077",
+    "title": "Immutable audit trail",
+    "domain": "08",
+    "range": "SSC-112-CTRL-077-TASK-01 \u2026 SSC-112-CTRL-077-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-080",
+    "title": "Incident evidence packet",
+    "domain": "08",
+    "range": "SSC-112-CTRL-080-TASK-01 \u2026 SSC-112-CTRL-080-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-081",
+    "title": "Latency budget",
+    "domain": "09",
+    "range": "SSC-112-CTRL-081-TASK-01 \u2026 SSC-112-CTRL-081-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-082",
+    "title": "Throughput capacity",
+    "domain": "09",
+    "range": "SSC-112-CTRL-082-TASK-01 \u2026 SSC-112-CTRL-082-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-088",
+    "title": "Deterministic replay",
+    "domain": "09",
+    "range": "SSC-112-CTRL-088-TASK-01 \u2026 SSC-112-CTRL-088-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-090",
+    "title": "Operational SLO",
+    "domain": "09",
+    "range": "SSC-112-CTRL-090-TASK-01 \u2026 SSC-112-CTRL-090-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-112-CTRL-094",
+    "title": "Data/fixture documentation",
+    "domain": "10",
+    "range": "SSC-112-CTRL-094-TASK-01 \u2026 SSC-112-CTRL-094-TASK-10 (10 tasks, in order)  "
+   }
+  ]
+ },
+ {
+  "stage": 4,
+  "name": "SSC-113 Tool-Observation Interface",
+  "code": "SSC-113",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash3\\113_Tool-Observation_Interface.md",
+  "source": "113_Tool-Observation_Interface.md (open directly; task blocks are ",
+  "controls": [
+   {
+    "id": "SSC-113-CTRL-001",
+    "title": "Operational charter",
+    "domain": "01",
+    "range": "SSC-113-CTRL-001-TASK-01 \u2026 SSC-113-CTRL-001-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-007",
+    "title": "Institutional risk classification",
+    "domain": "01",
+    "range": "SSC-113-CTRL-007-TASK-01 \u2026 SSC-113-CTRL-007-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-008",
+    "title": "Change-control policy",
+    "domain": "01",
+    "range": "SSC-113-CTRL-008-TASK-01 \u2026 SSC-113-CTRL-008-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-009",
+    "title": "Evidence package",
+    "domain": "01",
+    "range": "SSC-113-CTRL-009-TASK-01 \u2026 SSC-113-CTRL-009-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-015",
+    "title": "Uncertainty representation",
+    "domain": "02",
+    "range": "SSC-113-CTRL-015-TASK-01 \u2026 SSC-113-CTRL-015-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-017",
+    "title": "State-transition contract",
+    "domain": "02",
+    "range": "SSC-113-CTRL-017-TASK-01 \u2026 SSC-113-CTRL-017-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-021",
+    "title": "Canonical input contract",
+    "domain": "03",
+    "range": "SSC-113-CTRL-021-TASK-01 \u2026 SSC-113-CTRL-021-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-022",
+    "title": "Canonical output contract",
+    "domain": "03",
+    "range": "SSC-113-CTRL-022-TASK-01 \u2026 SSC-113-CTRL-022-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-030",
+    "title": "Contract conformance suite",
+    "domain": "03",
+    "range": "SSC-113-CTRL-030-TASK-01 \u2026 SSC-113-CTRL-030-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-041",
+    "title": "Update cadence",
+    "domain": "05",
+    "range": "SSC-113-CTRL-041-TASK-01 \u2026 SSC-113-CTRL-041-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-045",
+    "title": "Causal update discipline",
+    "domain": "05",
+    "range": "SSC-113-CTRL-045-TASK-01 \u2026 SSC-113-CTRL-045-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-077",
+    "title": "Immutable audit trail",
+    "domain": "08",
+    "range": "SSC-113-CTRL-077-TASK-01 \u2026 SSC-113-CTRL-077-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-080",
+    "title": "Incident evidence packet",
+    "domain": "08",
+    "range": "SSC-113-CTRL-080-TASK-01 \u2026 SSC-113-CTRL-080-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-081",
+    "title": "Latency budget",
+    "domain": "09",
+    "range": "SSC-113-CTRL-081-TASK-01 \u2026 SSC-113-CTRL-081-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-082",
+    "title": "Throughput capacity",
+    "domain": "09",
+    "range": "SSC-113-CTRL-082-TASK-01 \u2026 SSC-113-CTRL-082-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-088",
+    "title": "Deterministic replay",
+    "domain": "09",
+    "range": "SSC-113-CTRL-088-TASK-01 \u2026 SSC-113-CTRL-088-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-090",
+    "title": "Operational SLO",
+    "domain": "09",
+    "range": "SSC-113-CTRL-090-TASK-01 \u2026 SSC-113-CTRL-090-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-113-CTRL-094",
+    "title": "Data/fixture documentation",
+    "domain": "10",
+    "range": "SSC-113-CTRL-094-TASK-01 \u2026 SSC-113-CTRL-094-TASK-10 (10 tasks, in order)  "
+   }
+  ]
+ },
+ {
+  "stage": 5,
+  "name": "SSC-164 Prediction-Error Learning Engine",
+  "code": "SSC-164",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash3\\164_Prediction-Error_Learning_Engine.md",
+  "source": "164_Prediction-Error_Learning_Engine.md (open directly; task blocks are ",
+  "controls": [
+   {
+    "id": "SSC-164-CTRL-001",
+    "title": "Operational charter",
+    "domain": "01",
+    "range": "SSC-164-CTRL-001-TASK-01 \u2026 SSC-164-CTRL-001-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-007",
+    "title": "Institutional risk classification",
+    "domain": "01",
+    "range": "SSC-164-CTRL-007-TASK-01 \u2026 SSC-164-CTRL-007-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-008",
+    "title": "Change-control policy",
+    "domain": "01",
+    "range": "SSC-164-CTRL-008-TASK-01 \u2026 SSC-164-CTRL-008-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-009",
+    "title": "Evidence package",
+    "domain": "01",
+    "range": "SSC-164-CTRL-009-TASK-01 \u2026 SSC-164-CTRL-009-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-015",
+    "title": "Uncertainty representation",
+    "domain": "02",
+    "range": "SSC-164-CTRL-015-TASK-01 \u2026 SSC-164-CTRL-015-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-017",
+    "title": "State-transition contract",
+    "domain": "02",
+    "range": "SSC-164-CTRL-017-TASK-01 \u2026 SSC-164-CTRL-017-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-021",
+    "title": "Canonical input contract",
+    "domain": "03",
+    "range": "SSC-164-CTRL-021-TASK-01 \u2026 SSC-164-CTRL-021-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-022",
+    "title": "Canonical output contract",
+    "domain": "03",
+    "range": "SSC-164-CTRL-022-TASK-01 \u2026 SSC-164-CTRL-022-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-030",
+    "title": "Contract conformance suite",
+    "domain": "03",
+    "range": "SSC-164-CTRL-030-TASK-01 \u2026 SSC-164-CTRL-030-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-041",
+    "title": "Update cadence",
+    "domain": "05",
+    "range": "SSC-164-CTRL-041-TASK-01 \u2026 SSC-164-CTRL-041-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-045",
+    "title": "Causal update discipline",
+    "domain": "05",
+    "range": "SSC-164-CTRL-045-TASK-01 \u2026 SSC-164-CTRL-045-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-077",
+    "title": "Immutable audit trail",
+    "domain": "08",
+    "range": "SSC-164-CTRL-077-TASK-01 \u2026 SSC-164-CTRL-077-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-080",
+    "title": "Incident evidence packet",
+    "domain": "08",
+    "range": "SSC-164-CTRL-080-TASK-01 \u2026 SSC-164-CTRL-080-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-081",
+    "title": "Latency budget",
+    "domain": "09",
+    "range": "SSC-164-CTRL-081-TASK-01 \u2026 SSC-164-CTRL-081-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-082",
+    "title": "Throughput capacity",
+    "domain": "09",
+    "range": "SSC-164-CTRL-082-TASK-01 \u2026 SSC-164-CTRL-082-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-088",
+    "title": "Deterministic replay",
+    "domain": "09",
+    "range": "SSC-164-CTRL-088-TASK-01 \u2026 SSC-164-CTRL-088-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-090",
+    "title": "Operational SLO",
+    "domain": "09",
+    "range": "SSC-164-CTRL-090-TASK-01 \u2026 SSC-164-CTRL-090-TASK-10 (10 tasks, in order)  "
+   },
+   {
+    "id": "SSC-164-CTRL-094",
+    "title": "Data/fixture documentation",
+    "domain": "10",
+    "range": "SSC-164-CTRL-094-TASK-01 \u2026 SSC-164-CTRL-094-TASK-10 (10 tasks, in order)  "
+   }
+  ]
+ },
+ {
+  "stage": 6,
+  "name": "C26 Request Router",
+  "code": "C26",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash3\\C26_RequestRouter_1.0.0.zip",
+  "source": "C26_RequestRouter_1.0.0/spec/controls.json",
+  "controls": [
+   {
+    "id": "WFCC-C26-001",
+    "title": "Charter the component",
+    "domain": "",
+    "range": "WFCC-C26-001-T01 \u2026 WFCC-C26-001-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-025",
+    "title": "Capture provenance",
+    "domain": "",
+    "range": "WFCC-C26-025-T01 \u2026 WFCC-C26-025-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-031",
+    "title": "Publish typed interface contracts",
+    "domain": "",
+    "range": "WFCC-C26-031-T01 \u2026 WFCC-C26-031-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-032",
+    "title": "Version interfaces",
+    "domain": "",
+    "range": "WFCC-C26-032-T01 \u2026 WFCC-C26-032-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-034",
+    "title": "Standardize error contracts",
+    "domain": "",
+    "range": "WFCC-C26-034-T01 \u2026 WFCC-C26-034-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-048",
+    "title": "Secure administrative changes",
+    "domain": "",
+    "range": "WFCC-C26-048-T01 \u2026 WFCC-C26-048-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-060",
+    "title": "Record transaction evidence",
+    "domain": "",
+    "range": "WFCC-C26-060-T01 \u2026 WFCC-C26-060-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-064",
+    "title": "Capture decision provenance",
+    "domain": "",
+    "range": "WFCC-C26-064-T01 \u2026 WFCC-C26-064-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-065",
+    "title": "Implement health probes",
+    "domain": "",
+    "range": "WFCC-C26-065-T01 \u2026 WFCC-C26-065-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-066",
+    "title": "Detect anomalous behavior",
+    "domain": "",
+    "range": "WFCC-C26-066-T01 \u2026 WFCC-C26-066-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-067",
+    "title": "Preserve audit integrity",
+    "domain": "",
+    "range": "WFCC-C26-067-T01 \u2026 WFCC-C26-067-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-068",
+    "title": "Create diagnostic bundles",
+    "domain": "",
+    "range": "WFCC-C26-068-T01 \u2026 WFCC-C26-068-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-069",
+    "title": "Define SLO alerts",
+    "domain": "",
+    "range": "WFCC-C26-069-T01 \u2026 WFCC-C26-069-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-072",
+    "title": "Build contract tests",
+    "domain": "",
+    "range": "WFCC-C26-072-T01 \u2026 WFCC-C26-072-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-078",
+    "title": "Validate upgrade compatibility",
+    "domain": "",
+    "range": "WFCC-C26-078-T01 \u2026 WFCC-C26-078-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-091",
+    "title": "Establish change control",
+    "domain": "",
+    "range": "WFCC-C26-091-T01 \u2026 WFCC-C26-091-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C26-098",
+    "title": "Reassess threat model",
+    "domain": "",
+    "range": "WFCC-C26-098-T01 \u2026 WFCC-C26-098-T12 (12 tasks, in order)  "
+   }
+  ]
+ },
+ {
+  "stage": 7,
+  "name": "C44 WFCC C44",
+  "code": "C44",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash3\\C44_websocket_interface_v1.2.0.zip",
+  "source": "WFCC_C44_websocket_interface_v1.2.0/README.md",
+  "controls": [
+   {
+    "id": "WFCC-C44-001",
+    "title": "Charter the component",
+    "domain": "",
+    "range": "WFCC-C44-001-T01 \u2026 WFCC-C44-001-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-025",
+    "title": "Capture provenance",
+    "domain": "",
+    "range": "WFCC-C44-025-T01 \u2026 WFCC-C44-025-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-031",
+    "title": "Publish typed interface contracts",
+    "domain": "",
+    "range": "WFCC-C44-031-T01 \u2026 WFCC-C44-031-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-032",
+    "title": "Version interfaces",
+    "domain": "",
+    "range": "WFCC-C44-032-T01 \u2026 WFCC-C44-032-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-034",
+    "title": "Standardize error contracts",
+    "domain": "",
+    "range": "WFCC-C44-034-T01 \u2026 WFCC-C44-034-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-048",
+    "title": "Secure administrative changes",
+    "domain": "",
+    "range": "WFCC-C44-048-T01 \u2026 WFCC-C44-048-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-060",
+    "title": "Record transaction evidence",
+    "domain": "",
+    "range": "WFCC-C44-060-T01 \u2026 WFCC-C44-060-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-064",
+    "title": "Capture decision provenance",
+    "domain": "",
+    "range": "WFCC-C44-064-T01 \u2026 WFCC-C44-064-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-065",
+    "title": "Implement health probes",
+    "domain": "",
+    "range": "WFCC-C44-065-T01 \u2026 WFCC-C44-065-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-066",
+    "title": "Detect anomalous behavior",
+    "domain": "",
+    "range": "WFCC-C44-066-T01 \u2026 WFCC-C44-066-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-067",
+    "title": "Preserve audit integrity",
+    "domain": "",
+    "range": "WFCC-C44-067-T01 \u2026 WFCC-C44-067-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-068",
+    "title": "Create diagnostic bundles",
+    "domain": "",
+    "range": "WFCC-C44-068-T01 \u2026 WFCC-C44-068-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-069",
+    "title": "Define SLO alerts",
+    "domain": "",
+    "range": "WFCC-C44-069-T01 \u2026 WFCC-C44-069-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-072",
+    "title": "Build contract tests",
+    "domain": "",
+    "range": "WFCC-C44-072-T01 \u2026 WFCC-C44-072-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-078",
+    "title": "Validate upgrade compatibility",
+    "domain": "",
+    "range": "WFCC-C44-078-T01 \u2026 WFCC-C44-078-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-091",
+    "title": "Establish change control",
+    "domain": "",
+    "range": "WFCC-C44-091-T01 \u2026 WFCC-C44-091-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C44-098",
+    "title": "Reassess threat model",
+    "domain": "",
+    "range": "WFCC-C44-098-T01 \u2026 WFCC-C44-098-T12 (12 tasks, in order)  "
+   }
+  ]
+ },
+ {
+  "stage": 8,
+  "name": "C48 WFCC C48",
+  "code": "C48",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash3\\C48_telemetry_engine_v1.2.0.zip",
+  "source": "WFCC_C48_telemetry_engine_v1.2.0/README.md",
+  "controls": [
+   {
+    "id": "WFCC-C48-001",
+    "title": "Charter the component",
+    "domain": "",
+    "range": "WFCC-C48-001-T01 \u2026 WFCC-C48-001-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-025",
+    "title": "Capture provenance",
+    "domain": "",
+    "range": "WFCC-C48-025-T01 \u2026 WFCC-C48-025-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-031",
+    "title": "Publish typed interface contracts",
+    "domain": "",
+    "range": "WFCC-C48-031-T01 \u2026 WFCC-C48-031-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-032",
+    "title": "Version interfaces",
+    "domain": "",
+    "range": "WFCC-C48-032-T01 \u2026 WFCC-C48-032-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-034",
+    "title": "Standardize error contracts",
+    "domain": "",
+    "range": "WFCC-C48-034-T01 \u2026 WFCC-C48-034-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-048",
+    "title": "Secure administrative changes",
+    "domain": "",
+    "range": "WFCC-C48-048-T01 \u2026 WFCC-C48-048-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-060",
+    "title": "Record transaction evidence",
+    "domain": "",
+    "range": "WFCC-C48-060-T01 \u2026 WFCC-C48-060-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-064",
+    "title": "Capture decision provenance",
+    "domain": "",
+    "range": "WFCC-C48-064-T01 \u2026 WFCC-C48-064-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-065",
+    "title": "Implement health probes",
+    "domain": "",
+    "range": "WFCC-C48-065-T01 \u2026 WFCC-C48-065-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-066",
+    "title": "Detect anomalous behavior",
+    "domain": "",
+    "range": "WFCC-C48-066-T01 \u2026 WFCC-C48-066-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-067",
+    "title": "Preserve audit integrity",
+    "domain": "",
+    "range": "WFCC-C48-067-T01 \u2026 WFCC-C48-067-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-068",
+    "title": "Create diagnostic bundles",
+    "domain": "",
+    "range": "WFCC-C48-068-T01 \u2026 WFCC-C48-068-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-069",
+    "title": "Define SLO alerts",
+    "domain": "",
+    "range": "WFCC-C48-069-T01 \u2026 WFCC-C48-069-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-072",
+    "title": "Build contract tests",
+    "domain": "",
+    "range": "WFCC-C48-072-T01 \u2026 WFCC-C48-072-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-078",
+    "title": "Validate upgrade compatibility",
+    "domain": "",
+    "range": "WFCC-C48-078-T01 \u2026 WFCC-C48-078-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-091",
+    "title": "Establish change control",
+    "domain": "",
+    "range": "WFCC-C48-091-T01 \u2026 WFCC-C48-091-T12 (12 tasks, in order)  "
+   },
+   {
+    "id": "WFCC-C48-098",
+    "title": "Reassess threat model",
+    "domain": "",
+    "range": "WFCC-C48-098-T01 \u2026 WFCC-C48-098-T12 (12 tasks, in order)  "
+   }
+  ]
+ }
+]

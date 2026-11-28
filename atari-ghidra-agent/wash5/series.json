@@ -1,0 +1,488 @@
+[
+ {
+  "stage": 1,
+  "name": "SLLM-007 Generative Prediction Engine",
+  "code": "SLLM-007",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash5\\SLLM_007_Generative_Prediction_Engine_v2.0.0.zip",
+  "source": "SLLM_007_Generative_Prediction_Engine_v2.0.0/CONTROL_SOURCE.md",
+  "controls": [
+   {
+    "id": "SLLM007-C002",
+    "n": "002"
+   },
+   {
+    "id": "SLLM007-C007",
+    "n": "007"
+   },
+   {
+    "id": "SLLM007-C010",
+    "n": "010"
+   },
+   {
+    "id": "SLLM007-C011",
+    "n": "011"
+   },
+   {
+    "id": "SLLM007-C016",
+    "n": "016"
+   },
+   {
+    "id": "SLLM007-C019",
+    "n": "019"
+   },
+   {
+    "id": "SLLM007-C035",
+    "n": "035"
+   },
+   {
+    "id": "SLLM007-C040",
+    "n": "040"
+   },
+   {
+    "id": "SLLM007-C051",
+    "n": "051"
+   },
+   {
+    "id": "SLLM007-C060",
+    "n": "060"
+   },
+   {
+    "id": "SLLM007-C064",
+    "n": "064"
+   },
+   {
+    "id": "SLLM007-C069",
+    "n": "069"
+   },
+   {
+    "id": "SLLM007-C079",
+    "n": "079"
+   },
+   {
+    "id": "SLLM007-C081",
+    "n": "081"
+   },
+   {
+    "id": "SLLM007-C083",
+    "n": "083"
+   },
+   {
+    "id": "SLLM007-C090",
+    "n": "090"
+   },
+   {
+    "id": "SLLM007-C097",
+    "n": "097"
+   },
+   {
+    "id": "SLLM007-C099",
+    "n": "099"
+   }
+  ]
+ },
+ {
+  "stage": 2,
+  "name": "SLLM-019 Belief-State Manager",
+  "code": "SLLM-019",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash5\\SLLM_019_Belief_State_Manager_v2.0.0.zip",
+  "source": "SLLM_019_Belief_State_Manager_v2.0.0/CONTROL_SOURCE.md",
+  "controls": [
+   {
+    "id": "SLLM019-C002",
+    "n": "002"
+   },
+   {
+    "id": "SLLM019-C007",
+    "n": "007"
+   },
+   {
+    "id": "SLLM019-C010",
+    "n": "010"
+   },
+   {
+    "id": "SLLM019-C011",
+    "n": "011"
+   },
+   {
+    "id": "SLLM019-C016",
+    "n": "016"
+   },
+   {
+    "id": "SLLM019-C019",
+    "n": "019"
+   },
+   {
+    "id": "SLLM019-C035",
+    "n": "035"
+   },
+   {
+    "id": "SLLM019-C040",
+    "n": "040"
+   },
+   {
+    "id": "SLLM019-C051",
+    "n": "051"
+   },
+   {
+    "id": "SLLM019-C060",
+    "n": "060"
+   },
+   {
+    "id": "SLLM019-C064",
+    "n": "064"
+   },
+   {
+    "id": "SLLM019-C069",
+    "n": "069"
+   },
+   {
+    "id": "SLLM019-C079",
+    "n": "079"
+   },
+   {
+    "id": "SLLM019-C081",
+    "n": "081"
+   },
+   {
+    "id": "SLLM019-C083",
+    "n": "083"
+   },
+   {
+    "id": "SLLM019-C090",
+    "n": "090"
+   },
+   {
+    "id": "SLLM019-C097",
+    "n": "097"
+   },
+   {
+    "id": "SLLM019-C099",
+    "n": "099"
+   }
+  ]
+ },
+ {
+  "stage": 3,
+  "name": "SLLM-020 Bayesian Belief Updater",
+  "code": "SLLM-020",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash5\\SLLM_020_Bayesian_Belief_Updater_v2.0.0.zip",
+  "source": "SLLM_020_Bayesian_Belief_Updater_v2.0.0/CONTROL_SOURCE.md",
+  "controls": [
+   {
+    "id": "SLLM020-C002",
+    "n": "002"
+   },
+   {
+    "id": "SLLM020-C007",
+    "n": "007"
+   },
+   {
+    "id": "SLLM020-C010",
+    "n": "010"
+   },
+   {
+    "id": "SLLM020-C011",
+    "n": "011"
+   },
+   {
+    "id": "SLLM020-C016",
+    "n": "016"
+   },
+   {
+    "id": "SLLM020-C019",
+    "n": "019"
+   },
+   {
+    "id": "SLLM020-C035",
+    "n": "035"
+   },
+   {
+    "id": "SLLM020-C040",
+    "n": "040"
+   },
+   {
+    "id": "SLLM020-C051",
+    "n": "051"
+   },
+   {
+    "id": "SLLM020-C060",
+    "n": "060"
+   },
+   {
+    "id": "SLLM020-C064",
+    "n": "064"
+   },
+   {
+    "id": "SLLM020-C069",
+    "n": "069"
+   },
+   {
+    "id": "SLLM020-C079",
+    "n": "079"
+   },
+   {
+    "id": "SLLM020-C081",
+    "n": "081"
+   },
+   {
+    "id": "SLLM020-C083",
+    "n": "083"
+   },
+   {
+    "id": "SLLM020-C090",
+    "n": "090"
+   },
+   {
+    "id": "SLLM020-C097",
+    "n": "097"
+   },
+   {
+    "id": "SLLM020-C099",
+    "n": "099"
+   }
+  ]
+ },
+ {
+  "stage": 4,
+  "name": "SLLM-037 Intermediate Reasoning-State Tracker",
+  "code": "SLLM-037",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash5\\SLLM_037_Intermediate_Reasoning_State_Tracker_v2.0.0.zip",
+  "source": "SLLM_037_Intermediate_Reasoning_State_Tracker_v2.0.0/CONTROL_SOURCE.md",
+  "controls": [
+   {
+    "id": "SLLM037-C002",
+    "n": "002"
+   },
+   {
+    "id": "SLLM037-C007",
+    "n": "007"
+   },
+   {
+    "id": "SLLM037-C010",
+    "n": "010"
+   },
+   {
+    "id": "SLLM037-C011",
+    "n": "011"
+   },
+   {
+    "id": "SLLM037-C016",
+    "n": "016"
+   },
+   {
+    "id": "SLLM037-C019",
+    "n": "019"
+   },
+   {
+    "id": "SLLM037-C035",
+    "n": "035"
+   },
+   {
+    "id": "SLLM037-C040",
+    "n": "040"
+   },
+   {
+    "id": "SLLM037-C051",
+    "n": "051"
+   },
+   {
+    "id": "SLLM037-C060",
+    "n": "060"
+   },
+   {
+    "id": "SLLM037-C064",
+    "n": "064"
+   },
+   {
+    "id": "SLLM037-C069",
+    "n": "069"
+   },
+   {
+    "id": "SLLM037-C079",
+    "n": "079"
+   },
+   {
+    "id": "SLLM037-C081",
+    "n": "081"
+   },
+   {
+    "id": "SLLM037-C083",
+    "n": "083"
+   },
+   {
+    "id": "SLLM037-C090",
+    "n": "090"
+   },
+   {
+    "id": "SLLM037-C097",
+    "n": "097"
+   },
+   {
+    "id": "SLLM037-C099",
+    "n": "099"
+   }
+  ]
+ },
+ {
+  "stage": 5,
+  "name": "SLLM-039 Sequential Reasoning Trace",
+  "code": "SLLM-039",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash5\\SLLM_039_Sequential_Reasoning_Trace_v2.0.0.zip",
+  "source": "SLLM_039_Sequential_Reasoning_Trace_v2.0.0/CONTROL_SOURCE.md",
+  "controls": [
+   {
+    "id": "SLLM039-C002",
+    "n": "002"
+   },
+   {
+    "id": "SLLM039-C007",
+    "n": "007"
+   },
+   {
+    "id": "SLLM039-C010",
+    "n": "010"
+   },
+   {
+    "id": "SLLM039-C011",
+    "n": "011"
+   },
+   {
+    "id": "SLLM039-C016",
+    "n": "016"
+   },
+   {
+    "id": "SLLM039-C019",
+    "n": "019"
+   },
+   {
+    "id": "SLLM039-C035",
+    "n": "035"
+   },
+   {
+    "id": "SLLM039-C040",
+    "n": "040"
+   },
+   {
+    "id": "SLLM039-C051",
+    "n": "051"
+   },
+   {
+    "id": "SLLM039-C060",
+    "n": "060"
+   },
+   {
+    "id": "SLLM039-C064",
+    "n": "064"
+   },
+   {
+    "id": "SLLM039-C069",
+    "n": "069"
+   },
+   {
+    "id": "SLLM039-C079",
+    "n": "079"
+   },
+   {
+    "id": "SLLM039-C081",
+    "n": "081"
+   },
+   {
+    "id": "SLLM039-C083",
+    "n": "083"
+   },
+   {
+    "id": "SLLM039-C090",
+    "n": "090"
+   },
+   {
+    "id": "SLLM039-C097",
+    "n": "097"
+   },
+   {
+    "id": "SLLM039-C099",
+    "n": "099"
+   }
+  ]
+ },
+ {
+  "stage": 6,
+  "name": "SLLM-058 Top-Down Feedback Channel",
+  "code": "SLLM-058",
+  "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash5\\SLLM_058_Top_Down_Feedback_Channel_v2.0.0.zip",
+  "source": "SLLM_058_Top_Down_Feedback_Channel_v2.0.0/CONTROL_SOURCE.md",
+  "controls": [
+   {
+    "id": "SLLM058-C002",
+    "n": "002"
+   },
+   {
+    "id": "SLLM058-C007",
+    "n": "007"
+   },
+   {
+    "id": "SLLM058-C010",
+    "n": "010"
+   },
+   {
+    "id": "SLLM058-C011",
+    "n": "011"
+   },
+   {
+    "id": "SLLM058-C016",
+    "n": "016"
+   },
+   {
+    "id": "SLLM058-C019",
+    "n": "019"
+   },
+   {
+    "id": "SLLM058-C035",
+    "n": "035"
+   },
+   {
+    "id": "SLLM058-C040",
+    "n": "040"
+   },
+   {
+    "id": "SLLM058-C051",
+    "n": "051"
+   },
+   {
+    "id": "SLLM058-C060",
+    "n": "060"
+   },
+   {
+    "id": "SLLM058-C064",
+    "n": "064"
+   },
+   {
+    "id": "SLLM058-C069",
+    "n": "069"
+   },
+   {
+    "id": "SLLM058-C079",
+    "n": "079"
+   },
+   {
+    "id": "SLLM058-C081",
+    "n": "081"
+   },
+   {
+    "id": "SLLM058-C083",
+    "n": "083"
+   },
+   {
+    "id": "SLLM058-C090",
+    "n": "090"
+   },
+   {
+    "id": "SLLM058-C097",
+    "n": "097"
+   },
+   {
+    "id": "SLLM058-C099",
+    "n": "099"
+   }
+  ]
+ }
+]

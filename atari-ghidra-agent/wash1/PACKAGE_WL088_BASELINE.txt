@@ -1,0 +1,14 @@
+PACKAGE BASELINE — WL088 WL088_Attention_Switching_Mechanism_v1.0.0
+
+package        : C:\Users\russe\OneDrive\Desktop\wash1\WL088_Attention_Switching_Mechanism_v1.0.0.zip
+package sha256 : 0ba6254418a3c994d202f295434209830e9d83840989cefe96631db8fc9a438a
+interface      : sha256:951a9a425657acc30153488142242c8778551c3dbcbdea00530d676893473769
+family         : workspace
+selected       : 18 controls, 216 tasks
+controls       : C001, C002, C005, C006, C008, C009, C011, C012, C013, C018, C020, C023, C033, C038, C042, C051, C067, C092
+baseline       : RUN.cmd -> wl_harness run --component 088 -> wl_harness verify
+evidence       : not reproduced in this pass; the harness needs the extracted package
+subject        : atari-ghidra-agent 1.1.0
+
+The shipped disposition for this package is in its evidence/SUMMARY.json; that is the
+comparison value when the baseline is next actually run.

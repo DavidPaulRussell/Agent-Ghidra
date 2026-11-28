@@ -1,0 +1,7 @@
+PACKAGE BASELINE — SSC-164 SSC-164 Prediction-Error Learning Engine
+
+package : C:\Users\russe\OneDrive\Desktop\wash3\164_Prediction-Error_Learning_Engine.md
+source  : 164_Prediction-Error_Learning_Engine.md (open directly; task blocks are 
+controls: 18, tasks: 180
+baseline: see the series stage entry; not reproduced in this pass.
+subject : atari-ghidra-agent 1.1.0

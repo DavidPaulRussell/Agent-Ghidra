@@ -1,0 +1,28 @@
+OCTL/1.0
+@unit id=ghidra.agent.dispatch version=2.0.0 profile=octl.core caps=emit budget=200 out_max=16 termination=halts
+@param id=in_scope default=0 max=1
+@param id=regular default=0 max=1
+@param id=size_ok default=0 max=1
+@param id=queue_ok default=0 max=1
+@param id=permit default=0 max=1
+@param id=audit_ok default=0 max=1
+# Six host-derived predicates, each independently recomputed by the host before this unit runs.
+# permit is the caller's authenticated authority; audit_ok is the verified receipt chain plus a
+# writable state root. The earlier mutation bit was removed: it was always 0 and proved nothing.
+ID│LANE│OP│OUT│CTRL│IN│ARG│META
+A│scope│PARAM│R0│_│_│param=in_scope│_
+B│scope│CHECK.eq│_│_│R0›#1│code=1;reason="sample outside the input root"│_
+C│file│PARAM│R0│_│_│param=regular│_
+D│file│CHECK.eq│_│_│R0›#1│code=2;reason="sample is not a regular file"│_
+E│size│PARAM│R0│_│_│param=size_ok│_
+F│size│CHECK.eq│_│_│R0›#1│code=3;reason="sample exceeds the size limit"│_
+G│queue│PARAM│R0│_│_│param=queue_ok│_
+H│queue│CHECK.eq│_│_│R0›#1│code=4;reason="dispatch queue is full"│_
+I│permit│PARAM│R0│_│_│param=permit│_
+J│permit│CHECK.eq│_│_│R0›#1│code=5;reason="no authenticated permit"│_
+K│audit│PARAM│R0│_│_│param=audit_ok│_
+L│audit│CHECK.eq│_│_│R0›#1│code=6;reason="receipt chain or state root is not sound"│_
+M│emit│PUTS│_│_│_│lit="ALLOW\n"│_
+N│emit│HALT│_│_│_│_│_
+@end
+@seal sha512:50ff9a604ca3cfc928314e0824b54b040d8bb3980fc5438c61b631363e3d290ffab3b7e39f74c108a2ab26c12e5c8730ded57e3bc1bcf2c320314a453d385cc7

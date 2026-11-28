@@ -1,0 +1,8 @@
+PACKAGE BASELINE — SLLM-037 SLLM-037 Intermediate Reasoning-State Tracker
+
+package : C:\Users\russe\OneDrive\Desktop\wash5\SLLM_037_Intermediate_Reasoning_State_Tracker_v2.0.0.zip
+source  : SLLM_037_Intermediate_Reasoning_State_Tracker_v2.0.0/CONTROL_SOURCE.md
+selected: 18 controls, 450 tasks (of 2,500)
+baseline: unittest discover under src; not reproduced in this pass.
+status  : package task_status.csv records 1,900 AUTOMATED_COMPLETE / 600 PENDING_HUMAN_GOVERNANCE.
+subject : atari-ghidra-agent 1.1.0

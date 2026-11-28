@@ -1,0 +1,740 @@
+{
+ "schema": "WASH/1",
+ "subject": "atari-ghidra-agent",
+ "version": "1.1.0",
+ "wash": "Synthetic_Sentience_205_Component_Master_Prompts_Workflows_v3.0.1",
+ "selected_components": [
+  "SSC-113",
+  "SSC-124",
+  "SSC-141"
+ ],
+ "controls": 9,
+ "tasks": 90,
+ "counts": {
+  "PASS": 69,
+  "FAIL": 4,
+  "BLOCKED": 17
+ },
+ "records": [
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-01",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "README request flow plus enqueue validation; requirement trace recorded here"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-02",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README states the JSON bodies and the report shape; one canonical form"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-03",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Length, header, method and target checks reject before routing"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-04",
+   "disposition": "PASS",
+   "bot_artifact": "CHANGELOG.md",
+   "result": "VERSION is reported by /v1/health; CHANGELOG records the compatibility break"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-05",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Busy, chunked and wrong-content-type calls fail explicitly; OCTL gate refuses the rest"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-06",
+   "disposition": "PASS",
+   "bot_artifact": "tests/integration_test.py",
+   "result": "Integration test exercises 400/403/405/411/413/415/431 and a real job"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-07",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_live_bridge.py",
+   "result": "The assembled 6502 client drives the mailbox end to end"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-08",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "No independent security reviewer; the authorization matrix is described, not signed"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-09",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "/v1/health exposes version, limits, queue depth and the input root"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-021",
+   "task_id": "SSC-113-CTRL-021-TASK-10",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Acceptance sign-off belongs to an institutional authority; none has acted"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-01",
+   "disposition": "PASS",
+   "bot_artifact": "ghidra_scripts/AgentReport.java",
+   "result": "The report schema is fixed in the script and named ghidra-agent-report/1"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-02",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README lists program, memory, symbols, functions and truncation flags"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-03",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Report bytes are hashed at completion and checked again on read (409 on mismatch)"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-04",
+   "disposition": "PASS",
+   "bot_artifact": "ghidra_scripts/AgentReport.java",
+   "result": "Schema identifier and report truncation flags make shape changes visible"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-05",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Failed and interrupted jobs carry an error instead of a partial report"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-06",
+   "disposition": "PASS",
+   "bot_artifact": "tests/integration_test.py",
+   "result": "Integration test asserts the schema, function count and decompiled text"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-07",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_live_bridge.py",
+   "result": "Live bridge returns the rendered report over the Atari mailbox"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-08",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Output review is self-review; no second reviewer has examined field semantics"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-09",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Report digest and audit tip are observable without reading the file system"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-022",
+   "task_id": "SSC-113-CTRL-022-TASK-10",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Formal output acceptance awaits the institutional reviewer"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-01",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README names the threats: parser bugs, prompt injection, mailbox writers, local users"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-02",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Loopback bind, Host check, bearer token and Origin rejection define the boundary"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-03",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Body, header, input, queue and connection caps are all explicit"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-04",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "One worker, a bounded queue and a process timeout bound the safe state"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-05",
+   "disposition": "PASS",
+   "bot_artifact": "tests/integration_test.py",
+   "result": "Ceiling tests cover oversized bodies, headers and unsupported methods"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-06",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_verify.py",
+   "result": "Tampering with a hashed file, the OBX1 trailer, the chain or the key is detected"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-07",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Every attempt, including refusals, appends an HMAC-linked receipt"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-08",
+   "disposition": "FAIL",
+   "bot_artifact": "README.md",
+   "result": "No incident-response runbook or escalation owner is recorded"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-09",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "No independent security review has been performed"
+  },
+  {
+   "package": "SSC-113",
+   "control_id": "SSC-113-CTRL-058",
+   "task_id": "SSC-113-CTRL-058-TASK-10",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Release safety gate needs a named authority"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-01",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Job states queued/running/completed/partial/failed/interrupted are defined in code"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-02",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "job.json carries id, status, hashes, sizes and timestamps"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-03",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Transitions are one-way from submit to a terminal state; restart marks stale work"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-04",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Input, gate-receipt and report hashes pin provenance at each transition"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-05",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_corpus.py",
+   "result": "Reference fixtures are the JDK PE and the OBX corpus image"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-06",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_octl.py",
+   "result": "All 64 gate combinations and six refusal codes are exercised"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-07",
+   "disposition": "PASS",
+   "bot_artifact": "CHANGELOG.md",
+   "result": "CHANGELOG records the 1.0.0 to 1.1.0 state-format break"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-08",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Startup interrupts stale jobs; report and audit tampering are rejected"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-09",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Terminal errors and Ghidra logs stay beside the job record"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-017",
+   "task_id": "SSC-124-CTRL-017-TASK-10",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Baseline freeze requires a technical sign-off independent of the author"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-01",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Authority is a per-process bearer token; the sealed gate also requires permit=1"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-02",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README states the token, mailbox and filesystem boundaries"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-03",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Host/Origin checks and constant-time token comparison guard every route"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-04",
+   "disposition": "PASS",
+   "bot_artifact": "tests/integration_test.py",
+   "result": "Wrong token and browser-origin requests are refused in the integration test"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-05",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Saturation and dependency failure return 503 instead of queueing threads"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-06",
+   "disposition": "PASS",
+   "bot_artifact": "tests/integration_test.py",
+   "result": "Authorization tests cover 403, 405, 411, 413 and 431"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-07",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_live_bridge.py",
+   "result": "Both clients (HTTP and Atari mailbox) are exercised end to end"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-08",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "No independent authorization review or signed matrix"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-09",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "The audit key fingerprint and tip are exposed for external anchoring"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-027",
+   "task_id": "SSC-124-CTRL-027-TASK-10",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Acceptance of the authority model is an institutional act"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-01",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_octl.py",
+   "result": "Six unittest modules and one script define the contract suite"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-02",
+   "disposition": "PASS",
+   "bot_artifact": "CHECKLIST.json",
+   "result": "CHECKLIST.json names 24 machine-checkable obligations"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-03",
+   "disposition": "PASS",
+   "bot_artifact": "verify.py",
+   "result": "verify.py evaluates every checklist item offline"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-04",
+   "disposition": "PASS",
+   "bot_artifact": "CHANGELOG.md",
+   "result": "The version rule ties host.py to CHANGELOG.md"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-05",
+   "disposition": "PASS",
+   "bot_artifact": "verify.py",
+   "result": "The harness opens no sockets and needs no Ghidra install"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-06",
+   "disposition": "PASS",
+   "bot_artifact": "CHECKLIST.json",
+   "result": "Conformance covers hashes, seals, container shape and test inventory"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-07",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_verify.py",
+   "result": "A clean copy passes and two kinds of tampering fail"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-08",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "No independent reviewer has executed the suite"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-09",
+   "disposition": "PASS",
+   "bot_artifact": "verify.py",
+   "result": "verify.py --json emits the same result as data for a gate to consume"
+  },
+  {
+   "package": "SSC-124",
+   "control_id": "SSC-124-CTRL-030",
+   "task_id": "SSC-124-CTRL-030-TASK-10",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Conformance acceptance is not signed"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-01",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README separates verified checks from declared claims and unverified model output"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-02",
+   "disposition": "PASS",
+   "bot_artifact": "ghidra_scripts/AgentReport.java",
+   "result": "The report carries analysis_timed_out and code_truncated flags per function"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-03",
+   "disposition": "PASS",
+   "bot_artifact": "ghidra_scripts/AgentReport.java",
+   "result": "The schema states coverage limits in named boolean fields"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-04",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README says a receipt covers the gate, not Ghidra work or truth of the evidence"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-05",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_octl.py",
+   "result": "Failure and partial outcomes are first-class in the job state"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-06",
+   "disposition": "FAIL",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "No test forces the truncation path or the analysis-timeout path"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-07",
+   "disposition": "PASS",
+   "bot_artifact": "CHANGELOG.md",
+   "result": "CHANGELOG records the audit-format change and its migration rule"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-08",
+   "disposition": "FAIL",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "No corruption test targets the uncertainty metadata itself"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-09",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Job records and /v1/audit expose what was and was not established"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-015",
+   "task_id": "SSC-141-CTRL-015-TASK-10",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Technical sign-off on the uncertainty vocabulary is pending"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-01",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README names hostile binaries, prompt injection and mailbox writers as threats"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-02",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Untrusted parsing happens in Ghidra under a low-privilege account"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-03",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Name allow-list, containment check and size cap precede any read"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-04",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "The service never executes the sample; isolates are recommended for hostile input"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-05",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_bridge.py",
+   "result": "Traversal, partial writes, overlong names and malformed JSON are tested"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-06",
+   "disposition": "PASS",
+   "bot_artifact": "tests/test_verify.py",
+   "result": "Fault injection covers tampered reports, chains and images"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-07",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Refusals and failures are receipted, not silent"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-08",
+   "disposition": "FAIL",
+   "bot_artifact": "README.md",
+   "result": "No incident-response integration or on-call owner"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-09",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Independent safety review not performed"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-052",
+   "task_id": "SSC-141-CTRL-052-TASK-10",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Release safety gate not signed"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-01",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README limits, failure modes and the untested Atari-hardware claim are recorded"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-02",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "No RACI or named accountable owner is recorded"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-03",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README lists the external Ghidra/JDK/OCTL dependencies and their paths"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-04",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "README is the design artifact; the workflow series is the control record"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-05",
+   "disposition": "PASS",
+   "bot_artifact": "README.md",
+   "result": "Threats and residual risks are classified in the security section"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-06",
+   "disposition": "PASS",
+   "bot_artifact": "host.py",
+   "result": "Controls are implemented in host.py and the sealed gate"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-07",
+   "disposition": "PASS",
+   "bot_artifact": "tests/integration_test.py",
+   "result": "Negative tests cover authorization, ceilings and tampering"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-08",
+   "disposition": "PASS",
+   "bot_artifact": "verify.py",
+   "result": "verify.py re-checks every listed hash; the HMAC chain pins runtime evidence"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-09",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Independent review and remediation cycle not run"
+  },
+  {
+   "package": "SSC-141",
+   "control_id": "SSC-141-CTRL-007",
+   "task_id": "SSC-141-CTRL-007-TASK-10",
+   "disposition": "BLOCKED",
+   "bot_artifact": "wash/BINDING_NOTE.md",
+   "result": "Closure and release disposition need institutional authority"
+  }
+ ]
+}

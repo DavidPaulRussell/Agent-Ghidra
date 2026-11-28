@@ -1,0 +1,14 @@
+PACKAGE BASELINE — WL064 WL064_Belief_State_Updater_v1.0.0
+
+package        : C:\Users\russe\OneDrive\Desktop\wash1\WL064_Belief_State_Updater_v1.0.0.zip
+package sha256 : d41cccd400759e2f7acb67f23943e2e1004b59678414a2d7a3e90cb6c9da50cd
+interface      : sha256:1ed3c8a9b7901353c183b751122521833f3d530adefe88e152c954e8a9bc0a6a
+family         : state
+selected       : 18 controls, 216 tasks
+controls       : C001, C002, C005, C006, C008, C009, C011, C012, C013, C018, C020, C023, C033, C038, C042, C051, C067, C092
+baseline       : RUN.cmd -> wl_harness run --component 064 -> wl_harness verify
+evidence       : not reproduced in this pass; the harness needs the extracted package
+subject        : atari-ghidra-agent 1.1.0
+
+The shipped disposition for this package is in its evidence/SUMMARY.json; that is the
+comparison value when the baseline is next actually run.

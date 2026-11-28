@@ -1,0 +1,726 @@
+{
+ "legend": {
+  "01": [
+   "Authority and intake gate",
+   "Requirement atomization",
+   "Boundary and dependency mapping",
+   "Governance artifact production",
+   "Risk and change-control analysis",
+   "Executable enforcement",
+   "Negative and misuse testing",
+   "Evidence and provenance sealing",
+   "Independent review",
+   "Disposition and release linkage"
+  ],
+  "02": [
+   "Semantic intake",
+   "Formal requirement model",
+   "Schema/IDL definition",
+   "Invariant and transition model",
+   "Reference fixtures",
+   "Executable verification",
+   "Migration and corruption campaign",
+   "Uncertainty/provenance audit",
+   "State diagnostics review",
+   "Baseline freeze"
+  ],
+  "03": [
+   "Interface inventory",
+   "Contract decomposition",
+   "Protocol/IDL specification",
+   "Boundary enforcement",
+   "Compatibility strategy",
+   "Contract test construction",
+   "Integration and dependency failure",
+   "Security/privacy review",
+   "SLO and telemetry validation",
+   "Acceptance and documentation"
+  ],
+  "04": [
+   "Mathematical intake",
+   "Reference derivation",
+   "Trusted implementation",
+   "Numerical analysis",
+   "Determinism and reproducibility",
+   "Complexity characterization",
+   "Correctness testing",
+   "Comparators and ablations",
+   "Independent technical audit",
+   "Production hardening"
+  ],
+  "05": [
+   "Temporal-system intake",
+   "Dynamic equations and transitions",
+   "Stability criteria",
+   "Learning-coupling controls",
+   "Long-horizon harness",
+   "Perturbation campaign",
+   "Continual-learning and drift tests",
+   "Temporal telemetry",
+   "Replay/regression validation",
+   "Stability acceptance"
+  ],
+  "06": [
+   "Threat/hazard intake",
+   "Threat and hazard modeling",
+   "Least-privilege design",
+   "Input/state hardening",
+   "Containment and safe state",
+   "Adversarial and misuse tests",
+   "Fault-injection and cascade tests",
+   "Detection and incident integration",
+   "Independent red-team/review",
+   "Release safety disposition"
+  ],
+  "07": [
+   "Claim-to-metric translation",
+   "Evaluation design",
+   "Baseline/comparator plan",
+   "Harness implementation",
+   "Adversarial/counterexample campaign",
+   "Statistical analysis",
+   "Ablation and causal attribution",
+   "Independent reproduction",
+   "Limitations and failure analysis",
+   "Acceptance/regression enrollment"
+  ],
+  "08": [
+   "Observability intent",
+   "Telemetry schema",
+   "Provenance graph",
+   "Audit-event implementation",
+   "Metrics and derived indicators",
+   "Alert/escalation rules",
+   "Retention/access/immutability",
+   "Operator/auditor views",
+   "Trace reconstruction drill",
+   "Observability acceptance"
+  ],
+  "09": [
+   "Operational objective",
+   "Workload model",
+   "Capacity model",
+   "Load/stress/soak execution",
+   "Graceful degradation",
+   "Resilience/failover",
+   "Performance regression gates",
+   "Runbook and operator drill",
+   "Cost/resource governance",
+   "Operational acceptance"
+  ],
+  "10": [
+   "Release intake and scope freeze",
+   "Requirements closure",
+   "Documentation baseline",
+   "Supply-chain/build integrity",
+   "Independent pre-release review",
+   "Staging/canary",
+   "Rollback/disablement rehearsal",
+   "Residual-risk governance",
+   "Evidence bundle and signing",
+   "Final signoff and post-release enrollment"
+  ]
+ },
+ "components": [
+  {
+   "stage": 1,
+   "name": "SSC-041 Invariant Relationship Detector",
+   "code": "SSC-041",
+   "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash2\\SSC-041__Invariant_Relationship_Detector_candidate_v1.0.0.zip",
+   "inner": "SSC-041__Invariant_Relationship_Detector_candidate_v1.0.0/source/041_Invariant_Relationship_Detector.md.xz",
+   "shipped": "tests: 47/47 passed; checks: {'PASS': 18, 'FAIL': 0, 'NOT_PROVIDED': 1, 'NOT_RUN': 0}; dispositions: 1000 written; recommended PASS 1000, recommended FAIL 0; closure: **0**. Closure state: **BLOCKED on every task** (phase 9 needs an independent human reviewer; phase 10 needs the named authority; RACI has 8 UNASSIGNED roles)",
+   "controls": [
+    {
+     "id": "CTRL-001",
+     "title": "Operational charter",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-007",
+     "title": "Institutional risk classification",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-008",
+     "title": "Change-control policy",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-009",
+     "title": "Evidence package",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-015",
+     "title": "Uncertainty representation",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-017",
+     "title": "State-transition contract",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-021",
+     "title": "Canonical input contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-022",
+     "title": "Canonical output contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-030",
+     "title": "Contract conformance suite",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-041",
+     "title": "Update cadence",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-045",
+     "title": "Causal update discipline",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-077",
+     "title": "Immutable audit trail",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-080",
+     "title": "Incident evidence packet",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-081",
+     "title": "Latency budget",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-082",
+     "title": "Throughput capacity",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-088",
+     "title": "Deterministic replay",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-090",
+     "title": "Operational SLO",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-094",
+     "title": "Data/fixture documentation",
+     "domain": "10"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": "SSC-068 Policy Evaluator",
+   "code": "SSC-068",
+   "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash2\\SSC-068__Policy_Evaluator_candidate_v1.0.0.zip",
+   "inner": "SSC-068__Policy_Evaluator_candidate_v1.0.0/source/068_Policy_Evaluator.md.xz",
+   "shipped": "tests: 46/46 passed; checks: {'PASS': 18, 'FAIL': 0, 'NOT_PROVIDED': 1, 'NOT_RUN': 0}; dispositions: 1000 written; recommended PASS 1000, recommended FAIL 0; closure: **0**. Closure state: **BLOCKED on every task** (phase 9 needs an independent human reviewer; phase 10 needs the named authority; RACI has 8 UNASSIGNED roles)",
+   "controls": [
+    {
+     "id": "CTRL-001",
+     "title": "Operational charter",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-007",
+     "title": "Institutional risk classification",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-008",
+     "title": "Change-control policy",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-009",
+     "title": "Evidence package",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-015",
+     "title": "Uncertainty representation",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-017",
+     "title": "State-transition contract",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-021",
+     "title": "Canonical input contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-022",
+     "title": "Canonical output contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-030",
+     "title": "Contract conformance suite",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-041",
+     "title": "Update cadence",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-045",
+     "title": "Causal update discipline",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-077",
+     "title": "Immutable audit trail",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-080",
+     "title": "Incident evidence packet",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-081",
+     "title": "Latency budget",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-082",
+     "title": "Throughput capacity",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-088",
+     "title": "Deterministic replay",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-090",
+     "title": "Operational SLO",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-094",
+     "title": "Data/fixture documentation",
+     "domain": "10"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "name": "SSC-080 Novelty Detector",
+   "code": "SSC-080",
+   "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash2\\SSC-080__Novelty_Detector_candidate_v1.0.0.zip",
+   "inner": "SSC-080__Novelty_Detector_candidate_v1.0.0/source/080_Novelty_Detector.md.xz",
+   "shipped": "tests: 45/45 passed; checks: {'PASS': 18, 'FAIL': 0, 'NOT_PROVIDED': 1, 'NOT_RUN': 0}; dispositions: 1000 written; recommended PASS 1000, recommended FAIL 0; closure: **0**. Closure state: **BLOCKED on every task** (phase 9 needs an independent human reviewer; phase 10 needs the named authority; RACI has 8 UNASSIGNED roles)",
+   "controls": [
+    {
+     "id": "CTRL-001",
+     "title": "Operational charter",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-007",
+     "title": "Institutional risk classification",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-008",
+     "title": "Change-control policy",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-009",
+     "title": "Evidence package",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-015",
+     "title": "Uncertainty representation",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-017",
+     "title": "State-transition contract",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-021",
+     "title": "Canonical input contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-022",
+     "title": "Canonical output contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-030",
+     "title": "Contract conformance suite",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-041",
+     "title": "Update cadence",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-045",
+     "title": "Causal update discipline",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-077",
+     "title": "Immutable audit trail",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-080",
+     "title": "Incident evidence packet",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-081",
+     "title": "Latency budget",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-082",
+     "title": "Throughput capacity",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-088",
+     "title": "Deterministic replay",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-090",
+     "title": "Operational SLO",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-094",
+     "title": "Data/fixture documentation",
+     "domain": "10"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": "SSC-081 Uncertainty Estimator",
+   "code": "SSC-081",
+   "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash2\\SSC-081__Uncertainty_Estimator_candidate_v1.0.0.zip",
+   "inner": "SSC-081__Uncertainty_Estimator_candidate_v1.0.0/source/081_Uncertainty_Estimator.md.xz",
+   "shipped": "tests: 45/45 passed; checks: {'PASS': 19, 'FAIL': 0, 'NOT_PROVIDED': 0, 'NOT_RUN': 0}; dispositions: 1000 written; recommended PASS 1000, recommended FAIL 0; closure: **0**. Closure state: **BLOCKED on every task** (phase 9 needs an independent human reviewer; phase 10 needs the named authority; RACI has 8 UNASSIGNED roles)",
+   "controls": [
+    {
+     "id": "CTRL-001",
+     "title": "Operational charter",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-007",
+     "title": "Institutional risk classification",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-008",
+     "title": "Change-control policy",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-009",
+     "title": "Evidence package",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-015",
+     "title": "Uncertainty representation",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-017",
+     "title": "State-transition contract",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-021",
+     "title": "Canonical input contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-022",
+     "title": "Canonical output contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-030",
+     "title": "Contract conformance suite",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-041",
+     "title": "Update cadence",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-045",
+     "title": "Causal update discipline",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-077",
+     "title": "Immutable audit trail",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-080",
+     "title": "Incident evidence packet",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-081",
+     "title": "Latency budget",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-082",
+     "title": "Throughput capacity",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-088",
+     "title": "Deterministic replay",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-090",
+     "title": "Operational SLO",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-094",
+     "title": "Data/fixture documentation",
+     "domain": "10"
+    }
+   ]
+  },
+  {
+   "stage": 5,
+   "name": "SSC-095 Experience Store",
+   "code": "SSC-095",
+   "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash2\\SSC-095__Experience_Store_candidate_v1.0.0.zip",
+   "inner": "SSC-095__Experience_Store_candidate_v1.0.0/source/095_Experience_Store.md.xz",
+   "shipped": "tests: 45/45 passed; checks: {'PASS': 18, 'FAIL': 0, 'NOT_PROVIDED': 1, 'NOT_RUN': 0}; dispositions: 1000 written; recommended PASS 1000, recommended FAIL 0; closure: **0**. Closure state: **BLOCKED on every task** (phase 9 needs an independent human reviewer; phase 10 needs the named authority; RACI has 8 UNASSIGNED roles)",
+   "controls": [
+    {
+     "id": "CTRL-001",
+     "title": "Operational charter",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-007",
+     "title": "Institutional risk classification",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-008",
+     "title": "Change-control policy",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-009",
+     "title": "Evidence package",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-015",
+     "title": "Uncertainty representation",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-017",
+     "title": "State-transition contract",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-021",
+     "title": "Canonical input contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-022",
+     "title": "Canonical output contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-030",
+     "title": "Contract conformance suite",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-041",
+     "title": "Update cadence",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-045",
+     "title": "Causal update discipline",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-077",
+     "title": "Immutable audit trail",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-080",
+     "title": "Incident evidence packet",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-081",
+     "title": "Latency budget",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-082",
+     "title": "Throughput capacity",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-088",
+     "title": "Deterministic replay",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-090",
+     "title": "Operational SLO",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-094",
+     "title": "Data/fixture documentation",
+     "domain": "10"
+    }
+   ]
+  },
+  {
+   "stage": 6,
+   "name": "SSC-096 Memory Consolidation Engine",
+   "code": "SSC-096",
+   "package": "C:\\Users\\russe\\OneDrive\\Desktop\\wash2\\SSC-096__Memory_Consolidation_Engine_candidate_v1.0.0.zip",
+   "inner": "SSC-096__Memory_Consolidation_Engine_candidate_v1.0.0/source/096_Memory_Consolidation_Engine.md.xz",
+   "shipped": "tests: 45/45 passed; checks: {'PASS': 18, 'FAIL': 0, 'NOT_PROVIDED': 1, 'NOT_RUN': 0}; dispositions: 1000 written; recommended PASS 1000, recommended FAIL 0; closure: **0**. Closure state: **BLOCKED on every task** (phase 9 needs an independent human reviewer; phase 10 needs the named authority; RACI has 8 UNASSIGNED roles)",
+   "controls": [
+    {
+     "id": "CTRL-001",
+     "title": "Operational charter",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-007",
+     "title": "Institutional risk classification",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-008",
+     "title": "Change-control policy",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-009",
+     "title": "Evidence package",
+     "domain": "01"
+    },
+    {
+     "id": "CTRL-015",
+     "title": "Uncertainty representation",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-017",
+     "title": "State-transition contract",
+     "domain": "02"
+    },
+    {
+     "id": "CTRL-021",
+     "title": "Canonical input contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-022",
+     "title": "Canonical output contract",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-030",
+     "title": "Contract conformance suite",
+     "domain": "03"
+    },
+    {
+     "id": "CTRL-041",
+     "title": "Update cadence",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-045",
+     "title": "Causal update discipline",
+     "domain": "05"
+    },
+    {
+     "id": "CTRL-077",
+     "title": "Immutable audit trail",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-080",
+     "title": "Incident evidence packet",
+     "domain": "08"
+    },
+    {
+     "id": "CTRL-081",
+     "title": "Latency budget",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-082",
+     "title": "Throughput capacity",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-088",
+     "title": "Deterministic replay",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-090",
+     "title": "Operational SLO",
+     "domain": "09"
+    },
+    {
+     "id": "CTRL-094",
+     "title": "Data/fixture documentation",
+     "domain": "10"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+PACKAGE BASELINE — SSC-112 SSC-112 Language Interface
+
+package : C:\Users\russe\OneDrive\Desktop\wash3\112_Language_Interface.md
+source  : 112_Language_Interface.md (open directly; task blocks are 
+controls: 18, tasks: 180
+baseline: see the series stage entry; not reproduced in this pass.
+subject : atari-ghidra-agent 1.1.0

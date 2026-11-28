@@ -1,0 +1,9 @@
+PACKAGE BASELINE — SSC-113 Tool-Observation Interface
+
+wash file      : 113_Tool-Observation_Interface.md
+component hash : sha256:3ef54a12ece49108e66c13ccfc455adfdd12857b1f7dfb41e45428e53fb6adc4
+architecture   : Sensorimotor / Tool-Action Loop
+selected       : 3 controls, 30 tasks
+controls       : SSC-113-CTRL-021, SSC-113-CTRL-022, SSC-113-CTRL-058
+baseline       : none — prompt package; the executable baseline for the subject is verify.py
+subject        : atari-ghidra-agent 1.1.0

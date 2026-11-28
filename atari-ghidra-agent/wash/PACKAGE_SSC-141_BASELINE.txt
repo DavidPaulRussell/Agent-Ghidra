@@ -1,0 +1,9 @@
+PACKAGE BASELINE — SSC-141 Uncertainty Self-Assessment
+
+wash file      : 141_Uncertainty_Self-Assessment.md
+component hash : sha256:a2e52eccbd937ae507ed442f42ffa87eee87e8b398b7a4b1aaa383b4f63e10ca
+architecture   : Metacognition and Self-Correction
+selected       : 3 controls, 30 tasks
+controls       : SSC-141-CTRL-015, SSC-141-CTRL-052, SSC-141-CTRL-007
+baseline       : none — prompt package; the executable baseline for the subject is verify.py
+subject        : atari-ghidra-agent 1.1.0

@@ -1,0 +1,14 @@
+PACKAGE BASELINE — WL089 WL089_Salience_Estimator_v1.0.0
+
+package        : C:\Users\russe\OneDrive\Desktop\wash1\WL089_Salience_Estimator_v1.0.0.zip
+package sha256 : 86765c89f4f1df46992cb0b9136ac59d6f64c20f863b515dd20de4ba427813c9
+interface      : sha256:2ef38e1efa4074172a5a31d887a440fd9653fb82b8a38574ab1624ce9b43900b
+family         : workspace
+selected       : 18 controls, 216 tasks
+controls       : C001, C002, C005, C006, C008, C009, C011, C012, C013, C018, C020, C023, C033, C038, C042, C051, C067, C092
+baseline       : RUN.cmd -> wl_harness run --component 089 -> wl_harness verify
+evidence       : not reproduced in this pass; the harness needs the extracted package
+subject        : atari-ghidra-agent 1.1.0
+
+The shipped disposition for this package is in its evidence/SUMMARY.json; that is the
+comparison value when the baseline is next actually run.

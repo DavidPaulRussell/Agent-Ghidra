@@ -1,0 +1,7 @@
+PACKAGE BASELINE — SCA-53 SCA-53 Neural Semantic Parser
+
+package : C:\Users\russe\OneDrive\Desktop\wash3\53_Neural_Semantic_Parser.md
+source  : 53_Neural_Semantic_Parser.md (items are 
+controls: 18, tasks: 216
+baseline: see the series stage entry; not reproduced in this pass.
+subject : atari-ghidra-agent 1.1.0

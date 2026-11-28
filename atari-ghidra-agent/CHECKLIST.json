@@ -1,0 +1,452 @@
+{
+ "schema": "checklist/1",
+ "repository": "atari-ghidra-agent",
+ "version": "1.2.0",
+ "items": [
+  {
+   "id": "C01",
+   "requirement": "README states the architecture, the two OBX formats and the limits",
+   "evidence": "README.md",
+   "check": "file_min",
+   "value": 5000
+  },
+  {
+   "id": "C02",
+   "requirement": "the host service is present and substantive",
+   "evidence": "host.py",
+   "check": "file_min",
+   "value": 9000
+  },
+  {
+   "id": "C03",
+   "requirement": "the OCTL unit is sealed",
+   "evidence": "octl/gate.octl",
+   "check": "contains",
+   "value": "@seal sha512:"
+  },
+  {
+   "id": "C04",
+   "requirement": "the sealed unit carries all six host predicates",
+   "evidence": "octl/gate.octl",
+   "check": "contains_all",
+   "value": [
+    "param=in_scope",
+    "param=regular",
+    "param=size_ok",
+    "param=queue_ok",
+    "param=permit",
+    "param=audit_ok"
+   ]
+  },
+  {
+   "id": "C05",
+   "requirement": "the vacuous mutation parameter is gone",
+   "evidence": "octl/gate.octl",
+   "check": "not_contains",
+   "value": [
+    "param=mutation"
+   ]
+  },
+  {
+   "id": "C06",
+   "requirement": "the compiled image is a valid OBX1 container",
+   "evidence": "octl/gate.obx1",
+   "check": "obx1",
+   "value": true
+  },
+  {
+   "id": "C07",
+   "requirement": "the source seal equals the seal embedded in the image",
+   "evidence": "octl/gate.octl",
+   "check": "octl_seal",
+   "value": "octl/gate.obx1"
+  },
+  {
+   "id": "C08",
+   "requirement": "the Atari executable is a valid DOS binary load file with RUNAD 2000",
+   "evidence": "atari/GHIDRA.OBX",
+   "check": "atari",
+   "value": "0x2000"
+  },
+  {
+   "id": "C09",
+   "requirement": "the Atari source drives the live mailbox protocol",
+   "evidence": "atari/agent.asm",
+   "check": "contains_all",
+   "value": [
+    "org $2000",
+    "H1:AGENT.REQ",
+    "H1:AGENT.RDY",
+    "H1:AGENT.RPT",
+    "run start"
+   ]
+  },
+  {
+   "id": "C10",
+   "requirement": "every package file matches SHA256SUMS.txt and none is unlisted",
+   "evidence": "SHA256SUMS.txt",
+   "check": "sums",
+   "value": true
+  },
+  {
+   "id": "C11",
+   "requirement": "this checklist holds at least twenty unique items",
+   "evidence": "CHECKLIST.json",
+   "check": "checklist_items",
+   "value": 20
+  },
+  {
+   "id": "C12",
+   "requirement": "the host version and the changelog agree",
+   "evidence": "host.py",
+   "check": "version",
+   "value": "1.2.0"
+  },
+  {
+   "id": "C13",
+   "requirement": "the HTTP surface carries body, header, connection and concurrency ceilings",
+   "evidence": "host.py",
+   "check": "contains_all",
+   "value": [
+    "MAX_HEADER",
+    "MAX_CONNECTIONS",
+    "MAX_CONCURRENCY",
+    "413",
+    "431",
+    "411"
+   ]
+  },
+  {
+   "id": "C14",
+   "requirement": "unsupported methods answer 405 rather than the library default",
+   "evidence": "host.py",
+   "check": "contains_all",
+   "value": [
+    "do_PUT",
+    "405",
+    "allow='GET, POST'"
+   ]
+  },
+  {
+   "id": "C15",
+   "requirement": "the audit chain is keyed, not a bare hash",
+   "evidence": "host.py",
+   "check": "regex",
+   "value": "hmac\\.new\\(key, \\(prev \\+ wheel_chain\\.digest\\(body\\)\\)"
+  },
+  {
+   "id": "C16",
+   "requirement": "the audit key is a separate file created once",
+   "evidence": "host.py",
+   "check": "contains_all",
+   "value": [
+    "audit.key",
+    "O_CREAT | os.O_EXCL",
+    "O_EXCL"
+   ]
+  },
+  {
+   "id": "C17",
+   "requirement": "the chain head is addressable over loopback",
+   "evidence": "host.py",
+   "check": "contains",
+   "value": "'/v1/audit'"
+  },
+  {
+   "id": "C18",
+   "requirement": "the permit bit comes from the authenticated caller",
+   "evidence": "host.py",
+   "check": "regex",
+   "value": "'permit': int\\(bool\\(permit\\)\\)"
+  },
+  {
+   "id": "C19",
+   "requirement": "the host no longer hardcodes the removed mutation bit",
+   "evidence": "host.py",
+   "check": "not_contains",
+   "value": [
+    "'mutation': 0"
+   ]
+  },
+  {
+   "id": "C20",
+   "requirement": "the mailbox bridge bounds names, writes atomically and publishes a marker last",
+   "evidence": "atari/bridge.py",
+   "check": "contains_all",
+   "value": [
+    "MAX_REQ",
+    "VALID",
+    "os.replace",
+    "agent.rdy",
+    "claim.tmp"
+   ]
+  },
+  {
+   "id": "C21",
+   "requirement": "the Ghidra script emits the bounded report schema",
+   "evidence": "ghidra_scripts/AgentReport.java",
+   "check": "contains_all",
+   "value": [
+    "ghidra-agent-report/1",
+    "DecompInterface",
+    "analysisTimeoutOccurred"
+   ]
+  },
+  {
+   "id": "C22",
+   "requirement": "the test suite is present and covers gate, bridge, client, corpus, verify and live paths",
+   "evidence": "tests/test_octl.py",
+   "check": "tests_present",
+   "value": [
+    "tests/test_octl.py",
+    "tests/test_bridge.py",
+    "tests/test_atari.py",
+    "tests/test_corpus.py",
+    "tests/test_live_bridge.py",
+    "tests/test_verify.py",
+    "tests/integration_test.py"
+   ]
+  },
+  {
+   "id": "C23",
+   "requirement": "the README distinguishes declared claims from verified checks",
+   "evidence": "README.md",
+   "check": "contains_all",
+   "value": [
+    "Verified",
+    "Declared",
+    "SHA256SUMS"
+   ]
+  },
+  {
+   "id": "C24",
+   "requirement": "the offline harness names no check that it does not implement",
+   "evidence": "CHECKLIST.json",
+   "check": "contains_all",
+   "value": [
+    "\"check\": \"obx1\"",
+    "\"check\": \"octl_seal\"",
+    "\"check\": \"atari\"",
+    "\"check\": \"sums\""
+   ]
+  },
+  {
+   "id": "C25",
+   "requirement": "the wash ledger has 90 unique task rows and every evidence hash matches",
+   "evidence": "wash/SERIES_LEDGER.csv",
+   "check": "wash_ledger",
+   "value": 90
+  },
+  {
+   "id": "C26",
+   "requirement": "the wash counts in WASH.json agree with the ledger",
+   "evidence": "wash/WASH.json",
+   "check": "wash_counts",
+   "value": true
+  },
+  {
+   "id": "C27",
+   "requirement": "the workflow series names every selected control",
+   "evidence": "wash/controls.json",
+   "check": "wash_controls",
+   "value": true
+  },
+  {
+   "id": "C28",
+   "requirement": "the verdict names every blocked task, not only a count",
+   "evidence": "wash/WASH_VERDICT.md",
+   "check": "wash_blocked",
+   "value": true
+  },
+  {
+   "id": "C29",
+   "requirement": "each selected component has a baseline record",
+   "evidence": "wash/PACKAGE_SSC-113_BASELINE.txt",
+   "check": "tests_present",
+   "value": [
+    "wash/PACKAGE_SSC-113_BASELINE.txt",
+    "wash/PACKAGE_SSC-124_BASELINE.txt",
+    "wash/PACKAGE_SSC-141_BASELINE.txt"
+   ]
+  },
+  {
+   "id": "C30",
+   "requirement": "the wash1 ledger has 1296 unique rows and every evidence hash matches",
+   "evidence": "wash1/SERIES_LEDGER.csv",
+   "check": "wash1_ledger",
+   "value": 1296
+  },
+  {
+   "id": "C31",
+   "requirement": "the wash1 record keeps 6 packages, 108 controls and 1296 tasks, all named in the series",
+   "evidence": "wash1/WASH1.json",
+   "check": "wash1_shape",
+   "value": true
+  },
+  {
+   "id": "C32",
+   "requirement": "the tailored ledger pairs both subjects on every task",
+   "evidence": "wash1/TAILORED_LEDGER.csv",
+   "check": "tailored_ledger",
+   "value": 432
+  },
+  {
+   "id": "C33",
+   "requirement": "every tailored artifact exists for its own subject and matches its hash",
+   "evidence": "wash1/TAILORED_LEDGER.csv",
+   "check": "tailored_artifacts",
+   "value": "C:/Users/russe/OneDrive/Desktop/UPS-006__ghidra-1.5.0/UPS-006__ghidra"
+  },
+  {
+   "id": "C34",
+   "requirement": "the tailored verdict reports the per-subject counts rather than a total only",
+   "evidence": "wash1/TAILORED_VERDICT.md",
+   "check": "contains_all",
+   "value": [
+    "A: CONDITIONAL PASS",
+    "B: CONDITIONAL PASS",
+    "Step 6, instrumentation",
+    "Step 10"
+   ]
+  },
+  {
+   "id": "C35",
+   "requirement": "the wash2 ledger has 1080 unique rows and every evidence hash matches",
+   "evidence": "wash2/SERIES_LEDGER.csv",
+   "check": "wash2_ledger",
+   "value": 1080
+  },
+  {
+   "id": "C36",
+   "requirement": "the wash2 record keeps 6 packages, 108 controls and 1080 tasks",
+   "evidence": "wash2/WASH2.json",
+   "check": "wash2_shape",
+   "value": true
+  },
+  {
+   "id": "C37",
+   "requirement": "the wash2 tailored ledger pairs both subjects on every task",
+   "evidence": "wash2/TAILORED_LEDGER.csv",
+   "check": "tailored2_ledger",
+   "value": 360
+  },
+  {
+   "id": "C38",
+   "requirement": "the subjects differ only on the telemetry phase, and exactly three times",
+   "evidence": "wash2/TAILORED_LEDGER.csv",
+   "check": "tailored2_diff",
+   "value": 3
+  },
+  {
+   "id": "C39",
+   "requirement": "the wash3 ledger has 1584 unique rows and every evidence hash matches",
+   "evidence": "wash3/SERIES_LEDGER.csv",
+   "check": "wash3_ledger",
+   "value": 1584
+  },
+  {
+   "id": "C40",
+   "requirement": "the wash3 record keeps 8 packages, 141 controls and 1584 tasks",
+   "evidence": "wash3/WASH3.json",
+   "check": "wash3_shape",
+   "value": true
+  },
+  {
+   "id": "C41",
+   "requirement": "the wash3 tailored ledger pairs both subjects on every task",
+   "evidence": "wash3/TAILORED_LEDGER.csv",
+   "check": "tailored3_ledger",
+   "value": 408
+  },
+  {
+   "id": "C42",
+   "requirement": "the wash3 subjects differ only on telemetry, and exactly six times",
+   "evidence": "wash3/TAILORED_LEDGER.csv",
+   "check": "tailored3_diff",
+   "value": 6
+  },
+  {
+   "id": "C43",
+   "requirement": "wash4 is recorded as absent or empty with zero packages, controls and tasks",
+   "evidence": "wash4/WASH4.json",
+   "check": "wash4_record",
+   "value": true
+  },
+  {
+   "id": "C44",
+   "requirement": "the wash4 verdict states NOT-APPLICABLE and the zero-row fact",
+   "evidence": "wash4/WASH4_VERDICT.md",
+   "check": "wash4_verdict",
+   "value": true
+  },
+  {
+   "id": "C45",
+   "requirement": "the wash5 ledger has 2700 unique rows and every evidence hash matches",
+   "evidence": "wash5/SERIES_LEDGER.csv",
+   "check": "wash5_ledger",
+   "value": 2700
+  },
+  {
+   "id": "C46",
+   "requirement": "the wash5 record keeps 6 packages, 108 controls and 2700 tasks",
+   "evidence": "wash5/WASH5.json",
+   "check": "wash5_shape",
+   "value": true
+  },
+  {
+   "id": "C47",
+   "requirement": "the wash5 tailored ledger pairs both subjects on every task",
+   "evidence": "wash5/TAILORED_LEDGER.csv",
+   "check": "tailored5_ledger",
+   "value": 900
+  },
+  {
+   "id": "C48",
+   "requirement": "the wash5 tailored subjects do not diverge, and the check holds that finding",
+   "evidence": "wash5/TAILORED_LEDGER.csv",
+   "check": "tailored5_diff",
+   "value": 0
+  },
+  {
+   "id": "C49",
+   "requirement": "the wash6 ledger has 1080 unique rows and every evidence hash matches",
+   "evidence": "wash6/SERIES_LEDGER.csv",
+   "check": "wash6_ledger",
+   "value": 1080
+  },
+  {
+   "id": "C50",
+   "requirement": "the wash6 record keeps 6 packages, 108 controls and 1080 tasks",
+   "evidence": "wash6/WASH6.json",
+   "check": "wash6_shape",
+   "value": true
+  },
+  {
+   "id": "C51",
+   "requirement": "the wash6 tailored ledger pairs both subjects on every task",
+   "evidence": "wash6/TAILORED_LEDGER.csv",
+   "check": "tailored6_ledger",
+   "value": 360
+  },
+  {
+   "id": "C52",
+   "requirement": "the wash6 subjects differ only on observability phases, and exactly six times",
+   "evidence": "wash6/TAILORED_LEDGER.csv",
+   "check": "tailored6_diff",
+   "value": 6
+  },
+  {
+   "id": "C53",
+   "requirement": "the audit records A and B findings and their dispositions",
+   "evidence": "AUDIT.md",
+   "check": "audit_record",
+   "value": [
+    "A-01",
+    "A-10",
+    "B-01",
+    "fixed",
+    "accepted"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+PACKAGE BASELINE — SSC-113 SSC-113 Tool-Observation Interface
+
+package : C:\Users\russe\OneDrive\Desktop\wash3\113_Tool-Observation_Interface.md
+source  : 113_Tool-Observation_Interface.md (open directly; task blocks are 
+controls: 18, tasks: 180
+baseline: see the series stage entry; not reproduced in this pass.
+subject : atari-ghidra-agent 1.1.0

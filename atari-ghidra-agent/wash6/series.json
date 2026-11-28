@@ -1,0 +1,590 @@
+[
+ {
+  "stage": 1,
+  "name": "SSC-095 Experience Store",
+  "code": "SSC-095",
+  "md": "095_Experience_Store.md",
+  "controls": [
+   {
+    "id": "SSC-095-CTRL-001",
+    "title": "Operational charter",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-095-CTRL-007",
+    "title": "Institutional risk classification",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-095-CTRL-008",
+    "title": "Change-control policy",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-095-CTRL-009",
+    "title": "Evidence package",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-095-CTRL-015",
+    "title": "Uncertainty representation",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-095-CTRL-017",
+    "title": "State-transition contract",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-095-CTRL-021",
+    "title": "Canonical input contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-095-CTRL-022",
+    "title": "Canonical output contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-095-CTRL-030",
+    "title": "Contract conformance suite",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-095-CTRL-041",
+    "title": "Update cadence",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-095-CTRL-045",
+    "title": "Causal update discipline",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-095-CTRL-077",
+    "title": "Immutable audit trail",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-095-CTRL-080",
+    "title": "Incident evidence packet",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-095-CTRL-081",
+    "title": "Latency budget",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-095-CTRL-082",
+    "title": "Throughput capacity",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-095-CTRL-088",
+    "title": "Deterministic replay",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-095-CTRL-090",
+    "title": "Operational SLO",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-095-CTRL-094",
+    "title": "Data/fixture documentation",
+    "domain": "Release, Supply Chain, Institutional Acceptance, and Lifecycle Control"
+   }
+  ]
+ },
+ {
+  "stage": 2,
+  "name": "SSC-112 Language Interface",
+  "code": "SSC-112",
+  "md": "112_Language_Interface.md",
+  "controls": [
+   {
+    "id": "SSC-112-CTRL-001",
+    "title": "Operational charter",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-112-CTRL-007",
+    "title": "Institutional risk classification",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-112-CTRL-008",
+    "title": "Change-control policy",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-112-CTRL-009",
+    "title": "Evidence package",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-112-CTRL-015",
+    "title": "Uncertainty representation",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-112-CTRL-017",
+    "title": "State-transition contract",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-112-CTRL-021",
+    "title": "Canonical input contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-112-CTRL-022",
+    "title": "Canonical output contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-112-CTRL-030",
+    "title": "Contract conformance suite",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-112-CTRL-041",
+    "title": "Update cadence",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-112-CTRL-045",
+    "title": "Causal update discipline",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-112-CTRL-077",
+    "title": "Immutable audit trail",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-112-CTRL-080",
+    "title": "Incident evidence packet",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-112-CTRL-081",
+    "title": "Latency budget",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-112-CTRL-082",
+    "title": "Throughput capacity",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-112-CTRL-088",
+    "title": "Deterministic replay",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-112-CTRL-090",
+    "title": "Operational SLO",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-112-CTRL-094",
+    "title": "Data/fixture documentation",
+    "domain": "Release, Supply Chain, Institutional Acceptance, and Lifecycle Control"
+   }
+  ]
+ },
+ {
+  "stage": 3,
+  "name": "SSC-113 Tool-Observation Interface",
+  "code": "SSC-113",
+  "md": "113_Tool-Observation_Interface.md",
+  "controls": [
+   {
+    "id": "SSC-113-CTRL-001",
+    "title": "Operational charter",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-113-CTRL-007",
+    "title": "Institutional risk classification",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-113-CTRL-008",
+    "title": "Change-control policy",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-113-CTRL-009",
+    "title": "Evidence package",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-113-CTRL-015",
+    "title": "Uncertainty representation",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-113-CTRL-017",
+    "title": "State-transition contract",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-113-CTRL-021",
+    "title": "Canonical input contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-113-CTRL-022",
+    "title": "Canonical output contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-113-CTRL-030",
+    "title": "Contract conformance suite",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-113-CTRL-041",
+    "title": "Update cadence",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-113-CTRL-045",
+    "title": "Causal update discipline",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-113-CTRL-077",
+    "title": "Immutable audit trail",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-113-CTRL-080",
+    "title": "Incident evidence packet",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-113-CTRL-081",
+    "title": "Latency budget",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-113-CTRL-082",
+    "title": "Throughput capacity",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-113-CTRL-088",
+    "title": "Deterministic replay",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-113-CTRL-090",
+    "title": "Operational SLO",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-113-CTRL-094",
+    "title": "Data/fixture documentation",
+    "domain": "Release, Supply Chain, Institutional Acceptance, and Lifecycle Control"
+   }
+  ]
+ },
+ {
+  "stage": 4,
+  "name": "SSC-164 Prediction-Error Learning Engine",
+  "code": "SSC-164",
+  "md": "164_Prediction-Error_Learning_Engine.md",
+  "controls": [
+   {
+    "id": "SSC-164-CTRL-001",
+    "title": "Operational charter",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-164-CTRL-007",
+    "title": "Institutional risk classification",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-164-CTRL-008",
+    "title": "Change-control policy",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-164-CTRL-009",
+    "title": "Evidence package",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-164-CTRL-015",
+    "title": "Uncertainty representation",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-164-CTRL-017",
+    "title": "State-transition contract",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-164-CTRL-021",
+    "title": "Canonical input contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-164-CTRL-022",
+    "title": "Canonical output contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-164-CTRL-030",
+    "title": "Contract conformance suite",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-164-CTRL-041",
+    "title": "Update cadence",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-164-CTRL-045",
+    "title": "Causal update discipline",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-164-CTRL-077",
+    "title": "Immutable audit trail",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-164-CTRL-080",
+    "title": "Incident evidence packet",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-164-CTRL-081",
+    "title": "Latency budget",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-164-CTRL-082",
+    "title": "Throughput capacity",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-164-CTRL-088",
+    "title": "Deterministic replay",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-164-CTRL-090",
+    "title": "Operational SLO",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-164-CTRL-094",
+    "title": "Data/fixture documentation",
+    "domain": "Release, Supply Chain, Institutional Acceptance, and Lifecycle Control"
+   }
+  ]
+ },
+ {
+  "stage": 5,
+  "name": "SSC-173 Performance Feedback Engine",
+  "code": "SSC-173",
+  "md": "173_Performance_Feedback_Engine.md",
+  "controls": [
+   {
+    "id": "SSC-173-CTRL-001",
+    "title": "Operational charter",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-173-CTRL-007",
+    "title": "Institutional risk classification",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-173-CTRL-008",
+    "title": "Change-control policy",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-173-CTRL-009",
+    "title": "Evidence package",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-173-CTRL-015",
+    "title": "Uncertainty representation",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-173-CTRL-017",
+    "title": "State-transition contract",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-173-CTRL-021",
+    "title": "Canonical input contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-173-CTRL-022",
+    "title": "Canonical output contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-173-CTRL-030",
+    "title": "Contract conformance suite",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-173-CTRL-041",
+    "title": "Update cadence",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-173-CTRL-045",
+    "title": "Causal update discipline",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-173-CTRL-077",
+    "title": "Immutable audit trail",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-173-CTRL-080",
+    "title": "Incident evidence packet",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-173-CTRL-081",
+    "title": "Latency budget",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-173-CTRL-082",
+    "title": "Throughput capacity",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-173-CTRL-088",
+    "title": "Deterministic replay",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-173-CTRL-090",
+    "title": "Operational SLO",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-173-CTRL-094",
+    "title": "Data/fixture documentation",
+    "domain": "Release, Supply Chain, Institutional Acceptance, and Lifecycle Control"
+   }
+  ]
+ },
+ {
+  "stage": 6,
+  "name": "SSC-180 Language-Prior Leakage Detector",
+  "code": "SSC-180",
+  "md": "180_Language-Prior_Leakage_Detector.md",
+  "controls": [
+   {
+    "id": "SSC-180-CTRL-001",
+    "title": "Operational charter",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-180-CTRL-007",
+    "title": "Institutional risk classification",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-180-CTRL-008",
+    "title": "Change-control policy",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-180-CTRL-009",
+    "title": "Evidence package",
+    "domain": "Institutional Governance, Scope, and Accountability"
+   },
+   {
+    "id": "SSC-180-CTRL-015",
+    "title": "Uncertainty representation",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-180-CTRL-017",
+    "title": "State-transition contract",
+    "domain": "Formal State Models, Semantics, and Invariants"
+   },
+   {
+    "id": "SSC-180-CTRL-021",
+    "title": "Canonical input contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-180-CTRL-022",
+    "title": "Canonical output contract",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-180-CTRL-030",
+    "title": "Contract conformance suite",
+    "domain": "Interfaces, Contracts, and Interoperability"
+   },
+   {
+    "id": "SSC-180-CTRL-041",
+    "title": "Update cadence",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-180-CTRL-045",
+    "title": "Causal update discipline",
+    "domain": "Dynamic Systems, Recurrence, Learning, and Temporal Stability"
+   },
+   {
+    "id": "SSC-180-CTRL-077",
+    "title": "Immutable audit trail",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-180-CTRL-080",
+    "title": "Incident evidence packet",
+    "domain": "Observability, Provenance, Auditability, and Evidence"
+   },
+   {
+    "id": "SSC-180-CTRL-081",
+    "title": "Latency budget",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-180-CTRL-082",
+    "title": "Throughput capacity",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-180-CTRL-088",
+    "title": "Deterministic replay",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-180-CTRL-090",
+    "title": "Operational SLO",
+    "domain": "Performance, Reliability, Capacity, and Operations"
+   },
+   {
+    "id": "SSC-180-CTRL-094",
+    "title": "Data/fixture documentation",
+    "domain": "Release, Supply Chain, Institutional Acceptance, and Lifecycle Control"
+   }
+  ]
+ }
+]

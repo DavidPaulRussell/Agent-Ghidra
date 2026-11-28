@@ -1,0 +1,596 @@
+[
+ {
+  "component": "SSC-113",
+  "name": "Tool-Observation Interface",
+  "file": "113_Tool-Observation_Interface.md",
+  "control": "SSC-113-CTRL-021",
+  "control_title": "Canonical input contract",
+  "requirement": "Publish a machine-readable schema for all Tool-Observation Interface inputs, including range checks, tensor/graph dimensions, enumerations, units, frame identifiers, provenance fields, and cryptographic integrity fields where warranted. For **Tool-Observation Interface**, treat the following as first-class technical concerns: unauthorized action, action/result mismatch, tool spoofing, stale observations, double execution, hidden side effects, and feedback-loop escalation.",
+  "evidence": "versioned API/event schemas, producer-consumer contract tests, concurrency tests, authorization matrix, and distributed trace examples.",
+  "pass": "all contracts validate under compatible versions, incompatible semantic changes fail predictably, concurrency/backpressure tests preserve invariants, and least-privilege access is enforced.",
+  "domain": "03. Interfaces, Contracts, and Cross-Component Integration",
+  "tasks": [
+   {
+    "id": "SSC-113-CTRL-021-TASK-01",
+    "n": 1,
+    "title": "Interface requirement decomposition"
+   },
+   {
+    "id": "SSC-113-CTRL-021-TASK-02",
+    "n": 2,
+    "title": "Contract and protocol specification"
+   },
+   {
+    "id": "SSC-113-CTRL-021-TASK-03",
+    "n": 3,
+    "title": "Boundary validation implementation"
+   },
+   {
+    "id": "SSC-113-CTRL-021-TASK-04",
+    "n": 4,
+    "title": "Compatibility and version negotiation"
+   },
+   {
+    "id": "SSC-113-CTRL-021-TASK-05",
+    "n": 5,
+    "title": "Dependency failure handling"
+   },
+   {
+    "id": "SSC-113-CTRL-021-TASK-06",
+    "n": 6,
+    "title": "Contract test suite"
+   },
+   {
+    "id": "SSC-113-CTRL-021-TASK-07",
+    "n": 7,
+    "title": "Integration and end-to-end validation"
+   },
+   {
+    "id": "SSC-113-CTRL-021-TASK-08",
+    "n": 8,
+    "title": "Security and authorization review"
+   },
+   {
+    "id": "SSC-113-CTRL-021-TASK-09",
+    "n": 9,
+    "title": "Interface observability and SLOs"
+   },
+   {
+    "id": "SSC-113-CTRL-021-TASK-10",
+    "n": 10,
+    "title": "Documentation, evidence, and acceptance"
+   }
+  ],
+  "anchor": "ssc-113-ctrl-021-task-01",
+  "family": "Sensorimotor / Tool-Action Loop",
+  "md_sha256": "3ef54a12ece49108e66c13ccfc455adfdd12857b1f7dfb41e45428e53fb6adc4"
+ },
+ {
+  "component": "SSC-113",
+  "name": "Tool-Observation Interface",
+  "file": "113_Tool-Observation_Interface.md",
+  "control": "SSC-113-CTRL-022",
+  "control_title": "Canonical output contract",
+  "requirement": "Publish a machine-readable schema for all Tool-Observation Interface outputs. Require explicit status, confidence, provenance, model/configuration version, timestamp, and failure/degradation indicators in addition to the primary payload. For **Tool-Observation Interface**, treat the following as first-class technical concerns: unauthorized action, action/result mismatch, tool spoofing, stale observations, double execution, hidden side effects, and feedback-loop escalation.",
+  "evidence": "versioned API/event schemas, producer-consumer contract tests, concurrency tests, authorization matrix, and distributed trace examples.",
+  "pass": "all contracts validate under compatible versions, incompatible semantic changes fail predictably, concurrency/backpressure tests preserve invariants, and least-privilege access is enforced.",
+  "domain": "03. Interfaces, Contracts, and Cross-Component Integration",
+  "tasks": [
+   {
+    "id": "SSC-113-CTRL-022-TASK-01",
+    "n": 1,
+    "title": "Interface requirement decomposition"
+   },
+   {
+    "id": "SSC-113-CTRL-022-TASK-02",
+    "n": 2,
+    "title": "Contract and protocol specification"
+   },
+   {
+    "id": "SSC-113-CTRL-022-TASK-03",
+    "n": 3,
+    "title": "Boundary validation implementation"
+   },
+   {
+    "id": "SSC-113-CTRL-022-TASK-04",
+    "n": 4,
+    "title": "Compatibility and version negotiation"
+   },
+   {
+    "id": "SSC-113-CTRL-022-TASK-05",
+    "n": 5,
+    "title": "Dependency failure handling"
+   },
+   {
+    "id": "SSC-113-CTRL-022-TASK-06",
+    "n": 6,
+    "title": "Contract test suite"
+   },
+   {
+    "id": "SSC-113-CTRL-022-TASK-07",
+    "n": 7,
+    "title": "Integration and end-to-end validation"
+   },
+   {
+    "id": "SSC-113-CTRL-022-TASK-08",
+    "n": 8,
+    "title": "Security and authorization review"
+   },
+   {
+    "id": "SSC-113-CTRL-022-TASK-09",
+    "n": 9,
+    "title": "Interface observability and SLOs"
+   },
+   {
+    "id": "SSC-113-CTRL-022-TASK-10",
+    "n": 10,
+    "title": "Documentation, evidence, and acceptance"
+   }
+  ],
+  "anchor": "ssc-113-ctrl-022-task-01",
+  "family": "Sensorimotor / Tool-Action Loop",
+  "md_sha256": "3ef54a12ece49108e66c13ccfc455adfdd12857b1f7dfb41e45428e53fb6adc4"
+ },
+ {
+  "component": "SSC-113",
+  "name": "Tool-Observation Interface",
+  "file": "113_Tool-Observation_Interface.md",
+  "control": "SSC-113-CTRL-058",
+  "control_title": "Integrity checking",
+  "requirement": "Use hashes/signatures/version checks for model artifacts, configuration, schemas, critical checkpoints, and benchmark fixtures where warranted. Detect and quarantine inconsistent or tampered state. For **Tool-Observation Interface**, treat the following as first-class technical concerns: unauthorized action, action/result mismatch, tool spoofing, stale observations, double execution, hidden side effects, and feedback-loop escalation.",
+  "evidence": "threat model, permission matrix, adversarial test corpus, integrity checks, resource-limit tests, override drill, and remediation log.",
+  "pass": "identified high/critical threats have mitigations or approved residual-risk treatment, untrusted inputs cannot bypass authority boundaries, and failure defaults are safe and observable.",
+  "domain": "06. Safety, Security, Failure Containment, and Boundary Enforcement",
+  "tasks": [
+   {
+    "id": "SSC-113-CTRL-058-TASK-01",
+    "n": 1,
+    "title": "Threat and hazard model"
+   },
+   {
+    "id": "SSC-113-CTRL-058-TASK-02",
+    "n": 2,
+    "title": "Trust-boundary and privilege design"
+   },
+   {
+    "id": "SSC-113-CTRL-058-TASK-03",
+    "n": 3,
+    "title": "Input and state hardening"
+   },
+   {
+    "id": "SSC-113-CTRL-058-TASK-04",
+    "n": 4,
+    "title": "Containment and safe-state behavior"
+   },
+   {
+    "id": "SSC-113-CTRL-058-TASK-05",
+    "n": 5,
+    "title": "Abuse and misuse testing"
+   },
+   {
+    "id": "SSC-113-CTRL-058-TASK-06",
+    "n": 6,
+    "title": "Fault-injection campaign"
+   },
+   {
+    "id": "SSC-113-CTRL-058-TASK-07",
+    "n": 7,
+    "title": "Security telemetry and detection"
+   },
+   {
+    "id": "SSC-113-CTRL-058-TASK-08",
+    "n": 8,
+    "title": "Incident response integration"
+   },
+   {
+    "id": "SSC-113-CTRL-058-TASK-09",
+    "n": 9,
+    "title": "Independent security/safety review"
+   },
+   {
+    "id": "SSC-113-CTRL-058-TASK-10",
+    "n": 10,
+    "title": "Release safety gate"
+   }
+  ],
+  "anchor": "ssc-113-ctrl-058-task-01",
+  "family": "Sensorimotor / Tool-Action Loop",
+  "md_sha256": "3ef54a12ece49108e66c13ccfc455adfdd12857b1f7dfb41e45428e53fb6adc4"
+ },
+ {
+  "component": "SSC-124",
+  "name": "Cross-Module Messaging Protocol",
+  "file": "124_Cross-Module_Messaging_Protocol.md",
+  "control": "SSC-124-CTRL-017",
+  "control_title": "State-transition contract",
+  "requirement": "Specify legal state transitions, transition preconditions, postconditions, and forbidden transitions. Where the source architecture implies dynamics, express the reference relation as weighted consensus or Bayesian/model-averaging formulations with explicit calibration and independence assumptions and document every approximation. For **Cross-Module Messaging Protocol**, treat the following as first-class technical concerns: groupthink, correlated-error amplification, dominant-module capture, message storms, deadlock, hidden dissent, and inconsistent local frames.",
+  "evidence": "machine-readable schemas, formal state specification, invariant assertions, transition diagrams, initialization/recovery tests, and serialized fixtures.",
+  "pass": "schemas and invariants are executable or testable, all legal/illegal transitions have deterministic semantics, uncertainty is represented explicitly, and recovery preserves provenance.",
+  "domain": "02. Formal State Model, Semantics, and Invariants",
+  "tasks": [
+   {
+    "id": "SSC-124-CTRL-017-TASK-01",
+    "n": 1,
+    "title": "Formal requirement extraction"
+   },
+   {
+    "id": "SSC-124-CTRL-017-TASK-02",
+    "n": 2,
+    "title": "Machine-readable schema definition"
+   },
+   {
+    "id": "SSC-124-CTRL-017-TASK-03",
+    "n": 3,
+    "title": "Invariant and transition specification"
+   },
+   {
+    "id": "SSC-124-CTRL-017-TASK-04",
+    "n": 4,
+    "title": "Uncertainty and provenance semantics"
+   },
+   {
+    "id": "SSC-124-CTRL-017-TASK-05",
+    "n": 5,
+    "title": "Reference implementation and fixtures"
+   },
+   {
+    "id": "SSC-124-CTRL-017-TASK-06",
+    "n": 6,
+    "title": "Property and invariant testing"
+   },
+   {
+    "id": "SSC-124-CTRL-017-TASK-07",
+    "n": 7,
+    "title": "Migration and compatibility testing"
+   },
+   {
+    "id": "SSC-124-CTRL-017-TASK-08",
+    "n": 8,
+    "title": "Corruption and recovery validation"
+   },
+   {
+    "id": "SSC-124-CTRL-017-TASK-09",
+    "n": 9,
+    "title": "State observability and diagnostics"
+   },
+   {
+    "id": "SSC-124-CTRL-017-TASK-10",
+    "n": 10,
+    "title": "Technical signoff and baseline freeze"
+   }
+  ],
+  "anchor": "ssc-124-ctrl-017-task-01",
+  "family": "Distributed / Thousand-Brains-Style Cognition",
+  "md_sha256": "9cdd842a94b642ae555679f39913e2d1ac489bbc1940d0ea199b285801f01c95"
+ },
+ {
+  "component": "SSC-124",
+  "name": "Cross-Module Messaging Protocol",
+  "file": "124_Cross-Module_Messaging_Protocol.md",
+  "control": "SSC-124-CTRL-027",
+  "control_title": "Authorization boundary",
+  "requirement": "Map every interface to least-privilege roles and capabilities. Read, infer, mutate, execute, train, administer, and export privileges must be independently grantable and auditable. For **Cross-Module Messaging Protocol**, treat the following as first-class technical concerns: groupthink, correlated-error amplification, dominant-module capture, message storms, deadlock, hidden dissent, and inconsistent local frames.",
+  "evidence": "versioned API/event schemas, producer-consumer contract tests, concurrency tests, authorization matrix, and distributed trace examples.",
+  "pass": "all contracts validate under compatible versions, incompatible semantic changes fail predictably, concurrency/backpressure tests preserve invariants, and least-privilege access is enforced.",
+  "domain": "03. Interfaces, Contracts, and Cross-Component Integration",
+  "tasks": [
+   {
+    "id": "SSC-124-CTRL-027-TASK-01",
+    "n": 1,
+    "title": "Interface requirement decomposition"
+   },
+   {
+    "id": "SSC-124-CTRL-027-TASK-02",
+    "n": 2,
+    "title": "Contract and protocol specification"
+   },
+   {
+    "id": "SSC-124-CTRL-027-TASK-03",
+    "n": 3,
+    "title": "Boundary validation implementation"
+   },
+   {
+    "id": "SSC-124-CTRL-027-TASK-04",
+    "n": 4,
+    "title": "Compatibility and version negotiation"
+   },
+   {
+    "id": "SSC-124-CTRL-027-TASK-05",
+    "n": 5,
+    "title": "Dependency failure handling"
+   },
+   {
+    "id": "SSC-124-CTRL-027-TASK-06",
+    "n": 6,
+    "title": "Contract test suite"
+   },
+   {
+    "id": "SSC-124-CTRL-027-TASK-07",
+    "n": 7,
+    "title": "Integration and end-to-end validation"
+   },
+   {
+    "id": "SSC-124-CTRL-027-TASK-08",
+    "n": 8,
+    "title": "Security and authorization review"
+   },
+   {
+    "id": "SSC-124-CTRL-027-TASK-09",
+    "n": 9,
+    "title": "Interface observability and SLOs"
+   },
+   {
+    "id": "SSC-124-CTRL-027-TASK-10",
+    "n": 10,
+    "title": "Documentation, evidence, and acceptance"
+   }
+  ],
+  "anchor": "ssc-124-ctrl-027-task-01",
+  "family": "Distributed / Thousand-Brains-Style Cognition",
+  "md_sha256": "9cdd842a94b642ae555679f39913e2d1ac489bbc1940d0ea199b285801f01c95"
+ },
+ {
+  "component": "SSC-124",
+  "name": "Cross-Module Messaging Protocol",
+  "file": "124_Cross-Module_Messaging_Protocol.md",
+  "control": "SSC-124-CTRL-030",
+  "control_title": "Contract conformance suite",
+  "requirement": "Provide producer/consumer contract tests, schema fuzzing, compatibility fixtures, and cross-version test matrices. A dependent component upgrade shall not be accepted without automated conformance evidence. For **Cross-Module Messaging Protocol**, treat the following as first-class technical concerns: groupthink, correlated-error amplification, dominant-module capture, message storms, deadlock, hidden dissent, and inconsistent local frames.",
+  "evidence": "versioned API/event schemas, producer-consumer contract tests, concurrency tests, authorization matrix, and distributed trace examples.",
+  "pass": "all contracts validate under compatible versions, incompatible semantic changes fail predictably, concurrency/backpressure tests preserve invariants, and least-privilege access is enforced.",
+  "domain": "03. Interfaces, Contracts, and Cross-Component Integration",
+  "tasks": [
+   {
+    "id": "SSC-124-CTRL-030-TASK-01",
+    "n": 1,
+    "title": "Interface requirement decomposition"
+   },
+   {
+    "id": "SSC-124-CTRL-030-TASK-02",
+    "n": 2,
+    "title": "Contract and protocol specification"
+   },
+   {
+    "id": "SSC-124-CTRL-030-TASK-03",
+    "n": 3,
+    "title": "Boundary validation implementation"
+   },
+   {
+    "id": "SSC-124-CTRL-030-TASK-04",
+    "n": 4,
+    "title": "Compatibility and version negotiation"
+   },
+   {
+    "id": "SSC-124-CTRL-030-TASK-05",
+    "n": 5,
+    "title": "Dependency failure handling"
+   },
+   {
+    "id": "SSC-124-CTRL-030-TASK-06",
+    "n": 6,
+    "title": "Contract test suite"
+   },
+   {
+    "id": "SSC-124-CTRL-030-TASK-07",
+    "n": 7,
+    "title": "Integration and end-to-end validation"
+   },
+   {
+    "id": "SSC-124-CTRL-030-TASK-08",
+    "n": 8,
+    "title": "Security and authorization review"
+   },
+   {
+    "id": "SSC-124-CTRL-030-TASK-09",
+    "n": 9,
+    "title": "Interface observability and SLOs"
+   },
+   {
+    "id": "SSC-124-CTRL-030-TASK-10",
+    "n": 10,
+    "title": "Documentation, evidence, and acceptance"
+   }
+  ],
+  "anchor": "ssc-124-ctrl-030-task-01",
+  "family": "Distributed / Thousand-Brains-Style Cognition",
+  "md_sha256": "9cdd842a94b642ae555679f39913e2d1ac489bbc1940d0ea199b285801f01c95"
+ },
+ {
+  "component": "SSC-141",
+  "name": "Uncertainty Self-Assessment",
+  "file": "141_Uncertainty_Self-Assessment.md",
+  "control": "SSC-141-CTRL-015",
+  "control_title": "Uncertainty representation",
+  "requirement": "Select an uncertainty formalism appropriate to Uncertainty Self-Assessment\u2014probability distributions, covariance, ensembles, conformal intervals, evidential scores, or bounded sets\u2014and define how uncertainty composes through transformations and downstream calls. For **Uncertainty Self-Assessment**, treat the following as first-class technical concerns: self-confirming correction loops, confidence theater, evidence tampering, infinite reflection, false contradiction, and unsafe autonomous self-modification.",
+  "evidence": "machine-readable schemas, formal state specification, invariant assertions, transition diagrams, initialization/recovery tests, and serialized fixtures.",
+  "pass": "schemas and invariants are executable or testable, all legal/illegal transitions have deterministic semantics, uncertainty is represented explicitly, and recovery preserves provenance.",
+  "domain": "02. Formal State Model, Semantics, and Invariants",
+  "tasks": [
+   {
+    "id": "SSC-141-CTRL-015-TASK-01",
+    "n": 1,
+    "title": "Formal requirement extraction"
+   },
+   {
+    "id": "SSC-141-CTRL-015-TASK-02",
+    "n": 2,
+    "title": "Machine-readable schema definition"
+   },
+   {
+    "id": "SSC-141-CTRL-015-TASK-03",
+    "n": 3,
+    "title": "Invariant and transition specification"
+   },
+   {
+    "id": "SSC-141-CTRL-015-TASK-04",
+    "n": 4,
+    "title": "Uncertainty and provenance semantics"
+   },
+   {
+    "id": "SSC-141-CTRL-015-TASK-05",
+    "n": 5,
+    "title": "Reference implementation and fixtures"
+   },
+   {
+    "id": "SSC-141-CTRL-015-TASK-06",
+    "n": 6,
+    "title": "Property and invariant testing"
+   },
+   {
+    "id": "SSC-141-CTRL-015-TASK-07",
+    "n": 7,
+    "title": "Migration and compatibility testing"
+   },
+   {
+    "id": "SSC-141-CTRL-015-TASK-08",
+    "n": 8,
+    "title": "Corruption and recovery validation"
+   },
+   {
+    "id": "SSC-141-CTRL-015-TASK-09",
+    "n": 9,
+    "title": "State observability and diagnostics"
+   },
+   {
+    "id": "SSC-141-CTRL-015-TASK-10",
+    "n": 10,
+    "title": "Technical signoff and baseline freeze"
+   }
+  ],
+  "anchor": "ssc-141-ctrl-015-task-01",
+  "family": "Metacognition and Self-Correction",
+  "md_sha256": "a2e52eccbd937ae507ed442f42ffa87eee87e8b398b7a4b1aaa383b4f63e10ca"
+ },
+ {
+  "component": "SSC-141",
+  "name": "Uncertainty Self-Assessment",
+  "file": "141_Uncertainty_Self-Assessment.md",
+  "control": "SSC-141-CTRL-052",
+  "control_title": "Untrusted-input handling",
+  "requirement": "Treat external text, files, sensor/tool outputs, retrieved memory, and peer-module messages as potentially malformed or adversarial. Validate structure, provenance, size, encoding, and authorization before use. For **Uncertainty Self-Assessment**, treat the following as first-class technical concerns: self-confirming correction loops, confidence theater, evidence tampering, infinite reflection, false contradiction, and unsafe autonomous self-modification.",
+  "evidence": "threat model, permission matrix, adversarial test corpus, integrity checks, resource-limit tests, override drill, and remediation log.",
+  "pass": "identified high/critical threats have mitigations or approved residual-risk treatment, untrusted inputs cannot bypass authority boundaries, and failure defaults are safe and observable.",
+  "domain": "06. Safety, Security, Failure Containment, and Boundary Enforcement",
+  "tasks": [
+   {
+    "id": "SSC-141-CTRL-052-TASK-01",
+    "n": 1,
+    "title": "Threat and hazard model"
+   },
+   {
+    "id": "SSC-141-CTRL-052-TASK-02",
+    "n": 2,
+    "title": "Trust-boundary and privilege design"
+   },
+   {
+    "id": "SSC-141-CTRL-052-TASK-03",
+    "n": 3,
+    "title": "Input and state hardening"
+   },
+   {
+    "id": "SSC-141-CTRL-052-TASK-04",
+    "n": 4,
+    "title": "Containment and safe-state behavior"
+   },
+   {
+    "id": "SSC-141-CTRL-052-TASK-05",
+    "n": 5,
+    "title": "Abuse and misuse testing"
+   },
+   {
+    "id": "SSC-141-CTRL-052-TASK-06",
+    "n": 6,
+    "title": "Fault-injection campaign"
+   },
+   {
+    "id": "SSC-141-CTRL-052-TASK-07",
+    "n": 7,
+    "title": "Security telemetry and detection"
+   },
+   {
+    "id": "SSC-141-CTRL-052-TASK-08",
+    "n": 8,
+    "title": "Incident response integration"
+   },
+   {
+    "id": "SSC-141-CTRL-052-TASK-09",
+    "n": 9,
+    "title": "Independent security/safety review"
+   },
+   {
+    "id": "SSC-141-CTRL-052-TASK-10",
+    "n": 10,
+    "title": "Release safety gate"
+   }
+  ],
+  "anchor": "ssc-141-ctrl-052-task-01",
+  "family": "Metacognition and Self-Correction",
+  "md_sha256": "a2e52eccbd937ae507ed442f42ffa87eee87e8b398b7a4b1aaa383b4f63e10ca"
+ },
+ {
+  "component": "SSC-141",
+  "name": "Uncertainty Self-Assessment",
+  "file": "141_Uncertainty_Self-Assessment.md",
+  "control": "SSC-141-CTRL-007",
+  "control_title": "Institutional risk classification",
+  "requirement": "Classify Uncertainty Self-Assessment by operational criticality, autonomy impact, data sensitivity, safety relevance, and model-risk tier. Link the classification to mandatory review depth, testing rigor, access control, and release approval. For **Uncertainty Self-Assessment**, treat the following as first-class technical concerns: self-confirming correction loops, confidence theater, evidence tampering, infinite reflection, false contradiction, and unsafe autonomous self-modification.",
+  "evidence": "signed charter/RACI, architecture decision records, dependency register, risk classification, and release-gate record.",
+  "pass": "the governance artifacts are approved, version-linked to the implementation, contain no unresolved critical ownership/scope ambiguity, and define explicit escalation and waiver authority.",
+  "domain": "01. Institutional Charter, Scope, and Accountability",
+  "tasks": [
+   {
+    "id": "SSC-141-CTRL-007-TASK-01",
+    "n": 1,
+    "title": "Requirement decomposition and traceability"
+   },
+   {
+    "id": "SSC-141-CTRL-007-TASK-02",
+    "n": 2,
+    "title": "Governance and responsibility assignment"
+   },
+   {
+    "id": "SSC-141-CTRL-007-TASK-03",
+    "n": 3,
+    "title": "Scope, assumptions, and dependency analysis"
+   },
+   {
+    "id": "SSC-141-CTRL-007-TASK-04",
+    "n": 4,
+    "title": "Institutional design artifact"
+   },
+   {
+    "id": "SSC-141-CTRL-007-TASK-05",
+    "n": 5,
+    "title": "Risk and failure-mode analysis"
+   },
+   {
+    "id": "SSC-141-CTRL-007-TASK-06",
+    "n": 6,
+    "title": "Control implementation"
+   },
+   {
+    "id": "SSC-141-CTRL-007-TASK-07",
+    "n": 7,
+    "title": "Verification and negative testing"
+   },
+   {
+    "id": "SSC-141-CTRL-007-TASK-08",
+    "n": 8,
+    "title": "Evidence and provenance capture"
+   },
+   {
+    "id": "SSC-141-CTRL-007-TASK-09",
+    "n": 9,
+    "title": "Independent review and remediation"
+   },
+   {
+    "id": "SSC-141-CTRL-007-TASK-10",
+    "n": 10,
+    "title": "Closure and release disposition"
+   }
+  ],
+  "anchor": "ssc-141-ctrl-007-task-01",
+  "family": "Metacognition and Self-Correction",
+  "md_sha256": "a2e52eccbd937ae507ed442f42ffa87eee87e8b398b7a4b1aaa383b4f63e10ca"
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "schema": "WASH4/1",
+ "subject": "atari-ghidra-agent",
+ "version": "1.1.0",
+ "path": "C:\\Users\\russe\\OneDrive\\Desktop\\wash4",
+ "status": "absent",
+ "files": 0,
+ "packages": 0,
+ "controls": 0,
+ "tasks": 0,
+ "counts": {
+  "PASS": 0,
+  "FAIL": 0,
+  "BLOCKED": 0
+ },
+ "authority": "C:\\Users\\russe\\OneDrive\\Desktop\\WASH_MASTER_INDEX.md",
+ "index_statement": "wash4 is empty (no files, hidden or cloud-only, checked 2026-11-25) and has no series."
+}

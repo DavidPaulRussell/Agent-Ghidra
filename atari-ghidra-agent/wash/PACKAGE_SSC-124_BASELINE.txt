@@ -1,0 +1,9 @@
+PACKAGE BASELINE — SSC-124 Cross-Module Messaging Protocol
+
+wash file      : 124_Cross-Module_Messaging_Protocol.md
+component hash : sha256:9cdd842a94b642ae555679f39913e2d1ac489bbc1940d0ea199b285801f01c95
+architecture   : Distributed / Thousand-Brains-Style Cognition
+selected       : 3 controls, 30 tasks
+controls       : SSC-124-CTRL-017, SSC-124-CTRL-027, SSC-124-CTRL-030
+baseline       : none — prompt package; the executable baseline for the subject is verify.py
+subject        : atari-ghidra-agent 1.1.0

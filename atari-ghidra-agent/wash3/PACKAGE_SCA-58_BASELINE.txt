@@ -1,0 +1,7 @@
+PACKAGE BASELINE — SCA-58 SCA-58 Truth and Provenance Tracking System
+
+package : C:\Users\russe\OneDrive\Desktop\wash3\58_Truth_and_Provenance_Tracking_System.md
+source  : 58_Truth_and_Provenance_Tracking_System.md (items are 
+controls: 18, tasks: 216
+baseline: see the series stage entry; not reproduced in this pass.
+subject : atari-ghidra-agent 1.1.0

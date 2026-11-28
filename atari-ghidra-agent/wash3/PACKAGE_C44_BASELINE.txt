@@ -1,0 +1,7 @@
+PACKAGE BASELINE — C44 C44 WFCC C44
+
+package : C:\Users\russe\OneDrive\Desktop\wash3\C44_websocket_interface_v1.2.0.zip
+source  : WFCC_C44_websocket_interface_v1.2.0/README.md
+controls: 17, tasks: 204
+baseline: see the series stage entry; not reproduced in this pass.
+subject : atari-ghidra-agent 1.1.0

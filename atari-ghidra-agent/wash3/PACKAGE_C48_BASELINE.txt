@@ -1,0 +1,7 @@
+PACKAGE BASELINE — C48 C48 WFCC C48
+
+package : C:\Users\russe\OneDrive\Desktop\wash3\C48_telemetry_engine_v1.2.0.zip
+source  : WFCC_C48_telemetry_engine_v1.2.0/README.md
+controls: 17, tasks: 204
+baseline: see the series stage entry; not reproduced in this pass.
+subject : atari-ghidra-agent 1.1.0
